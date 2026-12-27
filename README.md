@@ -12,10 +12,9 @@ node build.js   # data + src -> docs/index.html
 node test.js    # tekshiruvlar
 ```
 
-Microsoft Edge’da brauzerning o‘zidagi Madina va Sardor ovozlari (Web Speech API) jonli o‘qiydi, fayl va kalit kerak emas. Ular bo‘lmasa yoki ulanmasa, tayyor MP3 ishlaydi.
-
 Ovoz: `docs/a/<ovoz>/<matn kodi>.mp3`, fayl nomi matndan hisoblanadi (`src/voice.js`). Matn o‘zgarsa, shu gapning ovozi ham qayta yaratiladi, aks holda `node test.js` xato beradi.
-Ovozlar [Silero Models](https://github.com/snakers4/silero-models) (© Silero Team) bilan yaratilgan: Saida – `v5_cis_base_nostress`, MIT; Jasur – `v5_turkic`, CC BY-NC-SA 4.0 (faqat notijorat foydalanish). `docs/a/jasur` fayllari ham shu litsenziya bilan tarqatiladi.
+
+Madina va Sardor – Microsoft Edge ovozlari (`uz-UZ-MadinaNeural`, `uz-UZ-SardorNeural`). Yozuvlar norasmiy [edge-tts](https://github.com/rany2/edge-tts) dasturi bilan bir marta yaratilgan va faqat notijorat o‘quv maqsadida ishlatiladi. Loyiha Microsoft bilan bog‘liq emas.
 
 Shrift: Mona Sans (SIL Open Font License, `docs/f/OFL.txt`).
 
