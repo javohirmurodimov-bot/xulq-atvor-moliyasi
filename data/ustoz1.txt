@@ -1,0 +1,168 @@
+@1
+M Ikki do'st bir xil aksiyani 100 mingdan oldi, narx 80 mingga tushdi.|Birinchisi hisobotni ochib, kompaniya foydasi joyida ekanini ko'rdi va aksiyani ushlab turdi.|Ikkinchisi esa qo'rqib, o'sha kuniyoq sotdi.|An'anaviy moliya faqat birinchisini tasvirlaydi, xulq-atvor moliyasi ikkinchisini ham tushuntiradi.
+S Unda an'anaviy moliya keraksizmi? :: Yo'q, u to'g'ri qaror qanday bo'lishi kerakligini ko'rsatadigan o'lchov.|Xulq-atvor moliyasi esa odam shu o'lchovdan nega chetga chiqishini tushuntiradi.
+S Bitta odamning xatosi bozorga qanday ta'sir qiladi? :: Bitta odamning xatosi deyarli sezilmaydi.|Lekin minglab odam bir tomonga adashsa, narx haqiqiy qiymatdan uzoqlashadi.
+@2
+M Odam telefon olmoqchi bo'lib, bozordagi yuzlab modelni solishtirmaydi.|U ikki-uchta do'konga kiradi va "shunisi bo'ladi" deb oladi.|Investor ham shunday: minglab aksiyadan o'zi eshitgan ikki-uchtasini ko'radi, xolos.
+S Tizimli xato oddiy xatodan nimasi bilan farq qiladi? :: Oddiy xato goh u tomonga, goh bu tomonga bo'ladi va o'rtacha hisobda yo'qoladi.|Tizimli xato esa doim bir tomonga tortadi, shuning uchun uni oldindan kutish mumkin.
+S Odam ratsional bo'lmasa, u aqlsizmi? :: Yo'q, uning vaqti, ma'lumoti va diqqati cheklangan, xolos.|Shu cheklov ichida u o'zicha yetarlicha yaxshi qaror qiladi.
+@3
+M Bir aksiyaning haqiqiy qiymati 50 ming so'm, lekin hamma maqtagani uchun u 120 mingga chiqdi.|Aqlli investor narx xato ekanini biladi va pasayishiga pul tikadi.|Lekin narx avval 160 mingga ko'tariladi va uning puli tugaydi.|Ya'ni u haq edi, baribir yutqazdi, xato narx esa uzoq turib qoldi.
+S Arbitraj nima? :: Arbitraj – xato narxdan foydalanib foyda olish: arzonini sotib olib, qimmatini sotish.|Nazariyada u narxni tez tuzatadi, amalda esa pul, vaqt va risk uni cheklaydi.
+S Fundamental qiymat nima? :: Bu kompaniya kelajakda keltiradigan pulning bugungi qiymati.|Bozor narxi undan yuqori ham, past ham bo'lishi mumkin.
+@4
+M Bir odam kripto narxi bir haftada ikki baravar oshganini ko'rib, hayajonda butun jamg'armasini qo'ydi.|Narx 40 foiz tushgach, qo'rqib hammasini sotdi.|U qimmatda olib, arzonda sotdi: ikkala qarorni ham hisob emas, hissiyot qildi.
+S Emotsiyaning foydali tomoni bormi? :: Ha, me'yordagi xavotir odamni shartnomani o'qishga va zaxira yig'ishga undaydi.|Muammo emotsiyaning borligida emas, qarorni to'liq u qabul qilishida.
+S Emotsiyani qanday nazorat qilasiz? :: Qoidani tinch paytda yozib qo'yaman: qaysi narxda olaman, qaysi narxda sotaman.|Hayajon yoki qo'rquv paytida esa bir kun kutaman.
+@5
+M Iqtisodiy odam omonat tanlasa, hamma bankning foizi, muddati va xavfini bilib, eng foydalisini oladi.|Bank binosi chiroyli ekani yoki qo'shnisi qaysi bankka borishi unga ta'sir qilmaydi.|Real odam esa ko'pincha aynan qo'shnisi aytgan bankka boradi.
+S Bu model noto'g'ri bo'lsa, nega o'rganamiz? :: U ideal o'lchov: real qaror undan qancha uzoqligini shu bilan bilamiz.|Oddiy, takroriy qarorlarda u natijani yaxshi taxmin ham qiladi.
+S Kutilayotgan naflilik nima? :: Har bir natijaning nafi uning ehtimoliga ko'paytirilib, qo'shib chiqiladi.|Odam shu yig'indisi eng katta variantni tanlaydi.
+@6
+M Sug'urta kompaniyasi 10 ming mashinadan taxminan 200 tasi avariyaga uchrashini statistikadan biladi, bu risk.|Hech kim ko'rmagan yangi ilovaga pul qo'ygan investor esa muvaffaqiyat ehtimolini bilmaydi, bu noaniqlik.
+S Ellsberg paradoksini sodda tushuntiring. :: Bir idishda 50 ta qizil va 50 ta qora shar bor, ikkinchisida ranglar nisbati noma'lum.|Ko'pchilik birinchi idishni tanlaydi, chunki noma'lum ehtimoldan qochadi.
+S Amalda bu farq nimaga kerak? :: Riskni hisoblab, sug'urta qilish mumkin.|Noaniqlikda esa zaxira ushlab, kichik qadam bilan boshlash kerak.
+@7
+M Talaba stipendiyasini qaysi bankka qo'yishni o'ylab o'tirmaydi, universitetga eng yaqin bankka boradi.|Bu evristika: vaqt tejaldi.|Lekin narigi ko'chadagi bankda foiz 3 punkt yuqori bo'lsa, u shu farqni bilmasdan yo'qotadi.
+S Vakillik evristikasi nima? :: Odam narsani tayyor qolipga o'xshashligiga qarab baholaydi.|Masalan, "o'sgan kompaniya yana o'sadi" deb o'ylaydi.
+S Mavjudlik evristikasi nima? :: Tez esga tushgan voqea ko'p uchraydigandek tuyuladi.|Masalan, yangilikda bankrotlikni ko'p ko'rgan odam hamma kompaniyadan qo'rqadi.
+@8
+M Do'konda kurtkaga "eski narxi 900 ming, yangi narxi 500 ming" deb yozilgan.|900 ming langar bo'lib, 500 ming arzon tuyuladi, holbuki yonidagi do'konda u 400 ming turadi.|Investor ham "aksiya 100 dan 60 ga tushdi" deb, uni o'ylamasdan arzon deb biladi.
+S Langarni yo'qotishdan qochishdan qanday ajratasiz? :: Langar – bahoning birinchi raqamga yopishib qolishi.|Yo'qotishdan qochish – zararni tan olishning og'irligi.|Zararli aksiyada ikkalasi ko'pincha birga ishlaydi.
+S Langarga tushmaslik uchun nima qilasiz? :: Avval narxga qaramasdan qiymatni o'zim hisoblayman, keyin bozor narxini ochaman.|Sotib olgan narximni qarorga aralashtirmayman.
+@9
+M Oila "kreditga faqat uy olamiz, telefon emas" degan sodda qoida qo'ygan.|Bu foydali evristika: har safar bahslashmaydi va keraksiz qarzdan saqlanadi.|Lekin "tanish sotuvchi aldamaydi" degan qoida bilan mashina olsa, tekshirmagani uchun aldanishi mumkin.
+S Qachon evristikani to'xtatish kerak? :: Summa katta, qaror qaytarilmas yoki vaziyat notanish bo'lsa.|Bunday paytda hisob-kitob va kamida uchta variantni solishtirish kerak.
+S Professional ham evristikadan foydalanadimi? :: Ha, tajribali treyder ham sodda qoidalardan foydalanadi.|Farqi shuki, u qoidasini natija bilan tekshirib, yangilab turadi.
+@10
+M Uyi 500 million so'm turadigan odam yiliga 2 million to'lab, uni yong'indan sug'urtalaydi.|Yong'in ehtimoli mingdan bir bo'lsa, o'rtacha zarar 500 ming so'm, ya'ni sug'urta undan qimmat.|Lekin uysiz qolish shunchalik og'irki, odam baribir sug'urtani oladi.
+S Kutilayotgan qiymat va kutilayotgan naflilikning farqi nima? :: Kutilayotgan qiymat – o'rtacha pul miqdori.|Kutilayotgan naflilik – shu pul odamga beradigan qoniqishning o'rtachasi.|Shuning uchun ikki odam bir xil lotereyani har xil baholaydi.
+S Tranzitivlik nima? :: Agar A ni B dan, B ni C dan afzal ko'rsam, A ni C dan ham afzal ko'rishim kerak.|Bu xohishlarning izchilligini bildiradi.
+@11
+M Bir odam uyini sug'urtalaydi, ya'ni riskdan qochadi, shu kuniyoq lotereya chiptasi oladi, ya'ni riskni qidiradi.|Klassik nazariya buni bitta odamda izohlay olmaydi.|Istiqbollar nazariyasi esa kichik ehtimol odamga katta ko'rinishini aytadi: ham yong'in, ham yutuq.
+S Istiqbollar nazariyasining asosiy yangiligi nima? :: Odam umumiy boylikni emas, tayanch nuqtaga nisbatan yutuq va yo'qotishni baholaydi.|Yo'qotish esa xuddi shuncha yutuqdan kuchliroq seziladi.
+S Demak, eski nazariyadan voz kechish kerakmi? :: Yo'q, u qanday qaror qilish to'g'ri ekanini ko'rsatadi.|Istiqbollar nazariyasi esa odam amalda qanday qaror qilishini ko'rsatadi.
+@12
+M Nodira bozorda hamma oltin olayotganini ko'rib, jamg'armasining hammasiga oltin oldi.|Bu yerda olomon effekti ishladi.|Narx tushganda "men olgan narxga qaytadi" deb kutdi, bu langar va yo'qotishdan qochish.|Keyin pul zarur bo'lib qoldi va u zararga sotdi.
+S Kognitiv va emotsional omilning farqi nima? :: Kognitiv omil – fikrlashdagi xato, masalan langar, uni bilim va hisob bilan tuzatsa bo'ladi.|Emotsional omil – his, masalan qo'rquv, uni qoida va vaqt bilan boshqarish osonroq.
+S Bu xatolar har doim zararmi? :: Yo'q, ba'zan omad kelib, foyda ham chiqadi.|Xavfi shundaki, odam omadni to'g'ri qaror deb o'ylab, xatosini takrorlaydi.
+@13
+M Bir ko'chada uch oila farzandiga dabdabali to'y qildi.|To'rtinchi oilaning daromadi kam bo'lsa ham, "odamlar nima deydi" deb 60 million qarz oldi.|Hisob bo'yicha bu noto'g'ri, me'yor bo'yicha esa "shunday qilish kerak" edi.
+S Me'yorning foydali tomoniga misol bering. :: Gashtakda hamma navbatida pul to'laydi, garov ham, shartnoma ham yo'q.|Odamni obro'si va uyati to'lashga majbur qiladi.
+S Me'yor bilan qonunning farqi nima? :: Qonunni buzgan odamni davlat jazolaydi.|Me'yorni buzgan odam esa jamiyatdagi obro'sini yo'qotadi, jazosi ijtimoiy.
+@14
+M Ikki oshxona yonma-yon: birida navbat, ikkinchisi bo'sh.|Yangi kelgan odam ovqatini tatib ko'rmasdan navbatga turadi, chunki "boshqalar biladi" deb o'ylaydi.|Investor ham aksiyani shunday tanlasa, birinchi kelganning xatosi hammaga o'tadi.
+S Axborot kaskadi nima? :: Odam o'z ma'lumotini chetga surib, oldingi odamlarning harakatini takrorlaydi.|Shunday qilib ko'p odam bir-ikki kishining qaroriga ergashadi.
+S Taqlid har doim yomonmi? :: Yo'q, notanish shaharda ko'pchilik borgan oshxonani tanlash oqilona bo'lishi mumkin.|Lekin moliyada hamma bir vaqtda olsa, narxning o'zi oshib, foyda yo'qoladi.
+@15
+M Bir odam ikkita aksiyani 1 million so'mdan oldi.|Birinchisi 700 mingga tushdi, u "sotsam, 300 ming yo'qotaman" deb kutib o'tiraverdi.|Ikkinchisi 1 million 100 mingga chiqishi bilan sotib yubordi.|Natijada yomon aksiya qo'lida qoldi, yaxshisi ketdi.
+S Nega odam shunday qiladi? :: Zarar xuddi shuncha foydadan taxminan ikki baravar kuchli seziladi.|Sotmaguncha esa odam zararni "hali haqiqiy emas" deb o'ylaydi.
+S Dispozitsiya effekti nima? :: Bu foydali aksiyani erta sotib, zararlisini uzoq ushlab turish odati.|U yo'qotishdan qochishning bozordagi ko'rinishi.
+@16
+M Odam yangi yildan jamg'arma boshlayman deb qaror qildi.|Maosh tushgan kuni esa chegirmani ko'rib, yangi telefonni bo'lib to'lashga oldi.|U jamg'arish foydaliligini bilar edi, lekin bugungi lazzat ertangi foydadan ustun keldi.
+S Present bias nima? :: Bu bugungi kichik foydani kelajakdagi katta foydadan ustun qo'yish.|Shuning uchun odam rejani ertaga, xarajatni bugun qiladi.
+S Odamni o'z xatosidan qanday himoya qilish mumkin? :: Qarorni oldindan bog'lab qo'yish kerak, masalan maosh tushishi bilan pul avtomatik omonatga o'tsin.|Katta xaridda esa bir kun kutish qoidasi yordam beradi.
+@17
+M Telegramda "falon bank yopilyapti" degan xabar tarqaldi, manbasi yozilmagan.|Odamlar o'sha kuniyoq omonatini olgani navbatga turdi.|Ertasiga bank xabar yolg'on ekanini isbotladi, lekin shoshganlar yig'ilgan foizidan ayrildi.
+S Nega salbiy xabar kuchliroq ta'sir qiladi? :: Odam yo'qotishdan ko'proq qo'rqadi, shuning uchun xavf haqidagi xabarga tezroq e'tibor beradi.|U esda ham uzoqroq qoladi.
+S Xabarni qanday tekshirasiz? :: Uchta savol beraman: manbasi kim, sanasi qachon, kompaniya foydasiga ta'siri qancha?|Javob topilmasa, hech narsa qilmay kutaman.
+@18
+M Imtihondan yiqilgan talaba shu kuni kayfiyatini ko'tarish uchun keraksiz narsaga 500 ming sarfladi.|Ertasi kuni u bu xaridga pushaymon bo'ldi.|Odam ham, pul ham o'sha edi, faqat hissiy holat boshqa edi.
+S Stress va quvonchning ta'siri nimasi bilan farq qiladi? :: Stressda diqqat torayib, odam tez va odatiy qarorga o'tadi.|Quvonchda esa u riskni kichik ko'rib, ortiqcha tavakkal qiladi.
+S Katta qarorni qachon qilish kerak? :: Xotirjam paytda, oldindan yozilgan reja bilan.|Kuchli hissiyotda esa hech bo'lmasa ertasi kungacha kutish kerak.
+@19
+M Oshxonada mevani ko'z darajasiga, shirinlikni pastki tokchaga qo'yishdi.|Shirinlik taqiqlanmadi, lekin ko'proq odam meva oldi, bu nudge.|Agar shirinlik sotish umuman taqiqlansa, bu majburlash bo'lardi.
+S Reklama ham nudge hisoblanadimi? :: Reklama ham xulqqa ta'sir qiladi, lekin maqsadi sotuvchining foydasi.|Nudge esa odamning o'ziga foydali tanlovni osonlashtirishi kerak.
+S Jarima nudge bo'ladimi? :: Yo'q, jarima variantning narxini o'zgartiradi.|Nudge esa narxni ham, tanlovlar ro'yxatini ham sezilarli o'zgartirmaydi.
+@20
+M Universitet 1000 talabaning yarmiga kontrakt muddati haqida SMS yubordi, yarmiga yubormadi.|SMS olganlarning 90 foizi, olmaganlarning 84 foizi vaqtida to'ladi.|Demak, eslatma samarasi 6 foiz punkt.
+S Nega guruhlar tasodifiy bo'linishi kerak? :: Eslatmani faqat intizomli mijozlar so'rab olsa, natija eslatmadanmi yoki intizomdanmi, bilib bo'lmaydi.|Tasodifiy bo'lishda guruhlar o'xshash bo'ladi, farqni faqat nudge beradi.
+S Foiz bilan foiz punktning farqi nima? :: Kechikish 12 foizdan 9 foizga tushsa, bu 3 foiz punkt.|Lekin boshidagi darajaga nisbatan u 25 foiz kamaygan bo'ladi.
+@21
+M Ilova "har oy 100 ming jamg'arasizmi?" deb so'raydi va "Ha" ham, "Yo'q" ham bir xil kattalikda turadi, bu halol.|Agar "Yo'q" tugmasi mayda va kulrang bo'lsa, tanlov qog'ozda bor, amalda esa yashirilgan bo'ladi.
+S Nudge manipulyatsiyaga qachon aylanadi? :: Maqsadi yashirilsa, rad etish qiyinlashsa yoki foydasi faqat tashkilotga tegsa.|Oddiy sinov bor: usulni odamga ochiq aytsangiz, u xafa bo'lmaydimi?
+S Kim tekshirishi kerak? :: Avval tashkilotning o'zi mijoz shikoyatlari va chiqib ketish soniga qaraydi.|Undan tashqari, mustaqil nazorat organi bo'lgani ma'qul.
+@22
+M Sayt bir oylik bepul obunani ochib beradi, keyin pulni avtomatik yecha boshlaydi.|Bekor qilish uchun esa ish vaqtida qo'ng'iroq qilish kerak.|Yosh odam buni topadi, keksa odam esa oylab to'lab yuradi: ham manipulyatsiya, ham tengsizlik bor.
+S Paternalizm nima? :: Bu "sizga nima yaxshiligini men bilaman" deb odam o'rniga qaror qilish.|Nudge yumshoq paternalizm deyiladi, chunki rad etish huquqi saqlanadi.
+S Dark pattern nudge'dan nimasi bilan farq qiladi? :: Nudge foydali yo'lni osonlashtiradi, dark pattern esa odamni o'ziga zararli yo'lga chalg'itadi.|Vositasi o'xshash, maqsadi teskari.
+@23
+M Soliq idorasi fuqaroga "deklaratsiyangiz to'ldirilgan, tekshirib tasdiqlang" degan xabar yuboradi.|Odam bir soat hujjat to'ldirmaydi, bir necha daqiqada tasdiqlaydi.|Lekin shaklda xato bo'lsa, u birdan minglab odamga o'tadi, shuning uchun tuzatish yo'li oson bo'lishi kerak.
+S Bumerang effekti nima? :: Odamga "qo'shnilaringiz ko'proq ishlatadi" desangiz, tejamkor odam ham iste'molini oshirishi mumkin.|Shuning uchun unga "siz yaxshi natija ko'rsatyapsiz" degan maqtov ham qo'shiladi.
+S Nudge qonun o'rnini bosa oladimi? :: Yo'q, u kichik xulqiy to'siqni yengillashtiradi.|Daromad yetishmasligi yoki monopoliya kabi muammoga esa qonun va islohot kerak.
+@24
+M Do'konda kassa yoniga saqich va shokolad qo'yiladi.|Odam ularni olmoqchi emas edi, lekin navbatda turib, bittasini oladi.|Narx ham, tovar ham o'zgarmadi, faqat joylashuv o'zgardi, bu tanlov arxitekturasi.
+S Tanlov arxitektori kim? :: Variantlarni qanday ko'rsatishni hal qiladigan har qanday odam.|Bank ilovasi dizayneri ham, menyu tuzgan oshxona egasi ham shunday.
+S Neytral taqdimot bo'lishi mumkinmi? :: Deyarli yo'q, chunki qaysidir variant baribir birinchi turadi.|Shuning uchun savol "ta'sir qilamizmi?" emas, "qanday halol ta'sir qilamiz?" bo'ladi.
+@25
+M Kinoteatrda popkorn faqat ikki xil edi: kichigi 20 ming, kattasi 40 ming, ko'pchilik kichigini olardi.|Keyin 37 minglik o'rtacha idish qo'shildi.|Endi "3 ming qo'shsam, kattasi ekan" deb, ko'proq odam kattasini oladigan bo'ldi.
+S Framing nima? :: Bu bir xil mazmunni turlicha ifodalab, qarorni o'zgartirish.|Masalan, "90 foiz saqlanadi" va "10 foiz yo'qoladi" bir narsa, lekin taassuroti boshqa.
+S Variantlar soni nechta bo'lgani yaxshi? :: Qat'iy son yo'q, lekin ko'pincha uch-beshta aniq variant yetarli.|Asosiysi, ularni bir xil mezon bilan solishtirib bo'lsin.
+@26
+M Telefon sozlamalarini ko'pchilik zavoddan qanday kelgan bo'lsa, shundayligicha ishlatadi.|Bank kartasida "SMS xabar oyiga 5 ming so'm" oldindan yoqilgan bo'lsa, odam uni o'chirmaydi.|Bir yilda 60 ming so'm bilinmasdan ketadi.
+S Default nega shunchalik kuchli? :: O'zgartirish uchun vaqt va harakat kerak, odam esa keyinga suradi.|Bundan tashqari, u default'ni tavsiya deb qabul qiladi.
+S Yaxshi default qanday bo'ladi? :: U ko'pchilikning manfaatiga mos, ochiq yozilgan va bir bosishda o'zgaradigan bo'ladi.|Masalan, qog'oz chek o'rniga elektron chek.
+@27
+M Dilshod har oy "qolganini jamg'araman" der edi, lekin oy oxirida hech narsa qolmasdi.|Bank unga maosh tushgan kuni 10 foizni avtomatik o'tkazishni taklif qildi.|4 million maoshdan bir yilda 4 million 800 ming yig'ildi, u esa odatini deyarli o'zgartirmadi.
+S "Ertaga ko'proq jamg'ar" dasturi nega ishlagan? :: Odam bugun hech narsa yo'qotmaydi, ulush faqat maosh oshganda ko'payadi.|Keyin inersiya yordam beradi: bir marta rozi bo'lgan odam dasturda qoladi.
+S Bunday tizimning xavfi bormi? :: Ha, foiz juda past qo'yilsa, odam shu yetarli deb o'ylaydi.|Qarzi bor odam uchun esa avval qimmat kreditni yopish foydaliroq bo'lishi mumkin.
+@28
+M Universitetda kontrakt to'lovi uchun talaba kassaga borib, navbat kutadi va ba'zan muddatni o'tkazib yuboradi.|Men 3 kun oldin summa, sana va to'lov havolasi bor xabar yuborishni taklif qilaman.|Talaba telefonidan bir necha daqiqada to'laydi, hech kim majburlanmaydi.
+S Taklifingiz ishlaganini qanday bilasiz? :: Avval bitta fakultetda sinab, boshqasi bilan solishtiraman.|Kechikkan to'lovlar ulushi kamaysa, hammaga joriy qilaman.
+S Eng arzon o'zgarish qaysi? :: Eslatma: u tayyor tizim orqali yuboriladi va deyarli xarajat talab qilmaydi.|Shuning uchun birinchi shundan boshlayman.
+@29
+M Aka-uka 50 milliondan meros oldi.|Akasi yaqinda do'stining bankrot bo'lganini ko'rgani uchun hammasini omonatga qo'ydi.|Ukasi esa tanishining aksiyadan boyiganini eshitib, hammasiga aksiya oldi.|Raqamlar bir xil edi, qarorni ularning tajribasi belgiladi.
+S Risk psixologiyasi oddiy risk tahlilidan nimasi bilan farq qiladi? :: Risk tahlili xavfni raqam bilan o'lchaydi.|Risk psixologiyasi esa odam shu raqamni qanday his qilishini o'rganadi.
+S Bu bilim bankka nega kerak? :: Bank mijozga uning riskka chidamiga mos mahsulot taklif qila oladi.|Shunda narx tushganda mijoz vahima qilib, hammasini sotmaydi.
+@30
+M Bir odam samolyot halokati haqidagi xabarni ko'rib, safarga mashinada ketdi, holbuki yo'lda xavf kattaroq.|Shu odam mashinasini esa sug'urta qilmadi, chunki "menda avariya bo'lmaydi" deb o'yladi.|Bitta odamda ikki xato: mavjudlik va ortiqcha optimizm.
+S O'yinchi xatosi nima? :: Bu mustaqil hodisalarda "endi navbat keldi" deb o'ylash.|Tanga besh marta gerb tushsa ham, oltinchi marta ehtimol baribir 50 foiz.
+S Riskni obyektiv baholashning eng oddiy yo'li nima? :: Avval statistikaga qarash: yuztadan nechtasida shunday bo'ladi?|Keyin eng yomon holatda qancha yo'qotishimni hisoblash.
+@31
+M Bobom pulini bankka ishonmay, uyda saqlaydi va buni xavfsiz deb biladi.|Narxlar yiliga 10 foiz oshsa, 10 million so'mga bir yildan keyin taxminan 9 millionlik tovar keladi.|U his qilgan xavf nolga teng, haqiqiy xavf esa bor.
+S Obyektiv riskni qanday o'lchaydilar? :: Ehtimol va zarar miqdori bilan, masalan narx tebranishi yoki qaytmagan kreditlar ulushi bilan.
+S Subyektiv idrok nega xato qiladi? :: Odam o'zi boshqarayotgan yoki tanish xavfni kichik ko'radi.|Yangi, dahshatli va nazoratidan tashqaridagi xavfni esa kattalashtiradi.
+@32
+M Investor birinchi bitimda 500 ming, ikkinchisida 700 ming foyda ko'rdi.|U "yutilgan pul, baribir meniki emas edi" deb, uchinchisida hammasini xavfli aksiyaga tikdi.|Pul yo'qoldi, holbuki yutilgan 1 million 200 ming ham haqiqiy pul edi.
+S Uy puli effekti nima? :: Odam yutgan pulini o'zinikidek emas, qimorxonaning pulidek ko'radi.|Shuning uchun uni osonroq xavfga tikadi.
+S Yo'qotishdan keyin odam nima qiladi? :: Ko'pincha ehtiyotkor bo'ladi.|Lekin zararini to'liq qaytarish imkoni ko'rinsa, aksincha, riskni oshirishi mumkin.
+@33
+M 23 yoshli talaba oyiga 300 ming so'mni indeks fondiga qo'yadi: narx tushsa ham, kutishga vaqti ko'p.|Nafaqaga ikki yil qolgan amakisi esa xuddi shu pulni omonatga qo'yadi.|Ikkalasi ham oqilona, chunki pul kerak bo'ladigan vaqti har xil.
+S Ta'lim odamni har doim ehtiyotkor qiladimi? :: Yo'q, chuqur bilim riskni to'g'ri o'lchashga yordam beradi.|Yuzaki bilim esa ortiqcha ishonch berib, riskni oshirishi mumkin.
+S Madaniyat qanday ta'sir qiladi? :: Oilasi qo'llab turadigan odam yiqilsa ham suyanchig'i bor, shuning uchun riskni osonroq oladi.|Ishonch past joyda esa odamlar naqd pul va uyni afzal ko'radi.
+@34
+M Sotuvchi xaridorga "bu narx faqat 10 daqiqa, hozir imzolang" deydi.|Xaridor shoshib, oylik to'lovni ko'radi, lekin umumiy summani so'ramaydi.|Uyga borib hisoblasa, telefonni bir yarim baravar narxga olgan ekan.
+S Stressda nega yo'qotayotgan odam yanada tavakkal qiladi? :: U zararni tan olishdan ko'ra, uni birdan qaytarish imkonini afzal ko'radi.|Stress esa sovuqqon hisobni yana susaytiradi.
+S Marja chaqiruvi nima? :: Broker qarzga savdo qilgan odamdan qo'shimcha pul so'raydi.|Pul kiritilmasa, pozitsiya majburan yopiladi.
+@35
+M Do'stim menga o'yin taklif qildi: tanga gerb tushsa 200 ming beradi, raqam tushsa 100 ming olaman deydi.|O'rtacha hisobda bu menga 50 ming foyda.|Riskdan qochuvchi odam baribir rad etadi, riskka moyil odam esa darhol rozi bo'ladi.
+S Riskka befarq odam kim? :: U faqat o'rtacha natijaga qaraydi, tebranishga e'tibor bermaydi.|Aniq 50 million bilan 50 foiz ehtimolli 100 million unga bir xil.
+S Bitta odam ikkalasi ham bo'la oladimi? :: Ha, yutuqda u aniq foydani tanlaydi, zararda esa uni qaytarish uchun tavakkal qiladi.|Buni istiqbollar nazariyasi ko'rsatgan.
+@36
+M Bir kunda ikki sarlavha chiqdi: "Bozordan 1 trillion dollar bug'lanib ketdi" va "Indeks 2 foiz pasaydi".|Voqea bitta, lekin birinchisini o'qigan odam aksiyasini sotdi, ikkinchisini o'qigani esa kutdi.
+S Ommaviy axborot foyda ham keltiradimi? :: Ha, xolis xabar yashirin muammoni ochadi va narxni to'g'rilaydi.|Zararni ko'pincha xabarning o'zi emas, shoshma reaksiya beradi.
+S Investor yangilikni qanday o'qishi kerak? :: Foizga, manbaga va kompaniya foydasiga ta'siriga qarab.|Sarlavhaning o'ziga qarab savdo qilmasligi kerak.
+@37
+M Sardorning uch do'sti kriptoga pul qo'ydi, u ham orqada qolmaslik uchun 5 million qo'ydi, bu guruh bosimi.|Narx tushib, 2 million yo'qotgach, uni qaytarish uchun yana 5 million qarz oldi, bu yo'qotish ta'siri.|Ikkala qadamda ham u hisob-kitob qilmadi.
+S Guruh nega yakka odamdan xavfliroq qaror qilishi mumkin? :: Javobgarlik bo'linib ketadi va hech kim o'zini aybdor sezmaydi.|Bundan tashqari, xavotirini aytgan odam qo'rqoqdek ko'rinishdan uyaladi.
+S Himoya usullari nega har xil? :: Guruhga qarshi mustaqil fikr kerak: qarorni majlisdan oldin yozib qo'yish.|Yo'qotishga qarshi esa oldindan qo'yilgan sotish chegarasi kerak.
+@38
+M Bank modeli "narx bir kunda 10 foizdan ko'p tushmaydi" deb hisoblagan va zaxirani shunga qarab qo'ygan.|Vahima boshlanib, hamma birdan sotgach, narx 25 foiz tushdi va zaxira yetmadi.|Model raqamni bilardi, lekin qo'rqqan odamni bilmasdi.
+S Stress-test nima? :: Bu "eng yomon holat bo'lsa, bank chidaydimi?" degan sinov hisobi.|Unga odamlarning birdan pul olishini ham qo'shish kerak.
+S Oddiy odamga bundan nima foyda? :: U bozor modelidan ham, mutaxassis va'dasidan ham ko'r-ko'rona foydalanmaydi.|Yomon kun uchun zaxira qoldiradi.
+@39
+M Investor aksiya olishdan oldin daftariga yozdi: "100 mingdan olaman, 90 mingga tushsa sotaman, kapitalimning 5 foizini qo'yaman".|Narx 90 mingga tushganda u bahslashmadi, qoidasini bajardi va zararni kichik qoldirdi.
+S Kundalik nima beradi? :: Unda qarorning sababi va kayfiyatim yozib boriladi.|Bir necha oydan keyin qaysi xatoni takrorlayotganim ko'rinadi.
+S Stop-loss kamchiligi bormi? :: Ha, narx vaqtincha tushib, keyin qaytsa, pozitsiya bekorga yopilishi mumkin.|Shunga qaramay, u katta zararning oldini oladi.
+@40
+M Tanishim telefonida reklama ko'rdi: "kuniga 5 foiz daromad, kafolat beramiz".|U qiziqib, 3 million o'tkazdi, bir haftadan keyin sayt yopildi.|Risk psixologiyasini bilgan odam "kafolat" va "tez boyish" so'zlari yonma-yon tursa, darhol shubhalanadi.
+S Texnologiya riskni kamaytirmaydimi? :: Hisoblash va solishtirishni osonlashtiradi, bu foydasi.|Lekin savdo bir bosishda bo'lgani uchun o'ylashga vaqt qolmaydi.
+S Eng avval kim o'rganishi kerak? :: Menimcha, yoshlar, chunki ular ilova va kreditdan ko'p foydalanadi, tajribasi esa kam.
+@41
+M Ikki kompaniya bir xil loyihani ko'rib chiqdi.|Birinchisida rahbar "menga ishoning" deb, qarz olib boshladi.|Ikkinchisida loyiha uchta ssenariy bilan tekshirilib, yomon holatda foizni qoplamasligi bilindi va rad etildi.|Farqni raqam emas, rahbarning ortiqcha ishonchi berdi.
+S Agentlik muammosidan farqi nima? :: Agentlik muammosida menejer o'z manfaatini bilib turib ustun qo'yadi.|Xulqiy xatoda esa u kompaniyaga foyda qilyapman deb chin dildan adashadi.
+S Investor xatosi kompaniyaga qanday ta'sir qiladi? :: Kayfiyat baland bo'lsa, aksiya qimmatlashadi va kompaniya osonroq pul yig'adi.|Kayfiyat tushsa, yaxshi kompaniya ham mablag' topa olmaydi.
+@42
+M Ikki direktorda 10 milliarddan bo'sh pul bor.|Ortiqcha ishongani darhol yangi zavod boshladi va ustiga qarz ham oldi.|Juda ehtiyotkori esa pulni ikki yil hisobda ushlab, foydali bozorni raqibga berib qo'ydi.|Ikkalasi ham xato qildi, faqat teskari tomonga.
+S Ortiqcha ishonchni qanday aniqlash mumkin? :: Prognozlarini natija bilan solishtirib: doim oshirib aytgan bo'lsa, bu belgi.|Malmendier va Teyt rahbarning o'z kompaniyasi aksiya va opsionlarini juda uzoq ushlab turishiga qaragan.
+S Kengashning vazifasi nima? :: Rahbardan muqobil variant va yomon ssenariyni talab qilish.|Shunda qaror bitta odamning xarakteriga bog'lanib qolmaydi.

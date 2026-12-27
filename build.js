@@ -19,6 +19,10 @@ function block(b, id) {
 const QT = {}; rd('data/savollar.txt').split('\n').filter(Boolean).forEach(l => { const m = l.match(/^(\d+)\. (.*)$/); QT[m[1]] = uz(m[2]); });
 const Q = [], W = [], split = f => rd(f).split(/^@/m).slice(1);
 ['q1', 'q2', 'q3', 'q4', 'q5'].flatMap(f => split(`data/${f}.txt`)).forEach(b => { const n = +b.split('\n')[0]; Q.push({ t: 'q', id: n - 1, q: QT[n], ...block(b, 'S' + n) }); });
+// "Ustoz so'rasa": M – misol, S – qo'shimcha savol :: javobi. Bahoga ta'sir qilmaydi
+['ustoz1', 'ustoz2', 'ustoz3', 'ustoz4', 'ustoz5'].flatMap(f => split(`data/${f}.txt`)).forEach(b => { const L = b.trim().split('\n'), n = +L[0], q = Q[n - 1]; if (!q || q.u) return errs.push('Ustoz ' + L[0]);
+  q.u = L.slice(1).map(l => { const [h, a] = l[0] === 'M' ? ['Misol keltiring.', l.slice(2)] : l.slice(2).split(' :: '); return { q: uz(h), a: (a || '').split('|').map(uz) }; }); });
+Q.forEach(q => { if (!q.u || q.u.length !== 3 || q.u.some(z => z.a.some(s => s.length < 8))) errs.push('Ustoz so‘rasa to‘liq emas: ' + (q.id + 1)); });
 split('data/atamalar.txt').forEach(b => { const m = b.split('\n')[0].match(/^(\d+) (.*?) \| (.*)$/); W.push({ t: 'w', id: m[1] - 1, q: uz(m[2]), e: m[3], ...block(b, 'A' + m[1]) }); });
 Q.forEach((q, i) => q.id !== i && errs.push('Savol tartibi ' + (i + 1))); W.forEach((q, i) => q.id !== i && errs.push('Atama tartibi ' + (i + 1)));
 const V = rd('data/variantlar.txt').split('\n').filter(Boolean).map(l => l.split(': ')[1].split(' ').map(x => x - 1));

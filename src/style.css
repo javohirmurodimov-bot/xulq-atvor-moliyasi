@@ -100,7 +100,7 @@ mark{background:var(--hisoft);color:inherit;border-radius:5px;padding:.08em .22e
 
 /* uzun o'zbekcha savollar uchun kichikroq o'lcham */
 .itemhead.xl h1{font-size:clamp(25px,6.7vw,38px);line-height:1.06}.ask.xl{font-size:clamp(27px,7.2vw,42px)!important;line-height:1.05}.itemhead.xl h1,.ask.xl{text-wrap:pretty}
-.key.main{background:var(--tonef);color:var(--on)}.srcs{border:0!important}.srcs summary{min-height:44px}.src{display:block;padding:var(--s2) 0;text-decoration:none}.src .b{display:block;text-decoration:underline;text-decoration-color:color-mix(in srgb,currentColor 35%,transparent);text-underline-offset:4px}.src:active{opacity:.6}
+.key.main{background:var(--tonef);color:var(--on)}.ustozs>div{margin-top:var(--s4)}.ustozs summary{padding:var(--s2) 0}.ustozs summary svg{flex:none}.ustozs .btn{margin-top:var(--s3)}.srcs{border:0!important}.srcs summary{min-height:44px}.src{display:block;padding:var(--s2) 0;text-decoration:none}.src .b{display:block;text-decoration:underline;text-decoration-color:color-mix(in srgb,currentColor 35%,transparent);text-underline-offset:4px}.src:active{opacity:.6}
 .vars{display:grid;grid-template-columns:repeat(auto-fill,minmax(50px,1fr));gap:6px}.var{min-height:56px;border-radius:14px;background:var(--sf2);display:grid;place-content:center;justify-items:center;font-stretch:78%;font-weight:800;font-size:21px;line-height:1.05;transition:scale 160ms var(--ease)}.var:active{scale:.94}.var small{font-size:14px;font-weight:700;font-stretch:90%}.var.c5,.var.c4,.var.c3,.var.c2{background:var(--cp);color:var(--on)}.var.on{box-shadow:inset 0 0 0 3px var(--ink)}@media(hover:hover) and (pointer:fine){.var:hover{box-shadow:inset 0 0 0 2px var(--ink)}}
 
 /* ---- Javob berish: bitta savol, bitta rang, bitta tugma ---- */

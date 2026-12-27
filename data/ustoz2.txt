@@ -1,0 +1,168 @@
+@43
+M Mebel sexi yiliga 2 milliard foyda ko'rardi, rahbar "keyingi yil 4 milliard bo'ladi" deb katta kredit oldi va yillik foizi 3 milliard chiqdi.|Foyda 2 milliard 200 million bo'ldi, foizga ham yetmadi.|Xato kreditning o'zida emas, faqat yaxshi holatni hisoblashda edi.
+S Nega u aksiya chiqarmaydi? :: U "aksiyamiz bundan qimmat turadi, bozor bizni tushunmayapti" deb o'ylaydi.|Shuning uchun aksiyani arzonga bergisi kelmaydi va qarzni tanlaydi.
+S Qarz limiti qanday qo'yiladi? :: Masalan, "sotuv 30 foiz tushsa ham foizni to'lay olamiz" degan qoida bilan.|Limit loyiha boshlanishidan oldin yozilishi kerak.
+@44
+M Oshxona egasi yangi filialga 300 million sarfladi, filial esa har oy 10 million zarar qilyapti.|U "shuncha pul sarfladim-ku" deb yana bir yil ushlab turdi va 120 million qo'shimcha yo'qotdi.|300 million baribir qaytmas edi, qaror faqat kelajakka qarab qilinishi kerak edi.
+S Sarflangan xarajat tuzog'i nima? :: Bu qaytmaydigan pul tufayli zararli ishni davom ettirish.|To'g'ri savol: "bugun noldan boshlasam, shu loyihaga pul qo'yarmidim?"
+S NPV nima? :: Loyihadan kelajakda keladigan pulning bugungi qiymatidan xarajatni ayirsak, NPV chiqadi.|U noldan katta bo'lsa, loyiha qiymat yaratadi.
+@45
+M Kompaniya hisobotida "risklar kam" deb yozdi va obligatsiyasini arzon foizga sotdi.|Bir yildan keyin asosiy mijozi ketib qolgani, rahbar buni oldindan bilgani ochildi.|Narx tushdi, eng yomoni – investorlar boshqa halol kompaniyalarga ham ishonmay qo'ydi.
+S Bozor samaradorligi nimani anglatadi? :: Narx mavjud axborotni to'g'ri aks ettirishini va pul eng foydali joyga borishini.|Yashirilgan risk ikkalasini ham buzadi.
+S Audit bu yerda qanday yordam beradi? :: Mustaqil auditor rahbarning optimizmidan holi ko'z bilan qaraydi.|Shunda investor faqat va'daga emas, tekshirilgan raqamga tayanadi.
+@46
+M Kompaniya "bir marta maxsus dividend beramiz" deb e'lon qildi.|Investorlar "endi har yili shuncha bo'ladi" deb tushunib, narxni 15 foiz ko'tardi.|Keyingi yili oddiy dividend chiqqach, narx orqaga qaytdi: kompaniya emas, talqin xato edi.
+S Signal nega kerak? :: Investor kompaniyaning ichini ko'rmaydi, shuning uchun harakatiga qarab xulosa qiladi.
+S Kompaniya noto'g'ri talqinning oldini qanday oladi? :: Qaror bilan bir vaqtda sababini, summasini va muddatini ochiq yozadi.|Bo'shliq qoldirilsa, uni mish-mish to'ldiradi.
+@47
+M Ikki do'kon tarmog'i bir xil 10 milliarddan foyda qildi.|Optimist rahbar 7 milliard dividend va'da qildi, keyingi yil foyda 6 milliardga tushib, va'dasini buzdi.|Pessimist rahbar 1 milliard berib, qolganini bekor ushlab turdi va aksiyadorlarni norozi qildi.
+S Qaysi biri yomonroq? :: Ikkalasi ham zararli, lekin dividendni keyin qisqartirish bozorda odatda kuchliroq salbiy reaksiya beradi.
+S Barqaror siyosat qanday ko'rinadi? :: Dividend bir necha yillik o'rtacha foydaga bog'lanadi.|Yaxshi yilda birdan oshmaydi, yomon yilda birdan tushmaydi.
+@48
+M IT kompaniyalar juda mashhur bo'lgan yili bir startap aksiyasining 10 foizini 20 milliardga sotdi.|Ikki yildan keyin kayfiyat tushdi va xuddi shu 10 foiz uchun 6 milliard taklif qilishdi.|Kompaniya deyarli o'zgarmagan edi, bozor kayfiyati o'zgargan edi.
+S Market timing nima? :: Aksiyani qimmat paytda chiqarib, arzon paytda qayta sotib olishga urinish.
+S Buning kimga zarari bor? :: Qimmat paytda aksiya olgan yangi investorga.|Keyin narx tushganda u zarar ko'radi va kompaniyaga ishonchi kamayadi.
+@49
+M "Zavodda yong'in chiqibdi" degan mish-mish tarqalib, aksiya 100 mingdan 85 mingga tushdi.|Qarzga savdo qilganlarning pozitsiyasi yopilib, narx 75 mingga yetdi.|Kechqurun yong'in kichik ombordaligi ma'lum bo'ldi va ertasiga narx 97 mingga qaytdi.
+S Savdoni vaqtincha to'xtatish nima beradi? :: Odamlarga o'ylash va xabarni tekshirishga vaqt beradi.|Vahima zanjiri uziladi.
+S Vahimada kim yutadi? :: Naqd zaxirasi bor va kompaniya qiymatini oldindan hisoblab qo'ygan investor.|U qo'rquvdan emas, narxdan foydalanadi.
+@50
+M Kengashda direktor "bu bozorga kiramiz" dedi, moliyachi raqamlar to'g'ri kelmasligini bilardi, lekin jim turdi.|Bir yildan keyin kompaniya 5 milliard zarar ko'rdi.|Majlis bayonnomasida esa "hamma bir ovozdan rozi" deb yozilgan edi.
+S Guruhbozlikni qanday sezish mumkin? :: Muhim qaror savolsiz va juda tez qabul qilinsa, bu belgi.|Kimdir qarshi gapirsa, kulishsa yoki gapini kesishsa, bu ham belgi.
+S Rahbar nega oxirida gapirishi kerak? :: U birinchi gapirsa, fikri hammaga langar bo'ladi.|Oxirida gapirsa, avval mustaqil fikrlar eshitiladi.
+@51
+M Aksiya 80 mingga chiqqan paytda rahbar "bu hali arzon" deb 40 milliardga qayta sotib oldi.|Bir yildan keyin narx 50 mingga tushdi, ya'ni pul qiymatining 15 milliardi yo'qoldi.|Shu payt pul kerak bo'lib, kompaniya qimmat kredit oldi.
+S Buyback qachon foydali? :: Aksiya haqiqatan arzon, naqd pul ortiqcha va foydaliroq loyiha yo'q bo'lganda.
+S Bir aksiyaga foyda nega oshadi? :: Umumiy foyda o'zgarmaydi, lekin aksiyalar soni kamayadi.|Shuning uchun foyda kamroq aksiyaga bo'linadi.
+@52
+M Qurilish avj olgan yili kompaniya uchta yangi uy boshlab, hammasini kreditga qurdi.|Raqiblar ham shunday qildi va bozorda uylar ko'payib ketdi.|Narx 20 foiz tushgach, uylar sotilmay qoldi, kredit foizi esa har oy yurdi.
+S Yaxshi paytda nega zaxira yig'ish qiyin? :: Hamma o'sayotganda pulni bekor ushlash xatodek ko'rinadi.|Rahbar raqibdan orqada qolishdan qo'rqadi.
+S Loyihani qaysi narxda hisoblash kerak? :: Cho'qqidagi narxda emas, bir necha yillik o'rtacha narxda.|Shunda ham foydali bo'lsa, boshlash mumkin.
+@53
+M Bir shaharda beshta bank uy krediti berishni yengillashtirdi, chunki raqibi shunday qildi.|Uy narxi oshdi, hamma "mana, biz haq edik" dedi.|Narx tushganda beshala bank bir vaqtda uylarni sotuvga chiqardi va narxni o'zlari yanada tushirdi.
+S Nega hamma bir xil xato qiladi? :: Hamma bir xil ma'lumotga, bir xil bonusga va bir-biriga qaraydi.|Shuning uchun xatolar bir-birini yo'qotmaydi, qo'shilib ketadi.
+S Bonusning bunga aloqasi nima? :: Bonus shu yilgi foydaga berilsa, menejer uzoq muddatli xavfni o'ylamaydi.|Uni bir necha yillik natijaga bog'lash bu muammoni kamaytiradi.
+@54
+M Kompaniya yangi do'kon loyihasiga pre-mortem o'tkazdi: "bir yil o'tdi, do'kon yopildi, nega?"|Yosh xodim "yonida avtoturargoh yo'q" deb yozdi, buni hech kim o'ylamagan ekan.|Joy o'zgartirildi, xato esa pul sarflanishidan oldin topildi.
+S Pre-mortem oddiy muhokamadan nimasi bilan yaxshi? :: Unda loyiha barbod bo'ldi deb faraz qilinadi, shuning uchun tanqid qilish uyat emas, vazifa bo'ladi.
+S Bosqichli moliyalashtirish qanday ishlaydi? :: 10 milliardning avval 2 milliardi beriladi, natija bo'lsa, keyingisi ochiladi.|Loyiha ishlamasa, qolgan pul saqlanib qoladi.
+@55
+M Mukammal bozorda 1 million so'mlik aksiyasi bor odam 50 ming dividend oladimi yoki shuncha aksiyasini sotadimi, boyligi bir xil.|Real hayotda esa sotish uchun komissiya to'laydi, soliq boshqacha, dividend qisqarsa narx ham tushadi.|Shuning uchun unga farqi bor.
+S Sun'iy dividend nima? :: Investor kompaniyadan pul kutmasdan, aksiyasining bir qismini sotib, o'ziga naqd pul qiladi.
+S Demak, Miller va Modilyani xato qilganmi? :: Yo'q, ular aynan qaysi sharoitda dividend ahamiyatsizligini ko'rsatgan.|Shu shartlar buzilgan joyda dividend muhim bo'lib qoladi.
+@56
+M Karima opa dividenddan kelgan 2 millionga bemalol sovg'a oladi.|Aksiyasi 2 millionga qimmatlashganda esa "bunga tegib bo'lmaydi" deydi.|Pul bir xil, lekin u miyasida ikki xil hamyonda turadi.
+S Catering nazariyasini sodda ayting. :: Investorlar dividendli aksiyani yaxshi ko'rib, qimmat olayotgan bo'lsa, menejer ularga shuni beradi.|Talab yo'qolsa, dividend ham kamayadi.
+S Klassik nazariya nimani tushuntira olmaydi? :: Soliqqa noqulay bo'lsa ham, nega ko'p kompaniya dividend to'lashini.|Xulqiy yondashuv buni investor ruhiyati bilan izohlaydi.
+@57
+M Nafaqadagi o'qituvchining 100 million so'mlik aksiyasi bor va yiliga 8 million dividend oladi.|O'g'li "dividendsiz aksiya ol, yiliga 8 millionligini sotib turasan" dedi.|Hisob bir xil, lekin otasi rozi bo'lmadi: aksiyasini sotish unga merosni yeyishdek tuyuldi.
+S Bu ehtiyoj noratsionalmi? :: To'liq emas, chunki u odamni kapitalni sarflab yuborishdan saqlaydi.|Noto'g'ri tomoni – faqat dividendga qarab, zaif kompaniyani tanlash.
+S Afsusdan qochish dividendga qanday bog'liq? :: Aksiyani sotgandan keyin narx oshsa, odam o'zini ayblaydi.|Dividendni sarflaganda esa bunday afsus deyarli bo'lmaydi.
+@58
+M Bozorda qo'shnim "hozir 1 million naqd olasanmi yoki bir yildan keyin balki 1 million 300 ming olasanmi?" deb so'radi.|Ko'pchilik bir millionni oladi, chunki u qo'lda.|Dividendni yaxshi ko'radigan investor ham aynan shunday fikrlaydi.
+S Bu nazariyaning zaif tomoni nima? :: Dividend to'lash biznesning riskini kamaytirmaydi.|Pul to'langach, aksiya narxi ham taxminan shuncha pasayadi.
+S Uni kim ilgari surgan, kim tanqid qilgan? :: Gordon va Lintner ilgari surgan, Miller va Modilyani tanqid qilgan.
+@59
+M Jasur bitta kompaniyadan besh yil dividend oldi va har safar shu kompaniya aksiyasini yana oldi.|Endi pulining 80 foizi bitta joyda.|Kompaniya sotuvi tushayotgan bo'lsa ham, u "bular meni hech aldamagan" deb o'zgartirgisi kelmaydi.
+S Dividendni qayta qo'yish xatomi? :: Yo'q, qayta investitsiya foydali.|Xato – o'ylamasdan hammasini faqat o'sha kompaniyaga qo'yish.
+S Umumiy daromad nima? :: Dividend va narx o'zgarishining yig'indisi.|Masalan, 6 foiz dividend olib, narx 10 foiz tushsa, aslida 4 foiz zarar.
+@60
+M Texnologiya kompaniyasi rahbari "bizning loyiha hammasidan zo'r" deb dividendni to'xtatdi va 20 milliardni yangi ilovaga sarfladi.|Ilova atigi 5 foiz daromad berdi.|Aksiyadorlar shu pulni omonatga qo'yganda ham ko'proq olar edi.
+S Foydani ichkarida qoldirish har doim xatomi? :: Yo'q, loyiha daromadi kapital narxidan yuqori bo'lsa, bu to'g'ri qaror.|Xato – daromadni tekshirmasdan ishonish.
+S Dividendni ikki baravar oshirishning xavfi nima? :: Bozor yangi darajaga o'rganadi va keyin qisqartirish yomon signal bo'ladi.|Kompaniya va'dasini saqlash uchun qarz olishi mumkin.
+@61
+M Kompaniya o'n yil davomida har yili 1000 so'mdan dividend berdi, bu yil 600 so'm berdi.|Aksiyador "400 so'mimni olib qo'yishdi" deb his qiladi, garchi 600 so'm olgan bo'lsa ham.|Boshidan 600 so'm berib kelganda, hech kim xafa bo'lmasdi.
+S Lintner nimani ko'rsatgan? :: Rahbarlar dividendni sekin oshiradi va qisqartirishdan qochadi.|Shuning uchun qisqartirish kamdan-kam va kuchli signal bo'ladi.
+S Qachon qisqartirish yaxshi xabar bo'ladi? :: Pul foydali loyihaga ketsa va kompaniya buni raqamlar bilan tushuntirsa.
+@62
+M Ikki kompaniya dividendni yarmiga tushirdi.|Birinchisining sotuvi kamaygan, qarzi ko'p va izoh bermadi, narxi 25 foiz tushdi.|Ikkinchisi "zavod quramiz, foydamiz 20 foiz oshgan" deb raqam ko'rsatdi, narxi 4 foiz tushib, tez qaytdi.
+S Avval qaysi ko'rsatkichga qaraysiz? :: Asosiy faoliyatdan kelgan pul oqimiga.|U o'sayotgan bo'lsa, qisqartirish katta ehtimol bilan reja, tushayotgan bo'lsa, muammo.
+S Vakillik evristikasi bu yerda qanday ishlaydi? :: Odam bitta bankrot bo'lgan kompaniyani eslab, buni ham unga o'xshatadi.|Aslida ikkisining holati boshqa bo'lishi mumkin.
+@63
+M Ikki do'kon bor: birinchisi egasiga har oy 5 million beradi, lekin o'smaydi.|Ikkinchisi foydasini yangi filialga qo'yadi, egasi qo'liga pul olmaydi, lekin ikki yilda do'koni uchta bo'ldi.|Pulni ko'rmagan odam ikkinchisini yomon deb o'ylashi mumkin, aslida boyligi ko'proq oshgan.
+S Bu investorlar har doim xatomi? :: Yo'q, pul samarasiz loyihalarga ketayotgan bo'lsa, shubhasi to'g'ri.|Shuning uchun qayta qo'yilgan pul qancha daromad berayotganiga qarash kerak.
+S Kimga dividendsiz aksiya mos? :: Yaqin yillarda pul kerak bo'lmagan, narx tebranishiga chidaydigan odamga.
+@64
+M Hamma "menda pul bor" deya oladi, lekin har chorakda 10 milliard dividend to'lash uchun rostdan pul kerak.|Shuning uchun bozor rahbarning nutqiga emas, to'lagan puliga ko'proq ishonadi.
+S Nega signal qimmat bo'lishi kerak? :: Arzon signalni zaif kompaniya ham bera oladi va u hech narsani bildirmaydi.|Qimmat signalni esa faqat kuchli kompaniya uzoq ushlab turadi.
+S Signal aldashi mumkinmi? :: Ha, kompaniya qarz olib dividend to'lasa, bir muddat kuchli ko'rinadi.|Shuning uchun pul oqimini ham tekshirish kerak.
+@65
+M Bitta oilada 65 yoshli bobo dividendli aksiyani tanladi, unga har chorakda dori-darmonga pul kerak.|25 yoshli nevarasi esa dividendsiz, o'sayotgan kompaniyani oldi, chunki pulga 30 yil tegmaydi.
+S Klientela effekti nima? :: Har bir dividend siyosati o'ziga mos investorlarni yig'adi.|Kompaniya siyosatini birdan o'zgartirsa, eski aksiyadorlari sotib ketadi.
+S Daromadi past odam nega dividendni ko'proq istaydi? :: Unga kundalik xarajatga qo'shimcha pul kerak bo'ladi.|Kelajakdagi o'sishni kutishga imkoni kamroq.
+@66
+M Ikki opa-singil yiliga 5 milliondan dividend oladi.|Kattasi uni sarflaydi, kichigi 10 foiz daromad bilan qayta qo'yadi.|O'n yilda kichigida taxminan 80 million yig'iladi, shundan 50 millioni dividendning o'zi, qolgani uni qayta qo'yishdan kelgan daromad.
+S Unda nega hamma qayta qo'ymaydi? :: Kimgadir pul bugun kerak, kimdir kompaniyaga ishonmaydi.|Yana odam qo'lidagi pulni kelajakdagi katta summadan yaqinroq his qiladi.
+S Murakkab foiz nima? :: Bu foizga ham foiz yozilishi.|Vaqt uzaygan sari u tobora tez o'sadi.
+@67
+M Zavod foydasi ikki yil ketma-ket tushdi, lekin rahbar "bozor qo'rqadi" deb dividendni saqlash uchun kredit oldi.|Uchinchi yili kredit ham, dividend ham og'irlik qildi va dividendni butunlay to'xtatishga to'g'ri keldi.|Birinchi yili ozgina qisqartirsa, zarar kamroq bo'lardi.
+S Status-kvo og'ishi nima? :: Bu mavjud holatni o'zgartirmaslikni xavfsiz deb bilish.|Aslida hech narsa qilmaslik ham qaror va uning ham narxi bor.
+S Maxsus dividend qanday yordam beradi? :: Kichik doimiy dividendga yaxshi yilda bir martalik qo'shimcha to'lanadi.|Keyingi yili u bo'lmasa, bozor buni qisqartirish deb qabul qilmaydi.
+@68
+M Men bo'lsam, bunday e'lon yozardim: "Foydaning 35 foizini beramiz, hisob uch yillik o'rtachadan olinadi".|Foyda bir yilda 10 dan 6 milliardga tushsa ham, dividend birdan qulamaydi.|Aksiyador nima kutishni oldindan biladi va vahima qilmaydi.
+S Aksiyadorlar fikri har xil bo'lsa-chi? :: Ko'pchilikning tarkibiga qarayman va siyosatni oldindan e'lon qilaman.|Shunda unga rozi bo'lmagan investor boshqa kompaniyani tanlaydi.
+S Eng muhim qoida qaysi? :: Ushlab tura olmaydigan dividendni va'da qilmaslik.
+@69
+M Non kompaniyasi rahbari raqiblari kompaniya sotib olayotganini ko'rib, mehmonxona sotib oldi.|Mehmonxona biznesini hech kim bilmasdi, ikki yilda 8 milliard zarar bo'ldi.|Rahbarning maoshi esa "holding kattalashdi" deb oshirilgan edi.
+S Hubris nima? :: Bu rahbarning o'z qobiliyatiga haddan tashqari ishonishi, ya'ni manmanligi.|U bozor bahosini xato deb biladi va ortiqcha to'laydi.
+S Bitimsiz variant nima? :: Shu pulga boshqa nima qilish mumkinligi: qarzni yopish, o'z biznesini kengaytirish yoki dividend berish.|Bitim shulardan yaxshiroq bo'lsagina tuziladi.
+@70
+M Auksionda besh kishi bitta do'konni olmoqchi, haqiqiy qiymati taxminan 2 milliard.|Eng ishongani 2 milliard 700 million berib yutdi.|U g'olib bo'ldi, lekin 700 million ortiqcha to'ladi, bu g'olib la'nati.
+S G'olib la'natidan qanday qochiladi? :: Yuqori chegarani auksiondan oldin yozib qo'yish va undan oshsa, chiqib ketish.
+S Bozor bitimni qanday baholaydi? :: E'lon kuni xaridor aksiyasi tushsa, investorlar narxni qimmat deb bilgan bo'ladi.|Malmendier va Teyt ortiqcha ishongan rahbarlarda bu reaksiya yomonroq ekanini topgan.
+@71
+M Ikki do'kon tarmog'i birlashib, "yiliga 10 milliard tejaymiz" dedi.|Dasturlarni birlashtirish bir yil o'rniga uch yil cho'zildi, tajribali 20 menejer ketdi.|Amalda 4 milliard tejaldi, birlashtirishga esa 9 milliard ketdi.
+S Rejalashtirish xatosi nima? :: Odam o'z loyihasining vaqti va xarajatini doim kam baholaydi.|Unga qarshi o'xshash loyihalar aslida qancha cho'zilganini ko'rish kerak.
+S Daimler va Chrysler misoli nimani ko'rsatadi? :: Ikki kuchli kompaniya ham madaniyati mos kelmasa, kutilgan foydani ola olmasligi mumkin.
+@72
+M Sohada bir yilda to'rtta yirik bitim bo'ldi.|Beshinchi kompaniya rahbari kengashga "biz ham olishimiz kerak, bozorda munosib kompaniya qolmayapti" dedi.|U nishonning foydasini emas, raqiblarning harakatini dalil qildi, bu olomon effekti.
+S Qimmat aksiya bilan sotib olish nega qulay? :: Xaridor o'z aksiyasini qimmat baholangan pul sifatida ishlatadi.|Keyin narx tushsa, sotuvchi zarar ko'radi.
+S To'lqin oxiridagi bitimlar nega yomonroq? :: Yaxshi nishonlar tugagan, narx oshgan va shoshilish ko'p bo'ladi.|Tekshiruv esa yuzaki o'tadi.
+@73
+M Rahbarga mukofot "kompaniya aylanmasi" uchun berilardi.|U zarar qilayotgan ikki zavodni sotib oldi: aylanma ikki baravar oshdi, foyda esa kamaydi.|Rahbar mukofot oldi, aksiyador zarar ko'rdi.
+S Bo'sh pul oqimi nima? :: Foydali loyihalarning hammasiga pul ajratilgandan keyin ortib qolgan mablag'.|Jensen fikricha, uni aksiyadorga qaytarish kerak.
+S Mukofotni nimaga bog'lash kerak? :: Hajmga emas, bir necha yillik rentabellik va aksiyador daromadiga.
+@74
+M Ikki bank birlashdi: birida mijozga "siz" deb rasmiy, ikkinchisida ismini aytib, erkin gaplashishardi.|Birinchi oydayoq xodimlar ikki guruhga bo'linib, bir-birini aybladi.|Mijoz esa bitta savolga ikki xil javob ola boshladi.
+S Eng yaxshi xodimlar nega birinchi ketadi? :: Ularni raqiblar bajonidil ishga oladi, kutib o'tirishga hojati yo'q.|Shuning uchun ularga dastlabki kunlardayoq aniq kafolat berish kerak.
+S Birinchi 100 kunda nima qilish kerak? :: Kim qayerda ishlashi, qaysi dastur qolishi va maosh masalasini ochiq aytish.|Noaniqlik qisqarsa, qo'rquv ham kamayadi.
+@75
+M Bir xil hisobot chiqqan kuni uch investor uch xil ish qildi.|Birinchisi foydaga qarab oldi, ikkinchisi yangilikdan qo'rqib sotdi, uchinchisi do'sti olgani uchun oldi.|Klassik nazariya faqat birinchisini kutadi.
+S GameStop voqeasidan nima xulosa chiqadi? :: Ko'p kichik investor birlashsa, narxni qisqa vaqtga qiymatdan uzoqlashtirishi mumkin.|Lekin oxirida kirganlarning ko'pi zarar ko'radi.
+S Investor xulqini nega o'rganish kerak? :: Investor o'z xatosini kamaytiradi, nazorat organi esa vahimaning oldini oladi.
+@76
+M Umid aksiya oldi va faqat uni maqtagan kanallarga obuna bo'ldi.|Tanqidiy maqolani "hasadchilar yozgan" deb yopdi, bu tasdiqlash xatosi.|Narx 30 foiz tushganda esa sotmadi, bu yo'qotishdan qochish.
+S Tasdiqlash xatosi nima? :: Odam o'z fikriga mos dalilni qidiradi, qarshisini ko'rmaydi yoki rad etadi.
+S Eng xavflisi qaysi omil? :: Menimcha, ortiqcha ishonch, chunki u boshqa xatolarni ham yashiradi.|O'ziga ishongan odam tekshirishni keraksiz deb biladi.
+@77
+M Nigora rejasida 60 foiz aksiya, 40 foiz obligatsiya bor edi.|Yomon yangilikdan keyin hamma aksiyasini sotdi, ikki haftada narx qaytdi va u qimmatroq narxda yana oldi.|Ikki marta komissiya to'ladi va o'sha o'sishni ham o'tkazib yubordi.
+S Rebalans nima? :: Portfel ulushlarini boshidagi nisbatga qaytarish.|U qimmatlashganini sotib, arzonlashganini olishga majbur qiladi, ya'ni hissiyotga teskari ishlaydi.
+S De Bondt va Taler nimani topgan? :: Uzoq vaqt yutqazgan aksiyalar keyingi yillarda ko'pincha g'oliblardan yaxshiroq natija bergan.|Demak, odamlar avval yomon xabarga ortiqcha reaksiya qilgan.
+@78
+M 5 ming obunachili kanal kam odam biladigan tokenni "ertaga portlaydi" deb yozdi.|Obunachilar olgach, narx uch baravar oshdi, kanal egalari esa oldindan olgan tokenini sotib chiqdi.|Bir soatda narx eski darajasidan ham pastga tushdi.
+S Firibgarlikning eng aniq belgilari qaysilar? :: Kafolatlangan yuqori daromad, shoshiltirish va "hech kimga aytmang" degan gap.
+S Ijtimoiy tarmoqdan umuman foydalanmaslik kerakmi? :: Yo'q, undan g'oya olish mumkin.|Lekin qaror rasmiy hisobot va mustaqil manba bilan tekshirilgandan keyin qilinadi.
+@79
+M Bozor o'sgan oyda Bekzod o'nta bitimning sakkiztasida foyda ko'rdi va "menda iste'dod bor" dedi.|Keyingi oy bitimlarini 40 taga chiqardi, bozor esa to'xtadi.|Komissiya va mayda zararlar oldingi foydani yeb qo'ydi.
+S Bozor o'sganda mahoratni qanday tekshirasiz? :: Natijamni indeks bilan solishtiraman.|Indeks 15 foiz, men 12 foiz olgan bo'lsam, bu mahorat emas.
+S Barber va Odin xulosasini bitta gapda ayting. :: Eng ko'p savdo qilgan xonadonlar bozordan ancha kam daromad olgan, ya'ni ortiqcha savdo boylikka zarar.
+@80
+M Odam to'rtta aksiya oldi: hammasi qurilish kompaniyasi, "portfelim bor" deb xotirjam.|Ipoteka qimmatlashganda to'rttasi ham birdan tushdi.|Nomi to'rtta edi, riski esa bitta.
+S Home bias nega paydo bo'ladi? :: O'z mamlakatidagi kompaniya tanish va tushunarli ko'rinadi.|Odam tanishlikni xavfsizlik bilan adashtiradi.
+S Kam pul bilan ham diversifikatsiya qilsa bo'ladimi? :: Ha, keng indeks fondining bitta ulushi ham ko'p kompaniyaga bo'lingan bo'ladi.
+@81
+M Do'kon "oyiga atigi 3 foiz" deb kredit taklif qildi.|Oddiy ko'paytirsak yiliga 36 foiz, foizga foiz qo'shilsa, taxminan 42,6 foiz chiqadi.|Hisoblashni bilmagan odam uni 24 foizli bank kreditidan arzon deb o'ylaydi.
+S Xotira qanday aldaydi? :: Odam yutgan bitimlarini yaxshi eslaydi, zararlisini unutadi.|Shuning uchun natijani boshda emas, yozuvda saqlash kerak.
+S Sistema 1 va Sistema 2 nima? :: Birinchisi tez va o'z-o'zidan ishlaydi, ikkinchisi sekin va hisob-kitob bilan.|Katta moliyaviy qarorda ikkinchisi kerak.
+@82
+M Fond menejeri aksiyalar juda qimmat deb o'ylardi, lekin hamma fond olayotgani uchun u ham oldi.|Olmasa va narx yana oshsa, mijozlari ketib qolardi.|Narx tushganda esa "hammada shunday bo'ldi" deb o'zini oqladi.
+S Window dressing nima? :: Hisobot oldidan yomon aktivlarni sotib, yaxshilarini olib, portfelni chiroyli ko'rsatish.
+S Institutning xatosi nega xavfliroq? :: Uning puli juda ko'p, shuning uchun sotishi butun bozor narxini tushirishi mumkin.
+@83
+M Buni domino toshlariga o'xshatish mumkin.|Birinchi tosh – to'lay olmagan uy egasi, ikkinchisi – kreditni sotib olgan bank, uchinchisi – bankka ishonmay qo'ygan boshqa banklar.|Oxirgi toshlar – kreditsiz qolgan zavod va ishsiz qolgan ishchi.
+S Subprime nima? :: Bu kredit tarixi yoki daromadi zaif odamlarga berilgan, xavfi yuqori ipoteka.
+S Inqiroz boshqa mamlakatlarga qanday o'tdi? :: Ularning banklari ham AQSh ipoteka qog'ozlarini sotib olgan edi.|Bundan tashqari, xalqaro kredit va eksport kamaydi.
+@84
+M Broker har bir kredit uchun haq olardi, shuning uchun daromadi kam odamga ham "olaver, uy qimmatlashadi" dedi.|Bank kreditni bir oyda investorga sotib yubordi va xavotir olmadi.|Zanjirda hamma haq oldi, lekin hech kim qarz qaytadimi, deb so'ramadi.
+S AAA bahosi nega aldadi? :: U eng yuqori ishonchlilikni bildirardi, lekin eski, uy narxi o'sgan davr ma'lumotiga tayangan edi.
+S Qaysi oddiy tekshiruv yetishmadi? :: "Uy narxi 20–30 foiz tushsa, bu qarzlar qaytadimi?" degan savol.

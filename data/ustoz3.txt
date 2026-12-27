@@ -1,0 +1,168 @@
+@85
+M Bir ko'chada hamma yer sotib ola boshladi, chunki narx har oy oshardi.|Bank ham "yer baribir qimmatlashadi" deb hammaga kredit berdi.|Bir kuni narx to'xtadi, qarzdorlar birdan sotuvga chiqdi va hamma bir-birining narxini tushirdi.|Shu kichik misolda beshta xatoning deyarli hammasi bor.
+S Axloqiy xatar nima? :: Zararni boshqa to'lashini bilgan odam ko'proq tavakkal qiladi.|Masalan, sug'urtasi bor haydovchi ehtiyotsizroq haydashi mumkin.
+S Zanjirni qayerda uzsa bo'ladi? :: Ko'tarilish paytida: qarzni cheklab, bank zaxirasini oshirib.|Tushish boshlangach, bu ancha qimmatga tushadi.
+@86
+M Shifokor bemorga "bosimingiz oshyapti, tuzni kamaytiring" desa, kasallik butunlay yo'qolmaydi, lekin og'ir holatning oldi olinadi.|Moliyada ham shunday: kredit juda tez o'sganini ko'rib, talabni kuchaytirish inqirozni bekor qilmasa ham, yumshatardi.
+S Pufakni oldindan bilish nega qiyin? :: Narx oshishining bir qismi rostdan asosli bo'ladi.|Qayergacha asosli ekani esa ko'pincha keyin bilinadi.
+S Orqaga qarash og'ishi nima? :: Voqea bo'lib o'tgach, "men buni bilgandim" deb o'ylash.|Aslida oldindan belgilar aralash va noaniq bo'ladi.
+@87
+M Investorning 10 million o'z puli bor edi, 390 million qarz olib, 400 millionlik ipoteka qog'ozi oldi.|Narx 3 foiz tushsa, zarar 12 million, ya'ni o'z pulidan ham ko'p.|U buni bilardi, lekin "bunday bo'lmaydi" deb ishonardi.
+S Yelka, ya'ni qarz dastagi nima? :: O'z puliga qarz qo'shib, kattaroq pozitsiya ochish.|Foydani ham, zararni ham shuncha baravar oshiradi.
+S Nega ular vaqtida chiqib ketmadi? :: Dastlabki pasayishni vaqtinchalik deb bildi.|Zararni tan olish og'ir edi, keyin esa xaridor qolmadi.
+@88
+M Go'sht sexi rahbari "o'tgan yili bank 18 foizdan bergan, 24 foiz juda qimmat" deb kreditni kechiktirdi.|Yarim yildan keyin foiz 28 ga chiqdi va mavsum ham o'tib ketdi.|18 foiz unga langar bo'lib, bugungi bozorni ko'rishga xalaqit berdi.
+S Uch ssenariy qanday tuziladi? :: Yaxshi, o'rtacha va yomon sotuv yoziladi va har birida foizni to'lashga pul yetadimi, hisoblanadi.|Yomon holatda ham yetsa, kredit xavfsizroq.
+S Status-kvo bu yerda qanday ko'rinadi? :: Rahbar "doim shu bankdan olganmiz" deb, arzonroq manbani qidirmaydi.
+@89
+M Kompaniyada 100 ta aksiya, 10 million bo'sh pul bor, har aksiya 1 million turadi.|Dividend bersa, har aksiyaga 100 mingdan tegadi.|Qayta sotib olsa, 10 ta aksiya yo'qoladi va 90 tasi qoladi, ya'ni qolganlarning ulushi oshadi.
+S Qaysi biri yaxshiroq? :: Muntazam daromad kerak aksiyadorlarga dividend, moslashuvchanlik kerak bo'lsa buyback.|Aksiya qimmat paytda esa buyback zararli.
+S Nega buybackni to'xtatish osonroq? :: Bozor uni bir martalik qaror deb qabul qiladi.|Dividendni esa va'da deb biladi.
+@90
+M Oilaning oylik xarajati 5 million, ular 20 million zaxira yig'ib qo'ydi.|Ota kutilmaganda ishsiz qoldi, lekin to'rt oy qarz olmasdan yangi ish qidirdi.|Ular qachon va nima bo'lishini bilmagan, shunchaki chidamli bo'lgan edi.
+S Nega ehtimolni taxminan olib hisoblab bo'lmaydi? :: Taxmin aniq raqamdek ko'rinib, soxta ishonch beradi.|Noaniqlikda bitta raqamga emas, bir nechta ssenariyga tayyor bo'lish kerak.
+S Bosqichma-bosqich qaror qanday bo'ladi? :: 100 million o'rniga avval 10 million qo'yib, natijani ko'raman.|Yomon bo'lsa, 90 million saqlanib qoladi.
+@91
+M Teatrda kimdir "yong'in!" deb qichqirdi.|Klassik model eshik nechta va kengligini hisoblaydi, xulqiy yondashuv esa nega hamma bitta eshikka yugurganini tushuntiradi.|Xavfsizlik uchun ikkalasi ham kerak.
+S Nega xatolar bir-birini yo'qotmaydi? :: Agar odamlar tasodifiy adashsa, yo'qotardi.|Lekin hamma bir xil xabar va bir xil qo'rquv ta'sirida bir tomonga adashadi.
+S Kayfiyat ko'rsatkichi nima? :: So'rovlar, savdo hajmi yoki tebranish indeksi kabi o'lchov.|U odamlarning umumiy qo'rquvi yoki ishonchini ko'rsatadi.
+@92
+M Men o'zimda ko'rdim: chegirmada kerak bo'lmagan narsani olib, keyin pushaymon bo'lganman.|Bu fanni o'qigach, buning nomi yo'qotishdan qochish ekanini bildim.|Endi katta xariddan oldin bir kun kutaman.
+S Buni bilgan odam xato qilmaydimi? :: Baribir qiladi, chunki og'ishlar tabiiy.|Lekin o'z xatosini tezroq taniydi va qoida bilan cheklaydi.
+S Taler va Kanemanning hissasi nima? :: Kaneman odam risk sharoitida qanday qaror qilishini tajribada ko'rsatgan.|Taler esa buni moliya va davlat siyosatiga, masalan pensiya jamg'armasiga tatbiq qilgan.
+@93
+M 10 ming haydovchidan taxminan 200 tasi yiliga avariya qiladi, o'rtacha zarar 5 million.|Jami zarar 1 milliard, ya'ni har haydovchiga 100 ming so'mdan.|Kompaniya 130 ming mukofot olib, zararni qoplaydi, qolgani xarajat va foydaga ketadi.
+S Katta sonlar qonuni nima? :: Kuzatuvlar soni ko'paygan sari o'rtacha natija aniqroq bo'ladi.|Bitta haydovchini bilib bo'lmaydi, o'n mingtasini esa bashorat qilish mumkin.
+S Franshiza nima? :: Zararning mijoz o'zi to'laydigan qismi.|U mijozni ehtiyotkor qiladi va mayda da'volarni kamaytiradi.
+@94
+M Do'kon egasi molini 200 millionga, 5 million franshiza bilan sug'urtaladi.|Suv toshib, 45 million zarar bo'ldi.|5 millionini o'zi ko'tardi, 40 millionini kompaniya to'ladi, do'kon yopilib qolmadi.
+S Qayta sug'urta nima? :: Sug'urta kompaniyasining o'z riskining bir qismini boshqa sug'urtachiga o'tkazishi.|Ya'ni sug'urtachi ham o'zini sug'urtalaydi.
+S Yuridik shaxs sug'urtasi nimasi bilan farq qiladi? :: Summalari katta, risklari ko'p xil, masalan yuk, javobgarlik va ish to'xtashi.|Shuning uchun shartnoma ko'pincha alohida tuziladi.
+@95
+M Sut zavodi kengayish uchun 200 milliard izladi, bitta bank bunday summani bera olmadi.|Investitsiya banki zavodni baholab, obligatsiya chiqardi va uni 30 ta investorga sotdi.|Zavod pul oldi, investorlar foiz oladi, bank esa xizmat haqini oldi.
+S Anderrayting nima? :: Investitsiya bankining qimmatli qog'ozni chiqarish, narxini belgilash va joylashtirishni o'z zimmasiga olishi.
+S Manfaatlar to'qnashuvi qayerda? :: Bank haqni bitim bo'lsa oladi, shuning uchun kompaniyani haddan yaxshi ko'rsatishga qiziqadi.|Mustaqil baho shuni muvozanatlaydi.
+@96
+M Aziza omonat ochdi va uyga kredit oldi, bu tijorat banki ishi.|U ishlaydigan kompaniya esa birjaga chiqib aksiya sotmoqchi, unga investitsiya banki yordam berdi.
+S Nega omonat kafolatlanadi, aksiya esa yo'q? :: Omonatchi pulini saqlash uchun beradi va bank barqarorligi hammaga kerak.|Aksiya oluvchi esa yuqori daromad uchun riskni ongli qabul qiladi.
+S Ikkalasi bitta tashkilotda bo'lsa, xavfi nima? :: Omonatchilar puli xavfli savdoga aralashib ketishi mumkin.|Shuning uchun qat'iy nazorat va ajratish kerak.
+@97
+M Ishchi 30 yil davomida oyiga 200 ming to'lasa, o'z badali 72 million bo'ladi.|Fond bu pulni qaytadan ishlatgani uchun nafaqaga chiqqanda undan ancha ko'p yig'iladi.|Yolg'iz o'zi esa bu pulni allaqachon sarflab yuborgan bo'lardi.
+S ALM nima? :: Aktiv va majburiyatlarni muvofiqlashtirish: 20 yildan keyin to'lanadigan pulni taxminan shuncha muddatli aktivga qo'yish.
+S Ishonch nega muhim? :: Odam pulini o'nlab yilga beradi.|Hisobot ochiq bo'lmasa, u badal to'lashdan qochadi.
+@98
+M Quyosh elektrostansiyasi qurish uchun pul 20 yilda qaytadi, oddiy bank bunchalik kutolmaydi.|Pensiya fondi esa kuta oladi, chunki yosh ishchilarga pulni 25–30 yildan keyin to'laydi.
+S Bozor tushganda fond nima qilishi kerak? :: Vahima qilib sotmasligi va rejasidagi ulushlarni saqlashi kerak.|Uzoq muddat unga tiklanishni kutish imkonini beradi.
+S Faqat xavfsiz aktivga qo'ysa, nima bo'ladi? :: Daromad inflyatsiyadan past bo'lib, kelajakda nafaqaga pul yetmasligi mumkin.
+@99
+M Talabada 500 ming so'm bor, bitta yirik kompaniya aksiyasi esa 800 ming turadi.|U fond payini oldi va shu pul bilan 60 ta kompaniyaga kichik ulush qo'shdi.|Bitta kompaniya yiqilsa ham, u buni deyarli sezmaydi.
+S Fond va omonatning farqi nima? :: Omonatda foiz oldindan belgilanadi va odatda kafolatlanadi.|Fondda daromad bozorga bog'liq, zarar ham bo'lishi mumkin.
+S Komissiya nega muhim? :: Fond 15 foiz daromad qilib, 3 foiz haq olsa, qo'lga 12 foiz tegadi.|Uzoq yillarda bu farq juda kattalashadi.
+@100
+M Akmal 10 millionga bitta aviakompaniya aksiyasini oldi, kompaniya bankrot bo'ldi va pul ketdi.|Kamola 10 millionni 50 ta aksiyali fondga qo'ydi, o'sha aviakompaniya fondda ham bor edi.|U taxminan 200 ming yo'qotdi.
+S Qaysi riskni fond ham yo'qota olmaydi? :: Bozor riskini: umumiy inqiroz, foiz yoki inflyatsiya hamma aksiyaga ta'sir qiladi.
+S Markovits g'oyasini sodda ayting. :: Muhimi, aktivlarning har biri emas, ularning birga qanday harakatlanishi.|Biri tushganda ikkinchisi tushmasa, portfel riski kamayadi.
+@101
+M Eksportchi uch oydan keyin 100 ming dollar oladi va kursni 12 ming so'mdan forvard bilan qulfladi.|Kurs 11 500 ga tushsa, u 50 million so'm zarardan saqlanadi.|Kurs 12 500 ga chiqsa, 50 million qo'shimcha foydadan ham ayriladi, bu xedjning narxi.
+S Nega hamma narsani sug'urtalab bo'lmaydi? :: Kurs yoki narx o'zgarishi hammaga bir vaqtda ta'sir qiladi.|Sug'urta esa bir vaqtda kam odamda bo'ladigan zararga mos.
+S Opsion qayerda turadi? :: U bozor riskiga qo'llanadi, lekin sug'urtaga o'xshaydi: premiya to'laysiz, yomon holatdan himoyalanasiz.
+@102
+M Non zavodi yarim yildan keyin 100 tonna bug'doy oladi va narx oshishidan qo'rqadi.|U bugun fyuchers bilan tonnasini 3 milliondan belgilab qo'ydi.|Narx 3 million 600 mingga chiqsa, zavod 60 million tejaydi va non narxini oldindan rejalashtira oladi.
+S Xedj zarar keltirsa, bu xatomi? :: Yo'q, maqsad foyda emas, aniqlik edi.|Uyi yonmagan odam sug'urtaga pushaymon bo'lmaydi-ku.
+S Bazis riski nima? :: Himoya vositasining narxi asosiy tovar narxi bilan to'liq bir xil harakat qilmasligi.|Shuning uchun himoya biroz kam yoki ko'p chiqadi.
+@103
+M Fermer qo'shni tegirmonchi bilan "sentabrda 17 tonna bug'doyni shu narxda beraman" deb kelishdi, bu forvard.|Agar u birjada tayyor lotlar bilan sotsa, tonnasi, sifati va kuni oldindan belgilangan bo'lardi, bu fyuchers.
+S Kliring markazi nima qiladi? :: U xaridorga sotuvchi, sotuvchiga xaridor bo'lib turadi.|Bir tomon to'lamasa ham, bitim bajariladi.
+S Kunlik hisob-kitob nima? :: Har kuni narx o'zgarishiga qarab bir tomondan ikkinchisiga pul o'tkaziladi.|Zarar yig'ilib qolmaydi, lekin naqd pul birdan kerak bo'lishi mumkin.
+@104
+M Kiyim eksportchisi 45 kundan keyin 370 ming yevro oladi.|Bankdan aynan shu summa va shu kunga forvard oldi, birjada bunday hajm yo'q edi.|Lekin bank muammoga uchrasa, uni himoya qiladigan kliring markazi ham yo'q.
+S Kontragent riski nima? :: Ikkinchi tomonning va'dasini bajarmaslik xavfi.
+S Uni qanday kamaytiradi? :: Ishonchli bank tanlaydi, garov kelishadi va bitimlarni bir necha bankka bo'ladi.
+@105
+M Bu tayyor kiyimga o'xshaydi: o'lchamlari standart, tez va arzon olasiz, lekin yengi biroz uzun bo'lishi mumkin.|Zavodga 37 tonna mis kerak, lot 25 tonna: bitta olsa kam, ikkita olsa 13 tonna ortiqcha.
+S Standart nega likvidlikni oshiradi? :: Hamma bir xil narsani savdo qiladi, shuning uchun xaridor tez topiladi.
+S Bu qulaylikning xulqiy xavfi nima? :: Kirish oson bo'lgani uchun odam savdoni o'yindek ko'radi.|Kichik marja esa haqiqiy riskni yashiradi.
+@106
+M Ikki do'st uch oydan keyin mashina olmoqchi, narxi 100 million.|Birinchisi shartnoma tuzdi, narx 90 ga tushsa ham 100 to'laydi, bu forvard.|Ikkinchisi 2 million to'lab, faqat huquq oldi: narx tushsa voz kechadi va 2 million yo'qotadi, xolos.
+S Nega opsion bepul emas? :: Sotuvchi riskni o'ziga oladi va xaridorga tanlov huquqini beradi.|Premiya shu huquqning narxi.
+S Qachon forvard yaxshiroq? :: Bitim aniq bo'lishini bilsam va premiya to'lagim kelmasa.
+@107
+M Xaridor aksiyani 100 mingdan olish huquqiga 5 ming to'ladi.|Narx 103 ming bo'lsa, u huquqdan foydalanadi: 3 ming yutadi, premiya bilan hisoblasa 2 ming zarar.|Foydaga chiqishi uchun narx 105 mingdan oshishi kerak.
+S Sotuvchi nega bunday riskka rozi bo'ladi? :: Ko'p hollarda narx yetmaydi va premiya unga qoladi.|U tez-tez kichik foyda uchun kamdan-kam katta zararni qabul qiladi.
+S Qoplangan opsion nima? :: Sotuvchining qo'lida aksiyaning o'zi bor holat.|Narx oshsa, u bozordan qimmatga olmaydi, qo'lidagi aksiyani beradi.
+@108
+M Kompaniyaning 10 milliard so'm o'zgaruvchan foizli krediti bor, u svop bo'yicha qat'iy 20 foiz to'laydi.|Bozor foizi 24 ga chiqsa, bankka 24 to'laydi, svopdan 24 oladi va 20 beradi.|Natijada u baribir 20 foiz to'laydi, byudjeti buzilmaydi.
+S Bozor foizi tushsa-chi? :: U arzon kreditdan foydalana olmaydi, baribir 20 foiz to'laydi.|Bu aniqlikning narxi.
+S Kredit svopi nima? :: Qarz qaytmasa, zararni ikkinchi tomon qoplaydi, buning uchun unga muntazam haq to'lanadi.|AIG bunday va'dalarni haddan ko'p sotgan edi.
+@109
+M Treyderning 10 millioni bor, 10 barobar dastak bilan 100 millionlik pozitsiya ochdi.|Narx 4 foiz tushdi, zarar 4 million, ya'ni o'z pulining 40 foizi.|Dastaksiz bo'lganida u atigi 400 ming yo'qotardi.
+S Odam nega dastak xavfini sezmaydi? :: U ekranda 10 million qo'yganini ko'radi va shunga qarab o'ylaydi.|Aslida risk 100 millionga hisoblanadi.
+S Past dastak nima degani? :: Odatdagi tebranishda pozitsiya majburan yopilib qolmaydigan daraja.|Yangi boshlagan odamga umuman dastaksiz savdo ma'qul.
+@110
+M Bir xil fyuchersni ikki kishi sotdi.|Fermerning omborida bug'doyi bor, narx tushsa fyuchers zararini qoplaydi, bu xedj.|Talabaning bug'doyi yo'q, u faqat narx tushishiga pul tikdi, bu spekulyatsiya.
+S Spekulyant bozorga foyda beradimi? :: Ha, u xedjer qochgan riskni oladi va savdoni jonlantiradi.
+S Xedj spekulyatsiyaga aylanganini qanday bilasiz? :: Shartnoma hajmi haqiqiy tovardan oshib ketsa.|Masalan, 100 tonna hosili bor fermer 300 tonnaga shartnoma sotsa.
+@111
+M Investor "aksiya bir oyda oshadi" deb 2 millionga opsion oldi.|Aksiya haqiqatan oshdi, lekin qirq kundan keyin, opsion esa o'ttizinchi kuni tugagan edi.|U yo'nalishni to'g'ri topdi, baribir 2 millionni yo'qotdi.
+S Aksiya olgan odamdan farqi nima? :: Aksiyaning muddati yo'q, kutish mumkin.|Opsionda esa vaqt har kuni qiymatini yeydi.
+S Tebranish narxga qanday ta'sir qiladi? :: Kutilayotgan tebranish katta bo'lsa, opsion qimmatlashadi.|U pasaysa, narx to'g'ri yursa ham opsion arzonlashishi mumkin.
+@112
+M Treyder zarar chegarasini 5 foizga qo'ygan edi.|Narx yaqinlashganda uni 10 foizga, keyin 20 foizga surdi, "hozir qaytadi" dedi.|Oxirida 35 foiz zarar bilan chiqdi, bu ortiqcha ishonchning aniq belgisi.
+S Nega o'zi buni sezmaydi? :: U har safar sabab topadi: "yangilik chiqdi", "bozor adashdi".|Kundalik yozsa, takrorlanayotgan xatosini ko'radi.
+S Boshqaruvchi xodimda bu belgini ko'rsa, nima qilsin? :: Pozitsiya limitini kamaytirsin va stop-lossni o'zgartirishga ruxsatni boshqa odamga bersin.
+@113
+M Nik Lison Barings bankida ham savdo qilardi, ham hisobini o'zi yuritardi.|Shuning uchun zararini yashirib, qaytarish umidida pozitsiyani oshiraverdi.|Agar savdo va hisob ikki odamda bo'lganida, xato ancha erta bilinardi.
+S Marja qo'shib turish nega xavfli? :: Odam xato pozitsiyaga yana pul beradi, ya'ni zararni to'xtatmay kattalashtiradi.
+S Himoyasiz opsion sotish nega jozibali ko'rinadi? :: Har oy kichik premiya keladi va tekin puldek tuyuladi.|Bitta keskin harakat esa hammasini olib ketadi.
+@114
+M Yuz kishi 10 barobar dastak bilan bitta aksiyani oldi.|Narx 5 foiz tushdi va eng qaltis 20 kishining pozitsiyasi yopildi, bu narxni yana 3 foiz tushirdi.|Shundan keyin yana 40 kishi yopildi va kichik pasayish qulashga aylandi.
+S Qisqa pozitsiya yopilishi narxni nega oshiradi? :: Qisqa sotgan odam qarzini qaytarish uchun aksiyani sotib olishi kerak.|Hamma birdan olsa, narx sakraydi.
+S Nega faqat dastakni cheklash yetmaydi? :: Odam ortiqcha ishonsa, boshqa yo'l bilan ham risk oladi.|Shuning uchun pozitsiya limiti va savdoni to'xtatish qoidasi ham kerak.
+@115
+M Ikki kishi litsenziyali brokerdan hisob ochdi.|Birinchisi "broker pulimni o'g'irlamaydi, lekin aksiya tushishi mumkin" dedi va pulini bo'ldi, bu sog'lom ishonch.|Ikkinchisi "men qachon tushishini bilaman" deb hammasini bitta aksiyaga qo'ydi.
+S Ishonch yo'qolsa, iqtisodiyotga nima bo'ladi? :: Pul bank va birjadan chiqib, uyda yotadi.|Kompaniyalar mablag' topa olmaydi, kredit qimmatlashadi.
+S Institutga ishonchni nima oshiradi? :: Ochiq hisobot, adolatli sud va qoidabuzarning rostdan jazolanishi.
+@116
+M Ikkalasi ham dollar oshishidan qo'rqadi.|Fond bir kunda beshta bankdan narx so'rab, eng arzon forvardni oldi va zarar limitini qo'ydi.|Oddiy investor esa ilovadagi birinchi taklifni oldi va limit qo'yishni unutdi.
+S LTCM nimani isbotladi? :: Bilim va model ortiqcha qarzdan himoya qilmasligini.|Risk limiti eng aqllilarga ham kerak.
+S Individual investorning ustunligi bormi? :: Ha, u hech kimga chorak hisobotini bermaydi.|Shoshmasdan kutishi yoki umuman savdo qilmasligi mumkin.
+@117
+M Taksichining mashinasi har kuni daromad keltiradi, bu kapital.|Xuddi shunday mashinada faqat mehmonga boradigan odam uchun esa u iste'mol buyumi.|Demak, kapitalni narsaning o'zi emas, ishlatilishi belgilaydi.
+S Pul bilan kapitalning farqi nima? :: Yostiq tagidagi pul shunchaki pul.|Ishga solinib, yangi qiymat yaratgandagina u kapital bo'ladi.
+S Bilim ham kapitalmi? :: Ha, u inson kapitali deyiladi.|Dasturchining bilimi kompaniyaga uskunadan ko'proq daromad keltirishi mumkin.
+@118
+M Uch sherik 300 milliondan qo'shib do'kon ochdi, bu 900 million ustav kapitali.|Birinchi yil 200 million foydani do'konda qoldirdi, bu taqsimlanmagan foyda.|Bankdan 400 million oldi, bu qarz kapitali.|Jami 1 milliard 500 million, shundan 400 millioni birovning puli.
+S Qo'shilgan kapital nima? :: Aksiya nominali 10 ming, lekin 15 mingga sotildi.|Oradagi 5 ming qo'shilgan kapitalga yoziladi.
+S Zararni avval qaysi qism qoplaydi? :: O'z kapitali.|Shuning uchun u kreditorlar uchun himoya yostig'i hisoblanadi.
+@119
+M Kompaniyaning aktivi 100 milliard, yarmi 15 foizli qarz.|Aktivlar 20 foiz daromad bersa, 7,5 milliard foizdan keyin egalarga 12,5 milliard qoladi, bu o'z puliga 25 foiz.|Daromad 10 foizga tushsa, egalarga 2,5 milliard, ya'ni 5 foiz qoladi.
+S ROE nima? :: Sof foydaning o'z kapitaliga nisbati.|U egalar qo'ygan har 100 so'm necha so'm foyda berganini ko'rsatadi.
+S Qaysi tarmoq ko'proq qarz ko'tara oladi? :: Pul oqimi barqaror tarmoq, masalan elektr yoki suv ta'minoti.|Mavsumiy va yangi biznesga esa ehtiyot bo'lish kerak.
+@120
+M Uchta kompaniya bor: qarzsiz, 40 foiz qarzli va 80 foiz qarzli.|Yaxshi yilda uchinchisi eng ko'p, yomon yilda esa eng katta zarar ko'rdi.|Birinchisi doim xotirjam, lekin sekin o'sdi, o'rtadagisi ikkalasining foydasini oldi.
+S Optimal nisbatni qanday topadilar? :: Turli nisbatlarda kapitalning o'rtacha narxini hisoblab, eng pastini tanlaydilar.|Keyin yomon ssenariyda chidashini tekshiradilar.
+S Raqibning nisbatini ko'chirsa bo'ladimi? :: Yo'l-yo'riq sifatida mumkin, lekin raqibning pul oqimi va garovi boshqacha bo'lishi mumkin.
+@121
+M Kompaniya kreditga 20 foiz to'laydi, soliq 15 foiz bo'lsa, haqiqiy narxi 17 foiz.|Aksiyador esa oxirida pul oladi, shuning uchun 25 foiz kutadi.|Rahbar "hammasini 17 foizdan olaylik" desa, qarz ko'paygani sari bank ham, aksiyador ham ko'proq talab qiladi.
+S Aksiyador nega ko'proq daromad so'raydi? :: Zarar bo'lsa, avval u yo'qotadi, kreditor esa pulini oldinroq oladi.
+S Bu yondashuv nimani ko'rmaydi? :: Rahbar qarzni hisob bilan emas, ishonch yoki odat bilan olishini.
+@122
+M Ikki bir xil zavod yiliga 10 milliarddan daromad qiladi.|Birinchisi qarzsiz: 10 milliard egalarga tegadi.|Ikkinchisi 3 milliard foiz to'laydi, egalarga 7 milliard qoladi.|Lekin jami ikkalasida ham 10 milliard, shuning uchun qiymati ham teng.
+S Soliq qo'shilsa, nima o'zgaradi? :: Foiz soliqdan oldin chegiriladi, shuning uchun qarzli zavod kamroq soliq to'laydi.|Uning qiymati shu tejamga ko'payadi.
+S Nazariya nega baribir muhim? :: U qiymat aktivdan kelishini ko'rsatadi.|Qarz nega ahamiyatli bo'lib qolishini soliq, bankrotlik va axborotdan qidirish kerakligini aytadi.
+@123
+M Fizikada ishqalanishsiz tekislik bor deb olinadi, hayotda u yo'q, lekin qonunni tushunish osonlashadi.|Mukammal bozor ham shunday: soliqsiz, xarajatsiz va hamma bir xil biladigan joy.|Keyin shartlarni birma-bir qaytarib, har birining ta'sirini ko'ramiz.
+S Eng noreal shart qaysi? :: Menimcha, axborot tengligi, chunki rahbar kompaniyani doim investordan yaxshiroq biladi.
+S Oddiy odam kompaniya bilan bir xil foizda qarz ola oladimi? :: Odatda yo'q, unga qimmatroq beriladi.|Shuning uchun u kompaniya qarzini o'zi to'liq takrorlay olmaydi.
+@124
+M Kichik sex bankdan 28 foizdan, yirik zavod esa 20 foizdan kredit oladi.|Nazariyada ikkalasi teng foizda olishi kerak edi.|Shu bitta farqning o'zi moliyalashtirish usulini muhim qilib qo'yadi.
+S Qaysi omil eng kuchli? :: Ko'p kompaniya uchun soliq va bankrotlik xarajati: birinchisi qarzga undaydi, ikkinchisi to'xtatadi.
+S Unda nazariyani nega o'qiymiz? :: U boshlang'ich nuqta: real hayot undan qayerda farq qilsa, qiymat o'sha yerda o'zgaradi.
+@125
+M Kompaniya yiliga 5 milliard foiz to'laydi, 15 foizli soliqda 750 million tejaydi.|Lekin qarz ko'payib, "bankrot bo'larkan" degan gap tarqaldi.|Yetkazib beruvchi oldindan pul so'radi, ikki yirik mijoz ketdi va 2 milliard yo'qotildi.|Tejamdan zarar katta chiqdi.
+S Bilvosita xarajat nima? :: Bankrotlik hali bo'lmasdan paydo bo'ladigan zarar: mijoz, xodim va ishonchning ketishi.
+S Startap nega kam qarz oladi? :: Uning daromadi noaniq va garovi kam.|Foizni to'lay olmaslik xavfi soliq tejamidan katta.
+@126
+M Choyga shakar solgandek: birinchi qoshiq ta'mini yaxshilaydi, beshinchisi buzadi.|Qarz ham shunday: boshida soliqni tejaydi, ko'payganda esa bankrotlik xavfi foydasidan oshib ketadi.
+S Optimal nuqta qayerda? :: Qo'shimcha bir so'm qarzning foydasi uning zarariga teng bo'lgan joyda.
+S Pecking order bilan farqi nima? :: Muvozanat nazariyasida maqsadli qarz nisbati bor.|Pecking order'da esa bunday nisbat yo'q, kompaniya avval ichki pulni, keyin qarzni ishlatadi.

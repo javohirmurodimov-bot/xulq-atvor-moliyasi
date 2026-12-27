@@ -5,6 +5,7 @@
 - Sayt bitta fayldan iborat (`docs/index.html`), serveri yo‘q. Natijalar faqat brauzerda saqlanadi.
 - Baho qoidalar asosida qo‘yiladi: 75 ball mazmun, 15 ball to‘liqlik, 10 ball sabab va misol. Bu taxminiy baho.
 - Javoblar fan darsligi va ma’ruzalarga tayanadi, nazariya va raqamlar xalqaro manbalar bilan solishtirilgan (`data/manbalar.txt`).
+- Har savolda “Ustoz so‘rasa” bo‘limi bor: hayotiy misol va ikkita qo‘shimcha savol javobi bilan (`data/ustoz1–5.txt`). Misollar tushuntirish uchun tuzilgan, ism va summalar shartli; bahoga ta’sir qilmaydi.
 
 ```
 node build.js   # data + src -> docs/index.html

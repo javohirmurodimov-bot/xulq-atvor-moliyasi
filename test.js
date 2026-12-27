@@ -3,6 +3,9 @@ const fs = require('fs'), { DATA, errs } = require('./build.js'), E = require('.
 let bad = 0; const T = (n, L) => { console.log((L.length ? 'XATO ' : 'OK   ') + n + (L.length ? ': ' + L.slice(0, 8).join(' | ') : '')); if (L.length) bad++; };
 const sc = (q, t) => E.evaluate(q, t).score, id = q => q.t + (q.id + 1), ALL = [...Q, ...W], over = (L, f, ok) => L.map(q => [id(q), sc(q, f(q))]).filter(x => !ok(x[1])).map(x => x.join(':'));
 T('ma’lumot to‘liq (210 savol, 60 atama, 70 variant)', errs);
+{ const B = Q.flatMap(q => q.u.flatMap((z, i) => [z.q, ...z.a].map(s => [q.id + 1, s]))), base = new Set(Q.flatMap(q => q.a)), W = q => q.u[0].a.join(' ').split(/\s+/).length;
+  T('Ustoz so‘rasa: 210 × 3, belgilar toza', B.filter(([, s]) => /["'|]|::|\s{2}/.test(s) || !/[.?!]”?$/.test(s)).map(x => x.join(': ')));
+  T('Ustoz so‘rasa: misol 14–75 so‘z', Q.filter(q => W(q) < 14 || W(q) > 75).map(q => q.id + 1 + ':' + W(q))); T('Ustoz so‘rasa: asosiy javobni takrorlamaydi', B.filter(([, s]) => base.has(s)).map(x => x.join(': '))); }
 T('havolalar https', Object.entries(SRC).filter(([, s]) => !/^https:\/\/\S+$/.test(s[2])).map(x => x[0]));
 T('namunaviy javob ≥ 90', over(ALL, q => q.a.join(' '), s => s >= 90));
 T('savolni takrorlash ≤ 10', over(ALL, q => q.q, s => s <= 10));
