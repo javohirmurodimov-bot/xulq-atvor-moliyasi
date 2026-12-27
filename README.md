@@ -12,3 +12,5 @@ node test.js    # tekshiruvlar
 ```
 
 Shrift: Mona Sans (SIL Open Font License, `docs/f/OFL.txt`).
+
+Sayt: https://javohirmurodimov-bot.github.io/xulq-atvor-moliyasi/
