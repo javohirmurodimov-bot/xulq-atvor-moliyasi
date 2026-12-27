@@ -355,8 +355,9 @@ const Engine = (() => {
 })();
 
 Engine.setBank(DATA.Q);
-/* Saytdagi ovozlar va audio fayl nomi. Fayl: docs/a/<ovoz>/<clipId(matn)>.mp3 */
-const VOICES = [{ id: 'saida', n: 'Saida', a: 'Qiz bola ovozi' }, { id: 'jasur', n: 'Jasur', a: 'O‘g‘il bola ovozi' }];
+/* Saytdagi ovozlar va audio fayl nomi. Fayl: docs/a/<ovoz>/<clipId(matn)>.mp3
+   e, ea – Microsoft Edge'ning o'zidagi tabiiyroq ovoz: brauzerda bo'lsa, MP3 o'rniga shu o'qiydi */
+const VOICES = [{ id: 'saida', n: 'Saida', a: 'Qiz bola ovozi', e: 'Madina', ea: 'Ayol ovozi' }, { id: 'jasur', n: 'Jasur', a: 'O‘g‘il bola ovozi', e: 'Sardor', ea: 'Erkak ovozi' }];
 const introOf = v => `Assalomu alaykum! Mening ismim ${v.n}.`;
 const asked = x => x.t === 'w' ? `${x.q} nima?` : x.q;
 const clipId = s => { let a = 0xdeadbeef, b = 0x41c6ce57; for (let i = 0; i < s.length; i++) { const c = s.charCodeAt(i); a = Math.imul(a ^ c, 2654435761); b = Math.imul(b ^ c, 1597334677); }
@@ -524,8 +525,13 @@ let AC; function beep(kind) {
     for (const [f, d] of seq) { const o = AC.createOscillator(), g = AC.createGain(), t = AC.currentTime + d; o.frequency.value = f; g.gain.setValueAtTime(.0001, t); g.gain.exponentialRampToValueAtTime(.14, t + .02); g.gain.exponentialRampToValueAtTime(.0001, t + .18); o.connect(g).connect(AC.destination); o.start(t); o.stop(t + .2); } } catch (e) { } }
 
 /* ================= O'qib berish =================
-   Tayyor MP3 (docs/a/<ovoz>/) o'qiladi. Fayl yuklanmasa, qurilmadagi o'zbekcha ovoz ishlaydi (boshqa tildagisi so'zlarni buzib o'qiydi). */
+   Brauzerda Microsoft'ning Madina / Sardor ovozi bo'lsa (Edge), jonli o'sha o'qiydi. Bo'lmasa yoki ulanmasa, tayyor MP3 (docs/a/<ovoz>/).
+   MP3 ham yuklanmasa, qurilmadagi o'zbekcha ovoz ishlaydi (boshqa tildagisi so'zlarni buzib o'qiydi). */
 const voiceNow = () => VOICES.find(v => v.id === S.vo) || VOICES[0];
+const edgeV = v => canTTS ? speechSynthesis.getVoices().find(z => /^uz/i.test(z.lang) && z.name.includes(v.e)) : null;
+const introFor = v => introOf({ n: vName(v) });
+const vName = v => edgeV(v) ? v.e : v.n, vAbout = v => edgeV(v) ? v.ea : v.a;
+const forTTS = t => t.replace(/[“”«»]/g, '').replace(/(\d)[–—](?=\d)/g, '$1, ').replace(/\s*[–—]\s*/g, ', ');
 const Clip = { a: null, m: new Map(),
   el() { if (!this.a) { this.a = new Audio(); this.a.preload = 'auto'; } return this.a; },
   async load(k) { if (!isWeb) return `a/${k}.mp3`; const c = new AbortController(), T = setTimeout(() => c.abort(), 9000);
@@ -537,7 +543,22 @@ const Clip = { a: null, m: new Map(),
 const TTS = { on: false, tok: 0, keep: [],
   pick() { const v = canTTS ? speechSynthesis.getVoices().filter(v => /^uz/i.test(v.lang)) : []; return v.find(x => /Madina|Natural|Online/i.test(x.name)) || v[0]; },
   stop() { this.tok++; this.on = false; if (Clip.a) { Clip.a.onended = Clip.a.onerror = null; Clip.a.pause(); } if (canTTS) speechSynthesis.cancel(); $$('.say').forEach(e => e.classList.remove('say')); $$('[data-speaking]').forEach(b => { b.removeAttribute('data-speaking'); b.removeAttribute('data-wait'); }); },
-  play(list, onI, done, vo) { this.stop(); const my = this.tok, v = vo || voiceNow().id; this.on = true; this.keep = []; let i = 0;
+  play(list, onI, done, vo) { this.stop(); const V = VOICES.find(z => z.id === vo) || voiceNow(), L = edgeV(V); this.on = true; this.keep = [];
+    if (L) this.live(L, V, list, onI, done); else this.clips(V.id, list, 0, onI, done); },
+  /* Butun matn bitta so'rovda o'qiladi (gaplar orasida uzilish bo'lmaydi), qaysi gap o'qilayotgani so'z chegarasidan bilinadi.
+     Microsoft xizmati ba'zan rad etadi: shu gapdan yana ikki marta urinib ko'riladi, keyin MP3'ga o'tiladi. */
+  live(L, V, list, onI, done) { const my = this.tok, T = list.map(forTTS); let i = 0, tries = 0;
+    const go = () => { if (my !== this.tok) return; const from = i, st = []; let t = '', over = false; for (const s of T.slice(from)) { st.push(t.length); t += s + ' '; }
+      const u = new SpeechSynthesisUtterance(t.trim()); u.voice = L; u.lang = L.lang; u.rate = S.rate; this.keep = [u];
+      const at = n => { if (my !== this.tok || over) return; if (n > i) { i = n; tries = 0; } onI && onI(i); };
+      const fail = e => { if (my !== this.tok || over) return; over = true; clearTimeout(wd); if (e && e.error === 'not-allowed') { this.stop(); return onI && onI(-1); }
+        speechSynthesis.cancel(); if (tries++ < 2) return setTimeout(go, 400 * tries); toast(`${V.e} ulanmadi, ${V.n} o‘qiydi`); this.clips(V.id, list.map(s => s === introOf({ n: V.e }) ? introOf(V) : s), i, onI, done); };
+      const wd = setTimeout(fail, 9000);
+      u.onstart = () => { clearTimeout(wd); at(i); }; u.onboundary = e => { let k = st.length - 1; while (k > 0 && st[k] > e.charIndex) k--; if (from + k > i) at(from + k); };
+      u.onerror = fail; u.onend = () => { if (my !== this.tok || over) return; over = true; clearTimeout(wd); this.on = false; onI && onI(-1); done && done(); };
+      speechSynthesis.speak(u); };
+    go(); },
+  clips(v, list, i, onI, done) { const my = this.tok;
     const end = () => { this.on = false; onI && onI(-1); done && done(); };
     const next = async () => { if (my !== this.tok) return; if (i >= list.length) return end();
       let ended = false; const fin = () => { if (!ended && my === this.tok) { ended = true; i++; next(); } };
@@ -549,8 +570,9 @@ const TTS = { on: false, tok: 0, keep: [],
       const p = A.play(); if (p) p.catch(e => { if (my === this.tok && e.name === 'NotAllowedError') { this.stop(); onI && onI(-1); } }); };
     next(); },
   device(t, fin, end) { const v = this.pick(); if (!v) { toast('Audio yuklanmadi. Internetni tekshiring.'); return end(); }
-    const u = new SpeechSynthesisUtterance(t.replace(/[“”«»]/g, '').replace(/[–—]/g, ',')); u.voice = v; u.lang = v.lang; u.rate = S.rate; this.keep.push(u); u.onend = u.onerror = fin; speechSynthesis.speak(u); } };
-if (canTTS) speechSynthesis.getVoices();
+    const u = new SpeechSynthesisUtterance(forTTS(t)); u.voice = v; u.lang = v.lang; u.rate = S.rate; this.keep.push(u); u.onend = u.onerror = fin; speechSynthesis.speak(u); } };
+// Edge ovozlar ro'yxatini sahifa ochilgandan keyin beradi: nomlar ko'rinib turgan bo'lsa, yangilanadi
+if (canTTS) { let had = !!edgeV(VOICES[0]); speechSynthesis.onvoiceschanged = () => { const h = !!edgeV(VOICES[0]); if (h !== had) { had = h; if (/^(home|voices|settings)$/.test(route()[0])) render(1); } }; }
 
 /* ================= Ovozni tanish va yozib olish ================= */
 const ERR = {
@@ -830,24 +852,25 @@ V.stats = () => { const H = mem.hist, B = H.slice(-14), L = Object.entries(mem.s
 
 /* ================= Sozlama va yordam ================= */
 V.settings = () => { act.reset = () => { const old = JSON.stringify(mem); mem = JSON.parse(JSON.stringify(DEF)); mem.set = S; save(); render(1); toast('Natijalar o‘chirildi', () => { mem = JSON.parse(old); mem.set = S; save(); render(1); toast('Natijalar qaytarildi'); }); };
-  act.back = () => RUN.items.length ? go('run') : go('home'); act.test = (_, b) => { if (b.dataset.speaking) return TTS.stop(); TTS.play([introOf(voiceNow())], i => { if (i < 0) b.removeAttribute('data-speaking'); }); b.dataset.speaking = 1; };
+  act.back = () => RUN.items.length ? go('run') : go('home'); act.test = (_, b) => { if (b.dataset.speaking) return TTS.stop(); TTS.play([introFor(voiceNow())], i => { if (i < 0) b.removeAttribute('data-speaking'); }); b.dataset.speaking = 1; };
   return `<div class="wrap stack">${bar('Sozlamalar')}<section class="stack t"><h2>Ko‘rinish</h2>${seg('theme', [['auto', 'Avto'], ['light', 'Yorug‘'], ['dark', 'Tungi']], 'Ko‘rinish')}</section>
-  <section class="stack t"><h2>Ovoz</h2><div class="grp"><button class="set" data-a="go" data-v="voices"><span><span class="b">O‘qiydigan ovoz</span><span class="mut sm" style="display:block">${voiceNow().n}, ${voiceNow().a.toLowerCase()}</span></span><span class="mut">${I('next')}</span></button>${sw('speak', 'Savolni ovozda o‘qish')}${sw('readAns', 'Namunaviy javobni o‘zi o‘qisin')}${sw('sound', 'Tugma va natija tovushlari')}</div>${seg('rate', [[.8, 'Sekin'], [1, 'O‘rtacha'], [1.2, 'Tez']], 'Tezlik')}<button class="btn" data-a="test">${I2('vol', 'stop')}<span>Ovozni sinash</span></button></section>
+  <section class="stack t"><h2>Ovoz</h2><div class="grp"><button class="set" data-a="go" data-v="voices"><span><span class="b">O‘qiydigan ovoz</span><span class="mut sm" style="display:block">${vName(voiceNow())}, ${vAbout(voiceNow()).toLowerCase()}</span></span><span class="mut">${I('next')}</span></button>${sw('speak', 'Savolni ovozda o‘qish')}${sw('readAns', 'Namunaviy javobni o‘zi o‘qisin')}${sw('sound', 'Tugma va natija tovushlari')}</div>${seg('rate', [[.8, 'Sekin'], [1, 'O‘rtacha'], [1.2, 'Tez']], 'Tezlik')}<button class="btn" data-a="test">${I2('vol', 'stop')}<span>Ovozni sinash</span></button></section>
   <button class="btn" data-a="go" data-v="help">${I('help')}Yordam</button><div class="stack t"><button class="btn bad hold" data-a="hclick" data-hold="reset"><span>Natijalarni o‘chirish</span></button><p class="mut sm" style="text-align:center">Bir soniya bosib turing. Adashsangiz, darrov qaytarasiz.</p></div></div>`; };
 let voBack = 'home';
 V.voices = () => { act.back = () => go(voBack); const cur = voiceNow().id;
-  act.hear = (id, b) => { if (b.dataset.speaking) return TTS.stop(); TTS.play([introOf(VOICES.find(z => z.id === id))], i => { if (i < 0) b.removeAttribute('data-speaking'); }, null, id); b.dataset.speaking = 1; };
-  act.pickv = id => { S.vo = id; save(); TTS.stop(); render(1); buzz(10); toast(`${voiceNow().n} tanlandi`); };
+  act.hear = (id, b) => { if (b.dataset.speaking) return TTS.stop(); TTS.play([introFor(VOICES.find(z => z.id === id))], i => { if (i < 0) b.removeAttribute('data-speaking'); }, null, id); b.dataset.speaking = 1; };
+  act.pickv = id => { S.vo = id; save(); TTS.stop(); render(1); buzz(10); toast(`${vName(voiceNow())} tanlandi`); };
   return `<div class="wrap stack t">${bar('O‘qiydigan ovoz')}<p class="mut" style="padding-bottom:8px">Karnay belgisini bosing, ovoz o‘zini tanishtiradi. Yoqqanini tanlang, butun saytni shu ovoz o‘qiydi.</p>
-  ${VOICES.map((v, i) => `<div class="vo ${i ? 'tq' : 'tw'}"><button class="ic hear" data-a="hear" data-v="${v.id}" aria-label="${v.n} ovozini eshitish">${I2('vol', 'stop')}</button><div><h2>${v.n}</h2><p class="b" style="margin-top:4px">${v.a}</p></div>${WV}${v.id === cur ? `<span class="btn done">${I('ok')}Tanlangan</span>` : `<button class="btn" data-a="pickv" data-v="${v.id}" aria-label="${v.n} ovozini tanlash">Tanlash</button>`}</div>`).join('')}</div>`; };
+  ${VOICES.map((v, i) => `<div class="vo ${i ? 'tq' : 'tw'}"><button class="ic hear" data-a="hear" data-v="${v.id}" aria-label="${vName(v)} ovozini eshitish">${I2('vol', 'stop')}</button><div><h2>${vName(v)}</h2><p class="b" style="margin-top:4px">${vAbout(v)}</p></div>${WV}${v.id === cur ? `<span class="btn done">${I('ok')}Tanlangan</span>` : `<button class="btn" data-a="pickv" data-v="${v.id}" aria-label="${vName(v)} ovozini tanlash">Tanlash</button>`}</div>`).join('')}
+  <p class="note info">${edgeV(VOICES[0]) ? 'Madina va Sardor internet orqali o‘qiydi. Ular ulanmasa, o‘rniga Saida va Jasur ishlaydi.' : 'Saytni kompyuterda Microsoft Edge brauzerida ochsangiz, tabiiyroq Madina va Sardor ovozlari o‘qiydi.'}</p></div>`; };
 V.help = () => { const d = (t, b) => `<details><summary>${t}${I('down')}</summary><div class="stack t" style="padding-top:4px">${b}</div></details>`;
   return `<div class="wrap">${bar('')}${envNote()}<h1 style="margin:4px 0 24px">Yordam</h1>${d('Qanday tayyorlanaman?', `<p>1. O‘rganish bo‘limida savolning namunaviy javobini tinglang va o‘qing.</p><p>2. “Yashirish”ni bosib, javobni eslashga harakat qiling.</p><p>3. Mikrofonli “Javob” tugmasini bosib, o‘z so‘zingiz bilan gapiring.</p><p>4. Biletlar bo‘limida ${NV} ta variantdan birini yeching: har birida 3 ta savol bor.</p>`)}
   ${d('Qulay imkoniyatlar', '<p>Ro‘yxatda qatorni o‘ngga suring: yodladim. Chapga suring: darrov mashq.</p><p>Qatorni bosib turing yoki qidiruv yonidagi belgini bosing: bir nechtasini tanlab, birga mashq qilasiz.</p><p>Qidiruvga savol raqamini yozsangiz, o‘sha savol chiqadi.</p><p>Adashsangiz, pastdagi “Qaytarish”ni bosing.</p>')}
   ${d('Mikrofon ishlamayapti', '<p>Android’da Chrome, iPhone’da Safari’dan oching. Telegram ichidagi oynada mikrofon ishlamasligi mumkin.</p><p>Brauzer ruxsat so‘raganda “Ruxsat berish”ni bosing. Avval rad etgan bo‘lsangiz, manzil satri yonidagi sayt sozlamalaridan mikrofonni yoqing.</p><p>“Avtomatik” usulda gapingiz matnga aylantirilib tekshiriladi. Hamma telefon o‘zbekcha nutqni tanimaydi. Unda “Ovoz yozish”ni tanlang: ovozingiz yoziladi, uni eshitib, aytgan fikrlaringizni o‘zingiz belgilaysiz. “Yozish” usuli har doim ishlaydi.</p>')}
-  ${d('Ovoz chiqmayapti', '<p>Telefon ovozini balandlating va iPhone’da ovozsiz rejimni o‘chiring. Ovoz internetdan yuklanadi, bir marta eshitilgani telefonda saqlanib qoladi.</p><p>Sozlamalarda boshqa ovozni tanlab ko‘ring yoki tezligini o‘zgartiring.</p>')}
+  ${d('Ovoz chiqmayapti', '<p>Telefon ovozini balandlating va iPhone’da ovozsiz rejimni o‘chiring. Ovoz internetdan yuklanadi. Saida va Jasurning bir marta eshitilgan yozuvi qurilmada saqlanib qoladi, Madina va Sardorga esa har safar internet kerak.</p><p>Sozlamalarda boshqa ovozni tanlab ko‘ring yoki tezligini o‘zgartiring.</p>')}
   ${d('Ball qanday qo‘yiladi?', '<p>Savolda: 75 ball mazmun, 15 ball to‘liqlik (taxminan 50 so‘zdan), 10 ball sabab va misol uchun. Hamma fikrni aytish shart emas: asosiy fikrlar va yana 2–3 tasi yetarli.</p><p>Atamada: 75 ball ma’no, 15 ball to‘liqlik, 10 ball misol uchun.</p><p>Asosiy fikr aytilmasa, ball cheklanadi. Kalit so‘zlarni gap tuzmasdan sanash, savolni takrorlash yoki boshqa savolga javob berish past ball oladi.</p><p>90 dan 5, 70 dan 4, 60 dan 3. Bu taxminiy baho: sayt so‘z va iboralarni solishtiradi, ma’noni odamdek tushunmaydi va ba’zan yanglishadi. To‘g‘ri aytganingizni topmasa, “Aytgandim”ni bosing. Imtihonda bahoni o‘qituvchi qo‘yadi.</p>')}
   ${d('Javoblar qayerdan olingan?', `<p>Asos – fan darsligi va ma’ruzalar. Nazariya, yil va raqamlar xalqaro manbalar bilan solishtirilgan: asl ilmiy maqolalar, Nobel qo‘mitasi, AQSh Federal rezervi va boshqa rasmiy tashkilotlar. Farq chiqqan joyda ishonchliroq manba olingan.</p><p>Jami ${Object.keys(DATA.SRC).length} ta manba bor. Har bir javob tagidagi “Manbalar”ni ochsangiz, havolalari chiqadi.</p><p>Fikr so‘raladigan savollarda bu namuna, o‘z fikringizni aytishingiz mumkin.</p>`)}
-  ${d('Ovozlar qayerdan olingan?', '<p>Saida va Jasur – kompyuter ovozlari, haqiqiy odamlar emas. Ular Silero Team’ning ochiq modellari bilan yaratilgan, shuning uchun ayrim ism va atamalarni sal boshqacha aytishi mumkin.</p><p><a href="https://github.com/snakers4/silero-models" target="_blank" rel="noopener">Silero Models</a> litsenziyasi: Saida uchun <a href="https://github.com/snakers4/silero-models/blob/master/LICENSE_CIS" target="_blank" rel="noopener">MIT</a>, Jasur uchun <a href="https://github.com/snakers4/silero-models/blob/master/LICENSE" target="_blank" rel="noopener">CC BY-NC-SA 4.0</a>, ya’ni faqat notijorat foydalanish.</p>')}
+  ${d('Ovozlar qayerdan olingan?', '<p>Hammasi kompyuter ovozi, haqiqiy odamlar emas.</p><p>Madina va Sardor – Microsoft ovozlari. Ular Edge brauzerining o‘zida bor, shuning uchun faqat o‘sha yerda ishlaydi. O‘qiladigan savol va javob matni Microsoft xizmatiga yuboriladi.</p><p>Boshqa brauzerlarda Saida va Jasur o‘qiydi. Ular Silero Team’ning ochiq modellari bilan yaratilgan, shuning uchun ayrim ism va atamalarni sal boshqacha aytishi mumkin.</p><p><a href="https://github.com/snakers4/silero-models" target="_blank" rel="noopener">Silero Models</a> litsenziyasi: Saida uchun <a href="https://github.com/snakers4/silero-models/blob/master/LICENSE_CIS" target="_blank" rel="noopener">MIT</a>, Jasur uchun <a href="https://github.com/snakers4/silero-models/blob/master/LICENSE" target="_blank" rel="noopener">CC BY-NC-SA 4.0</a>, ya’ni faqat notijorat foydalanish.</p>')}
   ${d('Ma’lumotlarim qayerda saqlanadi?', '<p>Natijalar faqat shu brauzerning o‘zida saqlanadi, saytning serveri yo‘q. Avtomatik tanishda ovozingizni brauzer ishlab chiqaruvchisi (Google yoki Apple) xizmati matnga aylantiradi.</p>')}</div>`; };
 
 render();
