@@ -1,0 +1,241 @@
+@1 Chegaralangan ratsionallik | Bounded rationality
+A Odamning vaqti, ma'lumoti va aqliy imkoniyati cheklangani uchun u eng yaxshi emas, yetarlicha yaxshi qaror qiladi.|Tushunchani Herbert Saymon kiritgan.|Masalan, odam hamma bankni emas, uchtasini solishtirib kredit oladi.
+K !Vaqt, ma'lumot, aqliy imkoniyat cheklangan: vaqt/malumot/ahborot/imkoniyat chekl/aqli chekl/bilimi chekl; !Eng yaxshi emas, yetarlicha yaxshi variant: yetarlicha/qoniqarli/eng yahshi emas/toliq ratsional emas/toliq oqilona emas; Saymon: saymon/simon; Misol: masalan/bank/kredit/dokon/aksiya
+S d23-70 m1 SI55
+@2 Evristika | Heuristic
+A Evristika – murakkab savolga tez javob beradigan sodda aqliy qoida, ya'ni qisqa yo'l.|U vaqtni tejaydi, lekin tizimli xatoga ham olib kelishi mumkin.|Masalan, “taniqli bank ishonchli” deb, shartlarni solishtirmay omonat qo'yish.
+K !Sodda aqliy qoida, qisqa yo'l: qisqa yol/sodda qoida/oddiy qoida/tez qaror/tezkor/soddalashtir; Vaqtni tejaydi: vaqt/tez/oson/kuch tej; !Xatoga olib kelishi mumkin: hato/adash/ogish/notogri; Misol: masalan/bank/aksiya/dokon/kompaniya
+S d423-430 TK74
+@3 Kognitiv og'ish | Cognitive bias
+A Kognitiv og'ish – fikrlashda muntazam, bir yo'nalishda takrorlanadigan xato.|U tasodifiy emas va tajribali odamda ham uchraydi.|Masalan, investor faqat o'z fikrini tasdiqlagan yangiliklarni o'qiydi.
+K !Fikrlashdagi muntazam xato: muntazam/tizimli/takrorlan/doimiy hato/fikrlash>hato/bir tomon; Tasodifiy emas: tasodifiy/tajribali/hamma odam/har kim; Misol: masalan/investor/langar/tasdiq/ortiqcha ishon
+S d430-443 TK74
+@4 Anchoring (langar effekti) | Anchoring
+A Langar effekti – odamning birinchi ko'rgan raqamiga bog'lanib qolib, keyingi bahosini undan yetarlicha uzoqlashtira olmasligi.|Masalan, investor aksiyani 100 mingga olgani uchun, narx 60 mingga tushsa ham “100 ga qaytadi” deb kutadi.|Buni qiymatni mustaqil hisoblash kamaytiradi.
+K !Birinchi raqamga bog'lanib qolish: birinchi/dastlabki/boshlangich/oldingi narh/eski narh/sotib olgan narh; !Keyingi baho shunga tortiladi, yangi ma'lumot yetarli hisobga olinmaydi: yetarli/uzoqlash/keyingi baho/yangi malumot/tasir qil/qaytadi deb/bogliq bolib/asos qilib/shunga qarab; Misol: masalan/ming/aksiya/narh/uy; Yechim: mustaqil/hisobla/solishtir
+S d493-510 m11 TK74
+@5 Mavjudlik evristikasi | Availability heuristic
+A Mavjudlik evristikasi – odam hodisa ehtimolini uning misoli esga qanchalik oson kelishiga qarab baholashi.|Ko'p ko'rsatilgan yoki yaqinda bo'lgan voqea ko'p uchraydigandek tuyuladi.|Masalan, bank bankrotligi haqida ko'p eshitgan odam hamma omonatini yechib oladi.
+K !Oson esga kelgan narsaga qarab baholash: esga kel/esiga kel/esiga tush/esga tush/yodga/yodda qol/esda qol/hotira/oson esla; !Ko'p uchraydigandek tuyulishi: kop uchra/ehtimol/tez tez/katta deb/muhim deb/kop deb; Takror yoki yaqindagi yangilik: yangilik/yaqinda/takror/kop korsat/kop eshit; Misol: masalan/bank/samolyot/bankrot/firib
+S d484-493 TK73
+@6 Vakillik evristikasi | Representativeness heuristic
+A Vakillik evristikasi – narsani tanish qolipga o'xshashligiga qarab baholash va kichik misoldan katta xulosa chiqarish.|Bunda umumiy statistika unutiladi.|Masalan, foydasi ikki chorak o'sgan kompaniyani doim o'sadigan zo'r kompaniya deb o'ylash.
+K !O'xshashlik yoki qolipga qarab baholash: ohshash/qolip/stereotip/ohshat/tashqi korinish; !Kichik namunadan katta xulosa: kichik/kam malumot/ikki chorak/qisqa/bir ikki/oz malumot/umumiy hulosa; Statistikani unutish: statistik/ehtimol/bazaviy; Misol: masalan/kompaniya/chorak/aksiya
+S d473-484 TK74
+@7 Yo'qotishdan qochish | Loss aversion
+A Yo'qotishdan qochish – zararning xuddi shuncha foydadan kuchliroq his qilinishi, taxminan ikki baravar.|Shuning uchun investor zararni tan olmay, tushayotgan aksiyani ushlab turadi.|Masalan, 100 ming yo'qotish alami 100 ming topish quvonchidan katta.
+K !Zarar foydadan kuchliroq seziladi: yoqotish>kuchli/zarar>kuchli/yoqotish>ogir/zarar>ogir/yoqotish>katta/yoqotish alam/baravar/barobar/yoqotish>qattiq; Taxminan ikki baravar: ikki baravar/ikki barobar/2 25; Zararli aksiyani ushlab turish: ushlab/sotmay/zararni tan/sotmas; Misol: masalan/ming/aksiya/million
+S d77-90 m11 KT79 TK92
+@8 Istiqbollar nazariyasi | Prospect theory
+A Istiqbollar nazariyasi odamlar risk ostida aslida qanday qaror qilishini tushuntiradi, uni 1979-yilda Kaneman va Tverskiy yaratgan.|Odam umumiy boylikni emas, tayanch nuqtaga nisbatan yutuq va yo'qotishni baholaydi.|Yutuqda riskdan qochadi, yo'qotishda esa riskka moyil bo'ladi.
+K !Tayanch nuqtaga nisbatan yutuq va yo'qotish: {ref}/yutuq va yoqotish/yutuq>yoqotish/foyda va zarar; !Yutuqda riskdan qochish, yo'qotishda tavakkal: yutuqda/yoqotishda/zararda/foydada/riskka moyil; Kaneman va Tverskiy: kaneman/kahneman/tversk; Yo'qotish kuchliroq, ehtimol buziladi: {loss}/ehtimol; Real qarorni tushuntiradi: aslida/real/haqiqatda/amalda
+S d77-90 m11 KT79
+@9 Kutilayotgan naflilik nazariyasi | Expected utility theory
+A Bu nazariyaga ko'ra ratsional odam eng yuqori kutilayotgan naflilik beradigan variantni tanlaydi.|Har bir natijaning nafi ehtimoliga ko'paytirilib, qo'shiladi.|Uni Bernulli boshlagan, fon Neyman va Morgenshtern aksiomalar bilan asoslagan.
+K !Eng yuqori kutilayotgan naflilikni tanlash: eng yuqori/eng katta/maksimal/kop naf/naflilik yuqori; !Naf ehtimolga ko'paytiriladi: ehtimol; Ratsional odam: ratsional/oqilona; Bernulli, Neyman, Morgenshtern: bernulli/neyman/morgen/aksioma; Misol: masalan/lotereya/omonat/sugurta
+S d70-76 BE38 VNM44
+@10 Referens nuqta | Reference point
+A Referens nuqta – odam natijani foyda yoki zarar deb baholaydigan tayanch, solishtirish nuqtasi.|Investor uchun bu ko'pincha aksiyani sotib olgan narxi bo'ladi.|Masalan, 100 mingga olingan aksiya 90 ming bo'lsa zarar, 80 mingga olgan odamga esa foyda.
+K !Solishtirish, tayanch nuqtasi: solishtir/taqqosla/tayanch/nisbatan/boshlangich; !Foyda yoki zarar shunga qarab belgilanadi: foyda>zarar/zarar>foyda/yutuq/yoqotish; Sotib olgan narx: sotib olgan narh/harid narh/olgan narh; Misol: masalan/ming/aksiya/maosh
+S d77-90 KT79
+@11 Framing effekti | Framing effect
+A Framing – bir xil ma'lumot turlicha ifodalansa, odamning qarori o'zgarishi.|Masalan, “90 foiz mijoz qarzini qaytaradi” degan gap “10 foiz qaytarmaydi”dan yaxshiroq qabul qilinadi.|Bank va reklama bundan foydalanadi.
+K !Bir xil ma'lumot, turli ifoda: bir hil/turlicha/ifoda/taqdim/qanday aytil/qanday korsat; !Qaror o'zgaradi: qaror>ozgar/ozgaradi/tasir qil/boshqacha tanla/boshqacha qabul/yahshiroq qabul; Misol: masalan/foiz/chegirma/kredit; Reklama, bank: reklama/bank/dokon
+S d98-129 TK81
+@12 Mental hisob | Mental accounting
+A Mental hisob – odam bir xil pulni xayolida alohida hisoblarga ajratib, har xil ishlatishi.|Aslida pulning qiymati qayerdan kelganiga bog'liq emas.|Masalan, mukofot pulini oson sarflab, maoshini tejash.|Tushunchani Taler kiritgan.
+K !Pulni xayolda alohida hisoblarga ajratish: alohida/ajrat/hayol/har hil hisob/bolib/turli hisob; Aslida pul bir xil: aslida/bir hil/pul pul/farqi yoq; !Turlicha ishlatish, misol: sarfla/mukofot/maosh/dividend/masalan/tejay; Taler: taler/thaler
+S d228-245 TH85 TH99
+@13 Ortiqcha ishonch | Overconfidence
+A Ortiqcha ishonch – odamning o'z bilimi va prognozini haqiqatdan yuqori baholashi.|Uning uch turi bor: natijani oshirish, o'zini boshqalardan ustun qo'yish va haddan aniq ishonish.|Masalan, investor “aniq bilaman” deb hamma pulini bitta aksiyaga qo'yadi.
+K !O'z bilimini haqiqatdan yuqori baholash: haqiqatdan/yuqori baho/oshirib/ortiqcha baho/keragidan/oziga haddan/ozini bilimdon; Uch turi: uch/ustun/yahshiroq/aniqlik/haddan aniq; !Oqibat yoki misol: ko'p risk, ko'p savdo: masalan/kop savdo/katta risk/hamma pul/riskni/zarar/tez tez
+S d511-520 m14 MH08
+@14 O'z-o'ziga bog'lash og'ishi | Self-attribution bias
+A Bu og'ishda odam yutuqni o'z mahoratiga, zararni esa omad yoki bozorga bog'laydi.|Natijada u xatosidan saboq olmaydi va ishonchi oshib boradi.|Uni savdo kundaligi kamaytiradi.
+K !Yutuqni o'ziga yozish: yutuq>oz/foyda>oz/foyda>mahorat/yutuq>mahorat/muvaffaqiyat>oz; !Zararni bozor yoki omadga bog'lash: zarar>bozor/yoqotish>bozor/omad/tashqi/boshqalar>ayb/bozorni ayb; Saboq olmaslik, ishonch oshishi: saboq/ishonch>osh/organma/takror; Kundalik: kundalik/yozib
+S d520-535 GO01
+@15 Tasdiqlash og'ishi | Confirmation bias
+A Tasdiqlash og'ishi – odamning o'z fikriga mos dalilni izlab, zid dalilni e'tiborsiz qoldirishi.|Masalan, aksiyani yoqtirgan investor faqat yaxshi sharhlarni o'qiydi.|Yechim – ataylab qarshi dalil izlash.
+K !O'z fikriga mos dalilni izlash: fikriga mos/fikrini tasdiq/oz fikri/mos keladigan/yoqadigan/faqat yahshi; !Zid dalilni e'tiborsiz qoldirish: zid/qarshi/salbiy/etiborsiz/rad et/kormay/inkor; Misol: masalan/investor/aksiya/loyiha/rahbar; Yechim: qarshi dalil/mustaqil/tanqid
+S d430-443 NI98
+@16 Olomon effekti | Herding
+A Olomon effekti – odam o'z tahlili o'rniga ko'pchilik qilgan ishni takrorlashi.|Sababi: “boshqalar ko'proq biladi” degan fikr va chetda qolish qo'rquvi.|U narxni qiymatdan uzoqlashtirib, pufak va vahimani kuchaytiradi.
+K !Ko'pchilikka ergashish: kopchilik/boshqalar/ergash/taqlid/takrorla/hamma; O'z tahlilidan voz kechish: oz tahlil/ozi oyla/tahlil qilma/mustaqil/oylamasdan; Sababi: ko'p biladi, chetda qolish: bil/chetda/fomo/ajral/qorq; !Oqibati: pufak, vahima: pufak/vahima/narh/zarar
+S d280-301 m8 BHW92
+@17 Status-kvo og'ishi | Status quo bias
+A Status-kvo og'ishi – o'zgartirish foydaliroq bo'lsa ham, hozirgi holatni saqlab qolishga moyillik.|Sababi inersiya va xato qilishdan qo'rqish.|Masalan, odam yillar davomida foizi past omonatini boshqa bankka o'tkazmaydi.
+K !Hozirgi holatni saqlashga moyillik: hozirgi holat/eski holat/ozgartirma/ozgartirishni istama/shunday qol/odatiy; !O'zgartirish foydali bo'lsa ham: foydali bolsa ham/yahshiroq/foydaliroq/qulayroq/garchi; Sabab: inersiya, qo'rquv: inersiya/erin/dangasa/qorq/afsus; Misol: masalan/omonat/bank/tarif
+S d98-129 SZ88
+@18 Dispozitsiya effekti | Disposition effect
+A Dispozitsiya effekti – investorning foydali aksiyani erta sotib, zararli aksiyani uzoq ushlab turishi.|Sababi yo'qotishdan qochish: zararni tan olish og'ir.|Shefrin va Statman nomlagan, Odin 10 ming hisobda tasdiqlagan.
+K !Foydali aksiyani erta sotish: foydali>erta/foydali>tez/foyda>erta/yutgan>erta/osgan>sot/foydadagi>sot; !Zararli aksiyani ushlab turish: zarar>ushla/zarar>sotma/zarar>kech/yutqazgan>ushla/tushgan>ushla/zarar>uzoq; Sabab: yo'qotishdan qochish: {loss}/tan ol/afsus/gurur; Shefrin, Statman, Odin: shefrin/statman/odin/odean
+S d301-311 m8 SS85 OD98
+@19 Uy puli effekti | House money effect
+A Uy puli effekti – odam yaqinda yutgan pulini “tekin” deb bilib, u bilan ko'proq tavakkal qilishi.|Masalan, aksiyadan 5 million foyda ko'rgan investor shu pulni juda riskli tokenga tikadi.|Aslida yutilgan pul ham o'zining puli.
+K !Yutilgan pul bilan ko'proq tavakkal: yutgan>tavakkal/yutilgan>tavakkal/foyda>tavakkal/yutgan>risk/foyda>risk/yutilgan>risk/yutuq>tavakkal/yutuq>risk; Tekin pul deb bilish: tekin/oson pul/begona pul/ozganing/oson kelgan; Misol: masalan/million/kazino/token/aksiya; Aslida o'z puli: aslida/oz puli
+S d130-137 TJ90
+@20 FOMO | Fear of missing out
+A FOMO – imkoniyatni boy berib qo'yish, boshqalar foyda olayotganda chetda qolish qo'rquvi.|U odamni tahlilsiz va qimmat narxda sotib olishga undaydi.|Masalan, kripto narxi uch barobar oshgandan keyin shoshib sotib olish.
+K !Imkoniyatni boy berish, chetda qolish qo'rquvi: imkoniyat/chetda qol/qolib ket/boy ber/quruq qol; !Shoshib, tahlilsiz sotib olish: shosh/tahlilsiz/oylamasdan/qimmat/sotib ol; Boshqalar foydasini ko'rish: boshqalar/hamma/dost; Misol: masalan/kripto/aksiya
+S d280-301 m8 BHW92
+@21 Nudge (yumshoq turtki) | Nudge
+A Nudge – tanlovni cheklamasdan va majburlamasdan, muhitni o'zgartirib, foydali qarorga undash.|Uni Taler va Sanstayn ommalashtirgan.|Masalan, pensiya jamg'armasiga avtomatik qo'shish, lekin chiqish erkin.
+K !Majburlamasdan foydali qarorga undash: majburlama/yumshoq/undash/yonaltir/turtki/foydali qaror; !Tanlov erkinligi saqlanadi: erkin/chiqish/rad et/voz kech/ihtiyor/ozi tanla/cheklama; Taler va Sanstayn: taler/thaler/sanstayn/sunstein; Misol: masalan/pensiya/eslatma/avtomatik/default
+S d91-98 m2 TS08
+@22 Tanlov arxitekturasi | Choice architecture
+A Tanlov arxitekturasi – variantlarning odamga qanday tartibda, sonda va shaklda taqdim etilishi.|Neytral taqdimot bo'lmaydi, chunki biror variant baribir birinchi turadi.|Masalan, ilovada jamg'arma tugmasini birinchi ekranga qo'yish.
+K !Variantlar qanday taqdim etilishi: taqdim/joylash/tartib/korsat/tashkil/shakl; !Qarorga ta'sir qiladi yoki neytral emas: tasir/neytral/birinchi/ozgar/undaydi; Misol: masalan/ilova/dokon/bank/menyu/tarif
+S d98-129 m2 TS08
+@23 Default variant | Default option
+A Default – odam hech narsa tanlamasa avtomatik kuchga kiradigan, oldindan belgilangan variant.|Inersiya tufayli ko'pchilik shunda qolib ketadi.|Masalan, maoshning 3 foizi avtomatik jamg'armaga o'tadi, xohlasa o'chiradi.
+K !Tanlamasa avtomatik kuchga kiradi: avtomatik/oldindan belgilan/oldindan tanlan/tanlamasa/hech narsa qilma/ozi qol; !Ko'pchilik o'zgartirmaydi: inersiya/ozgartirma/qolib ket/kopchilik/erin/shunda qol; Misol: masalan/maosh/pensiya/jamgar/obuna
+S d98-129 m2 MS01 JG03
+@24 Sludge (yomon ishqalanish) | Sludge
+A Sludge – odamga foydali qarorni ataylab qiyinlashtiradigan to'siqlar, nudge'ning teskarisi.|Masalan, obunani bir bosishda ochib, bekor qilish uchun ofisga borishni talab qilish.|Taler uni yo'qotishga chaqirgan.
+K !Foydali qarorni qiyinlashtiradigan to'siq: qiyinlashtir/tosiq/murakkab/ortiqcha qadam/ortiqcha qogoz/qiyin; Nudge teskarisi: teskari/nudge/turtki/aksi; !Misol: bekor qilish qiyin: obuna/bekor/ariza/masalan/hujjat/ofis; Taler: taler/thaler
+S d91-129 m2 TH18
+@25 SMarT dasturi | Save More Tomorrow
+A “Ertaga ko'proq jamg'ar” – ishchi kelajakdagi maosh oshishining bir qismini jamg'arishga oldindan rozi bo'ladigan dastur.|Hozirgi maosh kamaymagani uchun yo'qotish hissi bo'lmaydi.|Taler va Benartsi tajribasida jamg'arma 40 oyda 3,5 foizdan 13,6 foizga oshgan.
+K !Maosh oshganda jamg'arma ham oshadi: maosh>osh/oylik>osh/kelajak>maosh/maosh>jamgar/oldindan rozi; !Hozirgi maosh kamaymaydi, yo'qotish hissi yo'q: kamayma/yoqotish/sezma/hozirgi maosh/inersiya; Natija 3,5 dan 13,6 foizga: 13/3 5/40 oy/foizga; Taler va Benartsi: taler/thaler/benartsi
+S d98-129 m2 TB04
+@26 Risk va noaniqlik | Risk vs. uncertainty
+A Riskda mumkin bo'lgan natijalar ehtimoli ma'lum, noaniqlikda esa noma'lum.|Farqni 1921-yilda Frenk Nayt ko'rsatgan.|Masalan, sug'urtadagi avariya statistikasi – risk, yangi startap taqdiri – noaniqlik.
+K !Riskda ehtimol ma'lum: ehtimol>malum/ehtimol>hisobla/ehtimolini bil/statistika/hisoblash mumkin; !Noaniqlikda ehtimol noma'lum: nomalum/bilma/hisoblab bolma/aniq emas/statistika yoq/bilib bolma; Nayt: nayt/knight; Misol: masalan/sugurta/startap/tanga/pandemi
+S d56-70 d130-137 KN21
+@27 Riskka munosabat turlari | Risk attitudes
+A Riskka munosabat uch xil: riskdan qochish, befarqlik va riskka moyillik.|Riskdan qochuvchi aniq kichikroq foydani tanlaydi, moyil odam katta yutuq uchun tavakkal qiladi, befarq odam faqat o'rtacha daromadga qaraydi.|Masalan, omonat, fond va kriptovalyuta.
+K !Riskdan qochish: qoch/ehtiyot/aniq foyda/kafolat; !Riskka moyillik: moyil/tavakkal/katta yutuq/katta foyda; Befarqlik: befarq/neytral/ortacha; Misol: masalan/omonat/kripto/aksiya/lotereya
+S d130-137 m4 BE38
+@28 Ellsberg paradoksi | Ellsberg paradox
+A Ellsberg paradoksi – odamlar ehtimoli ma'lum tanlovni ehtimoli noma'lum tanlovdan afzal ko'rishi.|Ya'ni ular noaniqlikdan riskdan ham ko'proq qochadi.|Masalan, 50 ta qizil va 50 ta qora sharli idish tarkibi noma'lum idishdan ko'ra ko'proq tanlanadi.
+K !Ehtimoli ma'lum variant afzal ko'riladi: malum>afzal/malum>tanla/aniq>tanla/ehtimol>malum/aniq>afzal; !Noaniqlikdan qochish: noaniqlikdan/nomalum/noaniq; Misol: sharlar: shar/idish/masalan/quti
+S d56-70 EL61
+@29 O'yinchi xatosi | Gambler's fallacy
+A O'yinchi xatosi – mustaqil hodisalarda oldingi natijalar keyingisini o'zgartiradi deb o'ylash.|Masalan, “aksiya to'rt kun tushdi, bugun albatta ko'tariladi”.|Aslida tanga xotiraga ega emas, har safar ehtimol bir xil.
+K !Oldingi natija keyingisiga ta'sir qiladi deb o'ylash: oldingi>keyingi/ketma ket/endi albatta/navbat/oldingi natija/endi yut/endi kotaril; !Aslida hodisalar mustaqil: mustaqil/bogliq emas/hotira/ehtimol>bir hil/ehtimol>ozgarma/tasir qilma; Misol: masalan/tanga/ruletka/aksiya/kazino
+S d130-159 m4 TK71
+@30 Diversifikatsiya | Diversification
+A Diversifikatsiya – pulni bir-biriga kam bog'liq turli aktivlarga bo'lib, riskni kamaytirish.|Bitta aktivning zarari boshqasi bilan qisman qoplanadi.|U bozor riskini yo'qotmaydi.|Masalan, omonat, obligatsiya va turli soha aksiyalari.
+K !Pulni turli aktivlarga bo'lish: turli/har hil/bolib/taqsim/bitta savat/bir nechta; !Riskni kamaytirish: risk/zarar>qopla/hatar/himoya; Kam bog'liq aktivlar, bozor riski qoladi: bogliq/bozor risk/korrelyats/tizimli; Misol: masalan/omonat/obligats/aksiya
+S d292-301 m8 MK52
+@31 Home bias | Home bias
+A Home bias – investorning o'z mamlakati aktivlariga me'yordan ortiq pul qo'yishi.|Sababi tanishlik va xorijdan qo'rqish.|1989-yil oxirida Yaponiya investorlari aksiyalarining 98 foizi, AQShda 94 foizi o'z mamlakatiniki bo'lgan.
+K !O'z mamlakati aktivlarini ortiqcha tanlash: oz mamlakat/oz davlat/mahalliy/oz yurt/ichki bozor; !Sababi: tanishlik, xorijdan qo'rqish: tanish/horij/chet/yahshi bil/ishonch/qorq; Oqibat: diversifikatsiya kamayadi: meyordan ortiq/{div}/risk; Misol yoki raqam: masalan/yaponiya/98/94/aqsh
+S d292-301 m8 FP91
+@32 Rebalans | Rebalancing
+A Rebalans – portfeldagi aktivlar ulushini davriy ravishda dastlabki rejaga qaytarish.|Masalan, 60 ga 40 reja 75 ga 25 bo'lib qolsa, aksiyaning bir qismi sotilib, obligatsiya olinadi.|U hissiyotsiz “qimmatini sot, arzonini ol” qoidasini bajaradi.
+K !Ulushni dastlabki rejaga qaytarish: dastlabki/reja/qaytar/nisbat/ulush/muvozanat; !Oshganini sotib, kamayganini olish: sotib/sotil/oshgan/qimmat/arzon; Misol: 60/40: 60/masalan/foiz; Hissiyotsiz, risk nazorati: hissiyot/risk/nazorat/davriy/muntazam
+S d292-301 m8 MK52
+@33 Leverej (moliyaviy richag) | Leverage
+A Leverej – qarz mablag'i yordamida o'z pulidan katta pozitsiya yoki aktivga ega bo'lish.|U foydani ham, zararni ham kattalashtiradi.|Masalan, 10 barobar leverejda narx 10 foiz tushsa, butun o'z puli yo'qoladi.
+K !Qarz bilan katta pozitsiya: qarz/katta pozits/oz pulidan katta/kichik pul; !Foyda ham, zarar ham kattalashadi: foyda>zarar/zarar>katta/zarar>osh/kuchaytir/ikki tomon/zararni ham; Misol: masalan/barobar/foiz/baravar; Bankrotlik, marja xavfi: bankrot/marja/havf/risk/yoqol
+S d160-169 d323-342 CFTC MM63
+@34 Agentlik muammosi | Agency problem
+A Agentlik muammosi – menejer (agent) va aksiyador (egasi) manfaatlarining mos kelmasligi.|Menejer kompaniya pulini o'z obro'si yoki qulayligi uchun sarflashi mumkin.|Uni nazorat, bonusni natijaga bog'lash va qarz intizomi kamaytiradi.
+K !Menejer va egalar manfaati to'qnashuvi: manfaat/mos kelma/ziddiyat/toqnash; !Menejer o'z foydasini o'ylaydi: oz foyda/oz manfaat/obro/ozini oyla/shahsiy/isrof/hashamat; Kamaytirish: nazorat, bonus: nazorat/bonus/kengash/audit/qarz; Misol: masalan/loyiha/avtomobil/ofis
+S d160-169 JM76
+@35 Axborot assimetriyasi | Information asymmetry
+A Axborot assimetriyasi – bitimda bir tomon ikkinchisidan ko'proq bilishi.|Masalan, menejer kompaniya holatini investordan yaxshi biladi, shuning uchun yangi aksiya chiqarish yomon signal bo'ladi.|Uni ochiq hisobot, audit va garov kamaytiradi.
+K !Bir tomon ko'proq biladi: koproq bil/yahshi bil/yahshiroq bil/teng emas/bir tomon; !Misol: menejer va investor yoki sotuvchi va xaridor: menejer/investor/sotuvchi/haridor/bank/qarzdor/masalan; Oqibat: ishonchsizlik, qimmat kapital: signal/ishonch/qimmat/narh/aldan; Yechim: hisobot/audit/garov/shaffof/kafolat
+S d160-169 AK70 MMJ84
+@36 Pecking order nazariyasi | Pecking order theory
+A Pecking order nazariyasiga ko'ra kompaniya avval ichki mablag'dan, keyin qarzdan, oxirida yangi aksiyadan foydalanadi.|Sababi axborot assimetriyasi: aksiya chiqarish bozorga salbiy signal beradi.|Uni Mayers va Majluf asoslagan.
+K !Avval ichki mablag': avval>ichki/birinchi>ichki/avval>foyda/avval>oz/birinchi>oz/dastlab>ichki; !Keyin qarz, oxirida aksiya: keyin>qarz/ohir>aksiya/qarz>aksiya/oxir>aksiya; Sabab: assimetriya, signal: {asim}/{signal}/harajat; Mayers va Majluf: mayers/myers/majluf
+R avval aksiya/avval yangi aksiya/birinchi aksiya/ohirida ichki/oxirida ichki::Tartib teskari: avval ichki mablag', keyin qarz, oxirida aksiya
+S d160-169 m5 MMJ84 MY84
+@37 Muvozanat (trade-off) nazariyasi | Trade-off theory
+A Bu nazariyaga ko'ra kompaniya qarzning soliq foydasi bilan bankrotlik xarajatini solishtirib, optimal kapital tuzilmasini tanlaydi.|Qarz oshgan sari foiz soliqni kamaytiradi, lekin bankrotlik xavfi ham oshadi.|Ikkalasi tenglashgan nuqta optimal hisoblanadi.
+K !Qarzning soliq foydasi: soliq; !Bankrotlik xarajati: bankrot/moliyaviy qiyin; !Optimal nuqta, muvozanat: optimal/muvozanat/tenglash/solishtir/teng bol; Misol yoki kim ko'p qarz oladi: masalan/barqaror/startap/garov
+S d160-169 KL73
+@38 Modilyani–Miller nazariyasi | Modigliani–Miller theorem
+A Mukammal bozorda kompaniya qiymati uning qarz yoki aksiya bilan moliyalashtirilganiga bog'liq emas.|Qiymatni aktivlar keltiradigan daromad belgilaydi.|Soliq qo'shilsa, qarz foizi soliqni tejagani uchun qiymat oshadi.
+K !Qiymat moliyalashtirish usuliga bog'liq emas: bogliq emas/tasir qilma/ozgarma/farqi yoq/ahamiyatsiz; !Mukammal bozor sharti: mukammal/ideal/soliqsiz/soliq yoq; Qiymatni aktivlar daromadi belgilaydi: aktiv/daromad keltir; Soliq qo'shilsa qarz foydali: soliq
+S d160-169 MM58 MM63
+@39 WACC | Weighted average cost of capital
+A WACC – kompaniyaning qarz va o'z kapitali narxining ulushiga qarab hisoblangan o'rtachasi.|Yangi loyiha daromadi shu foizdan yuqori bo'lsa, qiymat yaratadi.|Masalan, qarz 40 foiz, narxi 18, soliq 15, o'z kapitali 60 foiz, narxi 24 bo'lsa, WACC 20,52 foiz.
+K !Kapital manbalarining o'rtacha narxi: ortacha/ulush>narh/barcha manba/hamma manba; !Loyiha uchun minimal daromad: loyiha/minimal/chegara/yuqori bolsa; Tarkibi: qarz, o'z kapitali, soliq: qarz/oz kapital/soliq; Misol: 20/18/24/masalan
+S m5 CFAW
+@40 Market timing | Market timing
+A Market timing – kompaniyaning aksiyasi qimmat paytda uni chiqarishi, arzon paytda qayta sotib olishi yoki qarz olishi.|U bozor kayfiyatidan foydalanishga asoslanadi.|Beyker va Vurgler kapital tuzilmasi shu qarorlar izini saqlashini ko'rsatgan.
+K !Qimmat paytda aksiya chiqarish: qimmat>chiqar/qimmat>sot/chiqar>qimmat/yuqori narh; !Arzon paytda qayta sotib olish yoki qarz: arzon>sotib/arzon>ol/qayta sotib/qarz ol/buyback; Bozor kayfiyati: kayfiyat/bozor holat/optimiz/vaqt; Beyker va Vurgler: beyker/baker/vurgler/wurgler
+S d169-188 m5 BW02
+@41 Buyback | Share repurchase
+A Buyback – kompaniyaning o'z aksiyalarini bozordan qayta sotib olishi.|Aksiya soni kamayib, bir aksiyaga to'g'ri keladigan foyda oshadi.|Bozor uni “aksiya arzon” degan signal deb ko'radi, lekin qarz hisobiga qilinsa xavfli.
+K !Kompaniya o'z aksiyasini qayta sotib oladi: oz aksiya/qayta sotib/bozordan sotib/ozining aksiya; !Aksiya soni kamayadi, ulush yoki foyda oshadi: soni kamay/bir aksiyaga/ulush>osh/kamayadi; Signal: signal/arzon; Xavf: qarz, qimmat narx: qarz/qimmat/bonus/havf
+S d180-188 ILV95 BR05
+@42 Dividend siyosati | Dividend policy
+A Dividend siyosati – foydaning qancha qismini aksiyadorlarga to'lash va qancha qismini biznesda qoldirish qoidasi.|Yosh kompaniya ko'proq qayta investitsiya qiladi, yirigi ko'proq to'laydi.|Masalan, 10 milliard foydadan 4 milliard to'lansa, to'lov ulushi 40 foiz.
+K !Foydaning qancha qismi to'lanadi: foyda>qism/foyda>tola/foyda>taqsim/qancha/ulush; !Qolgani biznesda qoladi: qoldir/qayta investits/biznes/qolgan/kengay; Misol: masalan/foiz/milliard/40; Yosh va yirik kompaniya: yosh/yirik/osayotgan
+S d207-216 m6 MM61
+@43 “Qo'ldagi qush” nazariyasi | Bird-in-the-hand theory
+A Bu nazariyaga ko'ra investor bugungi aniq dividendni kelajakdagi noaniq narx o'sishidan afzal ko'radi.|Uni Gordon va Lintner ilgari surgan.|Miller va Modilyani esa risk dividenddan emas, biznesdan kelib chiqadi deb e'tiroz bildirgan.
+K !Bugungi dividend kelajak o'sishidan afzal: bugun>kelajak/hozir>kelajak/aniq>noaniq/dividend>afzal/aniq dividend; Gordon va Lintner: gordon/lintner; !Sababi: aniqlik, kam risk: aniq/risk/ishonch/kafolat/noaniq; Miller va Modilyani e'tirozi: miller/modilyani/etiroz
+S d207-215 m6 BH79 MM61
+@44 Dividend signali | Dividend signaling
+A Signal nazariyasiga ko'ra dividend o'zgarishi rahbariyatning kelajak haqidagi ichki ma'lumotini bildiradi.|Oshishi ishonch, kamayishi muammo belgisi deb qabul qilinadi.|Zaif kompaniya yuqori dividendni uzoq to'lay olmagani uchun signal ishonchli.
+K !Rahbariyatning ichki ma'lumotini bildiradi: ichki/kelajak/rahbar/menejer/malumot ber/habar ber; !Oshishi yaxshi, kamayishi yomon belgi: osh>yahshi/osh>ijobiy/osh>ishonch/kamay>yomon/kamay>salbiy/kamay>muammo; Ishonchliligi: zaif/qimmat/tolay olma/ishonchli; Narxga ta'siri: narh
+S d207-215 m6 BH79 MTW95
+@45 Catering nazariyasi | Catering theory
+A Catering nazariyasiga ko'ra menejer dividendni investorlar kayfiyati va talabiga moslaydi.|Dividendli aksiyalar qimmat baholanganda kompaniyalar dividend to'lashni boshlaydi, aks holda to'xtatadi.|Uni Beyker va Vurgler taklif qilgan.
+K !Investor talabiga moslashish: talab/kayfiyat/moslash/hohish/istagan; !Dividendli aksiya qimmat paytda to'lash: qimmat/yuqori baho/ustama/premium/boshla/tola; Beyker va Vurgler: beyker/baker/vurgler/wurgler
+S d228-245 m6 BW04
+@46 Sinergiya | Synergy
+A Sinergiya – birlashgan kompaniya qiymati alohida qiymatlar yig'indisidan katta bo'lishi.|U xarajatni kamaytirish yoki daromadni oshirish orqali chiqadi.|Masalan, ikki bank takroriy filiallarini yopib, xarajatni tejaydi.
+K !Birgalikda alohidadan katta: yigindi/alohida>katta/alohida>kop/birga>kop/birgalikda>kop/birgalikda>katta/birga>katta; !Xarajat kamayadi yoki daromad oshadi: harajat/daromad>osh/tejay/tejash/yangi bozor; Misol: masalan/bank/filial/ombor
+S d246-253 m7 CFMA
+@47 Hubris gipotezasi | Hubris hypothesis
+A Hubris gipotezasiga ko'ra rahbar o'ziga ortiqcha ishonib, boshqa kompaniya uchun haddan yuqori narx to'laydi.|Uni 1986-yilda Richard Roll ilgari surgan.|Natijada sinergiya ustamani qoplamaydi va xaridor aksiyadorlari zarar ko'radi.
+K !Rahbarning ortiqcha ishonchi, manmanligi: {over}/manman/kibr/gerday/ozini/yahshiroq boshqar; !Ortiqcha narx to'lash: ortiqcha tola/yuqori narh/qimmat/ustama/premium/haddan; Roll: roll/1986; Oqibat: aksiyador zarari: zarar/aksiyador/sinergiya/qoplama
+S d260-279 m7 RO86
+@48 Groupthink (guruhbozlik) | Groupthink
+A Groupthink – guruh a'zolari kelishuvni saqlash uchun shubha va qarshi fikrini aytmasligi.|Natijada risklar ko'rilmaydi va qaror sifati tushadi.|Yechim: rahbar oxirida gapiradi va bir kishi rasmiy tanqidchi bo'ladi.
+K !Qarshi fikr aytilmaydi, hamma rozi: qarshi fikr/rozi/aytma/jim/tanqid/shubha/kelishuv/hamma qoshil; !Qaror sifati tushadi, risk ko'rilmaydi: risk/sifat/hato/notogri/hatar; Yechim: anonim/tanqidchi/ohirida/mustaqil/oxirida; Misol yoki Janis: janis/masalan/kengash
+S d430-443 m7 JA82
+@49 Sarflangan xarajat tuzog'i | Sunk cost fallacy
+A Bu tuzoqda odam qaytmaydigan, allaqachon sarflangan pul tufayli zararli ishni davom ettiradi.|To'g'risi – faqat kelajakdagi foyda va xarajatga qarash.|Masalan, zavodga 5 milliard sarfladik deb, yana 3 milliard zarar qilish.
+K !Sarflangan pul tufayli davom ettirish: sarfla>davom/sarflagan/sarflangan/shuncha pul/toxtata olma/davom ettir; !Faqat kelajakka qarash kerak: kelajak/qaytma/ahamiyatsiz/endi qaytarib; Misol: masalan/loyiha/zavod/kino/milliard
+S d169-188 m7 AB85
+@50 Pre-mortem | Pre-mortem
+A Pre-mortem – loyiha boshlanmasdan oldin “u barbod bo'ldi” deb tasavvur qilib, sabablarini yozish usuli.|U odamlarga xavfni qo'rqmasdan aytish imkonini beradi va ortiqcha ishonchni kamaytiradi.|Usulni Gari Klayn taklif qilgan.
+K !Loyiha barbod bo'ldi deb oldindan tasavvur qilish: barbod/muvaffaqiyatsiz/tasavvur/oldindan/boshlanmasdan; !Sabablarini yozish, xavfni topish: sabab/havf/risk/hatar/yozish/yozadi; Ortiqcha ishonchni kamaytiradi: {over}/ishonch/ochiq ayt/qorqma; Klayn: klayn/klein
+S d267-279 m7 KL07
+@51 Samarali bozor gipotezasi | Efficient market hypothesis
+A Samarali bozorda narx mavjud axborotni to'liq aks ettiradi, shuning uchun doimiy ortiqcha daromad olib bo'lmaydi.|Uch shakli bor: kuchsiz, o'rta kuchli va kuchli.|Uni Yudjin Fama umumlashtirgan.
+K !Narx axborotni to'liq aks ettiradi: ahborot/malumot/aks ettir; !Doimiy ortiqcha daromad yo'q: ortiqcha daromad/ortiqcha foyda/bozorni yeng/doimiy foyda/bozordan kop; Uch shakl: uch/kuchsiz/kuchli; Fama: fama
+S d188-206 m10 F70
+@52 Bozor anomaliyasi | Market anomaly
+A Bozor anomaliyasi – samarali bozor nazariyasi tushuntira olmaydigan, takrorlanuvchi daromad qolipi.|Misollar: momentum, yanvar effekti va uzoq muddatli qaytish.|Lekin xarajat va riskdan keyin ham saqlanishini tekshirish kerak.
+K !Nazariya tushuntira olmaydigan holat: tushuntira/nazariya/zid/samarali bozor/mos kelma; !Takrorlanadi yoki misoli: takror/muntazam/momentum/yanvar/qayt/qolip; Tekshirish kerak: tekshir/harajat/risk
+S d188-206 JT93 RK76
+@53 Momentum effekti | Momentum effect
+A Momentum – so'nggi 3–12 oyda yaxshi o'sgan aksiyalarning yana bir muddat o'sishda davom etishi.|Sababi axborotga sekin reaksiya va olomon.|Jegadish va Titman 1993-yilda ko'rsatgan.
+K !O'sgan aksiya o'sishda davom etadi: davom/osgan>osadi/yana osadi/yana os/yahshi natija>yana; !Qisqa va o'rta muddat yoki sababi: oy/muddat/sekin/reaksiya/olomon; Jegadish va Titman: jegadish/titman; Yutqazgan tushishda davom etadi: tushgan>tush/yutqazgan
+S d188-206 m5 JT93
+@54 Cheklangan arbitraj | Limits to arbitrage
+A Cheklangan arbitraj – noto'g'ri narxni ko'rgan investor ham uni xarajat, risk va kapital yetmasligi sababli tuzata olmasligi.|Narx to'g'rilanishidan oldin yana ham og'ishi mumkin.|Shleyfer va Vishni 1997-yilda asoslagan.
+K !Noto'g'ri narxni tuzatib bo'lmasligi: tuzata olma/togrilay olma/notogri narh/tuzatib bolma/togrilanma; !Sababi: xarajat, risk, kapital: harajat/risk/kapital/qisqa sot/puli yet; Narx yana og'ishi mumkin: yana/uzoq/vaqt; Shleyfer va Vishni: shleyfer/vishni/shleifer/vishny
+S d188-206 m10 SV97
+@55 Kam va ortiqcha reaksiya | Under- and overreaction
+A Kam reaksiyada yangilik narxga sekin singadi va narx o'sha tomonga siljishda davom etadi.|Ortiqcha reaksiyada narx me'yordan oshib ketadi va keyin orqaga qaytadi.|Masalan, foyda e'lonidan keyingi siljish va vahimali tushishdan keyin tiklanish.
+K !Kam reaksiya: sekin, davom etadi: sekin/davom et/yetarli/kam reaksiya>davom/asta; !Ortiqcha reaksiya: haddan oshadi, qaytadi: haddan/meyordan/qayt/tiklan/keskin; Misol: masalan/foyda elon/habar/vahima
+S d473-484 DBT85 BT89
+@56 Xedjirlash | Hedging
+A Xedjirlash – mavjud riskni qarama-qarshi pozitsiya bilan kamaytirish.|Maqsadi foyda emas, narxni oldindan aniqlashtirish.|Masalan, eksportchi uch oydan keyingi dollar tushumini bugungi forvard kursi bilan sotadi.
+K !Qarama-qarshi pozitsiya bilan riskni kamaytirish: qarama qarshi/teskari/riskni kamaytir/himoya/riskni qopla; !Maqsadi: zararni cheklash, narxni aniqlashtirish: foyda emas/zarar/aniqlash/narhni qulf/oldindan/narhni belgila; Misol: masalan/eksport/import/forvard/fyuchers/valyuta/fermer
+S d323-342 CFTC
+@57 Opsion | Option
+A Opsion – aktivni belgilangan narxda sotib olish yoki sotish huquqi, majburiyati emas.|Xaridor premiya to'laydi va zarari shu bilan cheklanadi, sotuvchi esa majbur bo'ladi.|Call – sotib olish, put – sotish huquqi.
+K !Huquq beradi, majburiyat emas: huquq; !Xaridor premiya to'laydi, zarari cheklangan: premiya/premium/chekla; Belgilangan narxda olish yoki sotish: belgilangan/kelishilgan/oldindan/sotib olish>sotish; Call va put: call/put/koll; Sotuvchi majbur: sotuvchi
+S d323-342 CFTC BS73
+@58 Fyuchers va forvard | Futures and forward
+A Ikkalasi ham aktivni kelajakda kelishilgan narxda oldi-sotdi qilish majburiyati.|Fyuchers birjada, standart va kliring kafolati bilan, forvard esa birjadan tashqari, individual shartlar bilan tuziladi.|Forvardda kontragent riski yuqori.
+K !Kelajakda kelishilgan narxda majburiyat: kelajak/kelishilgan/belgilangan/majburiyat; !Fyuchers birjada, standart: fyuchers>birja/fyuchers>standart/birjada; !Forvard birjadan tashqari, individual: forvard>tashqari/forvard>individual/birjadan tashqari/forvard>kelish; Kontragent riski, kliring: kontragent/kliring/kafolat/marja
+S d323-342 CFTC
+@59 Axloqiy xatar | Moral hazard
+A Axloqiy xatar – oqibatini boshqa odam to'lashini bilgan kishining ko'proq risk olishi.|Masalan, “davlat baribir qutqaradi” deb bank ehtiyotsiz kredit beradi.|Uni franshiza, nazorat va o'z kapitali talabi kamaytiradi.
+K !Zararni boshqa to'laydi deb ko'proq risk olish: boshqa/baribir/davlat/qutqar/ehtiyotsiz/koproq risk/sugurta>ehtiyot; !Misol: masalan/bank/sugurta/kredit/mashina; Yechim: franshiza/nazorat/kapital talab/javobgar
+S d349-371 m9 m13 FCIC DD83
+@60 Ijtimoiy kapital | Social capital
+A Ijtimoiy kapital – odamlar o'rtasidagi aloqalar, ishonch va umumiy me'yorlardan iborat resurs.|U hamkorlikni osonlashtirib, tekshirish xarajatini kamaytiradi.|Masalan, gashtakda garovsiz pul yig'iladi, chunki hamma bir-biriga ishonadi.
+K !Aloqa, ishonch va me'yorlar: ishonch/aloqa/meyor/munosabat/tarmoq; !Hamkorlikni osonlashtiradi, xarajatni kamaytiradi: hamkorlik/harajat/oson/birga ish/tejay/tez; Misol: gashtak/mahalla/masalan/dost/qoshni; Koulman, Patnam, Burdyo: koulman/patnam/burdyo/coleman/putnam
+S d384-396 m15 CO88 PU00

@@ -1,0 +1,145 @@
+AB85 | Arkes, Blumer 1985 | Arkes, Blumer. The psychology of sunk cost. Organizational Behavior and Human Decision Processes 35(1), 124-140 (1985) | https://doi.org/10.1016/0749-5978(85)90049-4
+AK70 | Akerlof 1970 | Akerlof. The Market for "Lemons": Quality Uncertainty and the Market Mechanism. The Quarterly Journal of Economics 84(3), 488 (1970) | https://doi.org/10.2307/1879431
+AL53 | Allais 1953 | Allais. Le Comportement de l'Homme Rationnel devant le Risque: Critique des Postulats et Axiomes de l'Ecole Americaine. Econometrica 21(4), 503 (1953) | https://doi.org/10.2307/1907921
+AMS01 | Andrade va b. 2001 | Andrade, Mitchell, Stafford. New Evidence and Perspectives on Mergers. Journal of Economic Perspectives 15(2), 103-120 (2001) | https://doi.org/10.1257/jep.15.2.103
+AOL | AOL Time Warner 2002 (SEC) | AOL Time Warner Inc. Form 10-K, 2002-moliya yili. SEC EDGAR, 2003 | https://www.sec.gov/Archives/edgar/data/0001105705/000095014403004064/g81332e10vk.htm
+BARI | Barings hisoboti 1995 | Board of Banking Supervision. Report into the collapse of Barings Bank, 1995 | https://www.gov.uk/government/publications/report-into-the-collapse-of-barings-bank
+BC95 | Besley, Coate 1995 | Besley, Coate. Group lending, repayment incentives and social collateral. Journal of Development Economics 46(1), 1-18 (1995) | https://doi.org/10.1016/0304-3878(94)00045-E
+BCBS | Basel III | Basel Committee on Banking Supervision. Basel III: international regulatory framework for banks | https://www.bis.org/bcbs/basel3.htm
+BE38 | Bernoulli 1738 | Bernoulli. Exposition of a New Theory on the Measurement of Risk. Econometrica 22(1), 23 (1954) | https://doi.org/10.2307/1909829
+BH13 | Ben-David va b. 2013 | Ben-David, Graham, Harvey. Managerial Miscalibration. The Quarterly Journal of Economics 128(4), 1547-1584 (2013) | https://doi.org/10.1093/qje/qjt023
+BH79 | Bhattacharya 1979 | Bhattacharya. Imperfect Information, Dividend Policy, and "The Bird in the Hand" Fallacy. The Bell Journal of Economics 10(1), 259 (1979) | https://doi.org/10.2307/3003330
+BHW92 | Bikhchandani va b. 1992 | Bikhchandani, Hirshleifer, Welch. A Theory of Fads, Fashion, Custom, and Cultural Change as Informational Cascades. Journal of Political Economy 100(5), 992-1026 (1992) | https://doi.org/10.1086/261849
+BIS25 | BIS 2025 | Bank for International Settlements. OTC derivatives statistics at end-June 2025 | https://www.bis.org/publications/202512-commentary-otc-derivatives
+BO00 | Barber, Odean 2000 | Barber, Odean. Trading Is Hazardous to Your Wealth: The Common Stock Investment Performance of Individual Investors. The Journal of Finance 55(2), 773-806 (2000) | https://doi.org/10.1111/0022-1082.00226
+BO01 | Barber, Odean 2001 | Barber, Odean. Boys will be Boys: Gender, Overconfidence, and Common Stock Investment. The Quarterly Journal of Economics 116(1), 261-292 (2001) | https://doi.org/10.1162/003355301556400
+BO08 | Barber, Odean 2008 | Barber, Odean. All That Glitters: The Effect of Attention and News on the Buying Behavior of Individual and Institutional Investors. Review of Financial Studies 21(2), 785-818 (2008) | https://doi.org/10.1093/rfs/hhm079
+BR05 | Brav va b. 2005 | Brav, Graham, Harvey, Michaely. Payout policy in the 21st century. Journal of Financial Economics 77(3), 483-527 (2005) | https://doi.org/10.1016/j.jfineco.2004.07.004
+BS73 | Black, Scholes 1973 | Black, Scholes. The Pricing of Options and Corporate Liabilities. Journal of Political Economy 81(3), 637-654 (1973) | https://doi.org/10.1086/260062
+BSV98 | Barberis va b. 1998 | Barberis, Shleifer, Vishny. A model of investor sentiment. Journal of Financial Economics 49(3), 307-343 (1998) | https://doi.org/10.1016/S0304-405X(98)00027-0
+BT89 | Bernard, Thomas 1989 | Bernard, Thomas. Post-Earnings-Announcement Drift: Delayed Price Response or Risk Premium?. Journal of Accounting Research 27, 1 (1989) | https://doi.org/10.2307/2491062
+BT95 | Benartzi, Thaler 1995 | Benartzi, Thaler. Myopic Loss Aversion and the Equity Premium Puzzle. The Quarterly Journal of Economics 110(1), 73-92 (1995) | https://doi.org/10.2307/2118511
+BU86 | Bourdieu 1986 | Bourdieu P. The Forms of Capital. 1986 | https://www.marxists.org/reference/subject/philosophy/works/fr/bourdieu-forms-capital.htm
+BW02 | Baker, Wurgler 2002 | Baker, Wurgler. Market Timing and Capital Structure. The Journal of Finance 57(1), 1-32 (2002) | https://doi.org/10.1111/1540-6261.00414
+BW04 | Baker, Wurgler 2004 | Baker, Wurgler. A Catering Theory of Dividends. The Journal of Finance 59(3), 1125-1165 (2004) | https://doi.org/10.1111/j.1540-6261.2004.00658.x
+BW07 | Baker, Wurgler 2007 | Baker, Wurgler. Investor Sentiment in the Stock Market. Journal of Economic Perspectives 21(2), 129-151 (2007) | https://doi.org/10.1257/jep.21.2.129
+BZ01 | Benartzi 2001 | Benartzi. Excessive Extrapolation and the Allocation of 401(k) Accounts to Company Stock. The Journal of Finance 56(5), 1747-1764 (2001) | https://doi.org/10.1111/0022-1082.00388
+CFAW | CFA: kapital narxi | CFA Institute. Cost of Capital: Advanced Topics (Refresher Reading, 2026) | https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/cost-capital-advanced-topics
+CFCF | CFA: kapital tuzilmasi | CFA Institute. Capital Structure (Refresher Reading, 2026) | https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/capital-structure
+CFMA | CFA: birlashishlar | CFA Institute. Corporate Restructuring (Refresher Reading, 2026) | https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/corporate-restructuring
+CFTC | CFTC lug'ati | U.S. Commodity Futures Trading Commission. Futures Glossary | https://www.cftc.gov/LearnAndProtect/AdvisoriesAndArticles/CFTCGlossary/index.htm
+CH01 | Choi va b. 2001 | Choi, Laibson, Madrian, Metrick. For Better or For Worse: Default Effects and 401(k) Savings Behavior. NBER Working Paper (2001) | https://doi.org/10.3386/w8651
+CI | Cialdini va b. 1990 | Cialdini, Reno, Kallgren. A focus theory of normative conduct: Recycling the concept of norms to reduce littering in public places. Journal of Personality and Social Psychology 58(6), 1015-1026 (1990) | https://doi.org/10.1037/0022-3514.58.6.1015
+CO88 | Coleman 1988 | Coleman. Social Capital in the Creation of Human Capital. American Journal of Sociology 94, S95-S120 (1988) | https://doi.org/10.1086/228943
+DBT85 | De Bondt, Thaler 1985 | De Bondt, Thaler. Does the Stock Market Overreact?. The Journal of Finance 40(3), 793-805 (1985) | https://doi.org/10.1111/j.1540-6261.1985.tb05004.x
+DD83 | Diamond, Dybvig 1983 | Diamond, Dybvig. Bank Runs, Deposit Insurance, and Liquidity. Journal of Political Economy 91(3), 401-419 (1983) | https://doi.org/10.1086/261155
+DGH13 | Deshmukh va b. 2013 | Deshmukh, Goel, Howe. CEO overconfidence and dividend policy. Journal of Financial Intermediation 22(3), 440-463 (2013) | https://doi.org/10.1016/j.jfi.2013.02.003
+DI84 | Diamond 1984 | Diamond. Financial Intermediation and Delegated Monitoring. The Review of Economic Studies 51(3), 393 (1984) | https://doi.org/10.2307/2297430
+DL22 | DellaVigna, Linos 2022 | DellaVigna, Linos. RCTs to Scale: Comprehensive Evidence From Two Nudge Units. Econometrica 90(1), 81-116 (2022) | https://doi.org/10.3982/ECTA18709
+DO11 | Dohmen va b. 2011 | Dohmen, Falk, Huffman, Sunde va b.. Individual risk attitudes: measurement, determinants, and behavioral consequences. Journal of the European Economic Association 9(3), 522-550 (2011) | https://doi.org/10.1111/j.1542-4774.2011.01015.x
+EL61 | Ellsberg 1961 | Ellsberg. Risk, Ambiguity, and the Savage Axioms. The Quarterly Journal of Economics 75(4), 643 (1961) | https://doi.org/10.2307/1884324
+ENR | CRS: Enron 2002 | Congressional Research Service. The Enron Bankruptcy and Employer Stock in Retirement Plans (RS21115) | https://www.everycrsreport.com/reports/RS21115.html
+F70 | Fama 1970 | Fama. Efficient Capital Markets: A Review of Theory and Empirical Work. The Journal of Finance 25(2), 383 (1970) | https://doi.org/10.2307/2325486
+F98 | Fama 1998 | Fama. Market efficiency, long-term returns, and behavioral finance. Journal of Financial Economics 49(3), 283-306 (1998) | https://doi.org/10.1016/S0304-405X(98)00026-9
+FCIC | FCIC 2011 | Financial Crisis Inquiry Commission. The Financial Crisis Inquiry Report. AQSh hukumati nashri, 2011 | https://www.govinfo.gov/app/details/GPO-FCIC
+FED | Federal Reserve History | The Great Recession of 2007–09. Federal Reserve History | https://www.federalreservehistory.org/essays/great-recession-of-200709
+FEDR | Fed History: oqibatlar | The Great Recession and Its Aftermath. Federal Reserve History | https://www.federalreservehistory.org/essays/great-recession-and-its-aftermath
+FEDS | Fed History: subprime | Subprime Mortgage Crisis. Federal Reserve History | https://www.federalreservehistory.org/essays/subprime-mortgage-crisis
+FI75 | Fischhoff 1975 | Fischhoff. Hindsight is not equal to foresight: The effect of outcome knowledge on judgment under uncertainty. Journal of Experimental Psychology: Human Perception and Performance 1(3), 288-299 (1975) | https://doi.org/10.1037/0096-1523.1.3.288
+FP91 | French, Poterba 1991 | French, Poterba. Investor Diversification and International Equity Markets. NBER Working Paper (1991) | https://doi.org/10.3386/w3609
+GA09 | Haynes va b. 2009 | Haynes, Weiser, Berry, Lipsitz va b.. A Surgical Safety Checklist to Reduce Morbidity and Mortality in a Global Population. New England Journal of Medicine 360(5), 491-499 (2009) | https://doi.org/10.1056/NEJMsa0810119
+GH01 | Graham, Harvey 2001 | Graham, Harvey. The theory and practice of corporate finance: evidence from the field. Journal of Financial Economics 60(2-3), 187-243 (2001) | https://doi.org/10.1016/S0304-405X(01)00044-7
+GK06 | Graham, Kumar 2006 | Graham, Kumar. Do Dividend Clienteles Exist? Evidence on Dividend Preferences of Retail Investors. The Journal of Finance 61(3), 1305-1336 (2006) | https://doi.org/10.1111/j.1540-6261.2006.00873.x
+GM01 | Genesove, Mayer 2001 | Genesove, Mayer. Loss Aversion and Seller Behavior: Evidence from the Housing Market. The Quarterly Journal of Economics 116(4), 1233-1260 (2001) | https://doi.org/10.1162/003355301753265561
+GO01 | Gervais, Odean 2001 | Gervais, Odean. Learning to Be Overconfident. Review of Financial Studies 14(1), 1-27 (2001) | https://doi.org/10.1093/rfs/14.1.1
+GR73 | Granovetter 1973 | Granovetter. The Strength of Weak Ties. American Journal of Sociology 78(6), 1360-1380 (1973) | https://doi.org/10.1086/225469
+GSZ04 | Guiso va b. 2004 | Guiso, Sapienza, Zingales. The Role of Social Capital in Financial Development. American Economic Review 94(3), 526-556 (2004) | https://doi.org/10.1257/0002828041464498
+GSZ08 | Guiso va b. 2008 | Guiso, Sapienza, Zingales. Trusting the Stock Market. The Journal of Finance 63(6), 2557-2600 (2008) | https://doi.org/10.1111/j.1540-6261.2008.01408.x
+HA17 | Hallsworth va b. 2017 | Hallsworth, List, Metcalfe, Vlaev. The behavioralist as tax collector: Using natural field experiments to enhance tax compliance. Journal of Public Economics 148, 14-31 (2017) | https://doi.org/10.1016/j.jpubeco.2017.02.003
+HU01 | Huberman 2001 | Huberman. Familiarity Breeds Investment. Review of Financial Studies 14(3), 659-680 (2001) | https://doi.org/10.1093/rfs/14.3.659
+HW99 | Hsee, Weber 1999 | Hsee, Weber. Cross-national differences in risk preference and lay predictions. Journal of Behavioral Decision Making 12(2), 165-179 (1999) | https://doi.org/10.1002/(SICI)1099-0771(199906)12:2<165::AID-BDM316>3.0.CO;2-N
+IAIS | IAIS | International Association of Insurance Supervisors. Insurance Core Principles and ComFrame | https://www.iais.org/activities-topics/standard-setting/icps-and-comframe/
+IB | Britannica: investitsiya banki | Encyclopaedia Britannica. Investment bank | https://www.britannica.com/money/investment-bank
+IL00 | Iyengar, Lepper 2000 | Iyengar, Lepper. When choice is demotivating: Can one desire too much of a good thing?. Journal of Personality and Social Psychology 79(6), 995-1006 (2000) | https://doi.org/10.1037/0022-3514.79.6.995
+ILV95 | Ikenberry va b. 1995 | Ikenberry, Lakonishok, Vermaelen. Market underreaction to open market share repurchases. Journal of Financial Economics 39(2-3), 181-208 (1995) | https://doi.org/10.1016/0304-405X(95)00826-Z
+JA82 | Janis 1982 | Janis I. L. Groupthink. 2-nashr. Houghton Mifflin, 1982 | https://www.britannica.com/science/groupthink
+JE86 | Jensen 1986 | Jensen M. C. Agency Costs of Free Cash Flow, Corporate Finance, and Takeovers. American Economic Review 76(2), 323–329 | https://www.jstor.org/stable/1818789
+JG03 | Johnson, Goldstein 2003 | Johnson, Goldstein. Do Defaults Save Lives?. Science 302(5649), 1338-1339 (2003) | https://doi.org/10.1126/science.1091721
+JM76 | Jensen, Meckling 1976 | Jensen, Meckling. Theory of the firm: Managerial behavior, agency costs and ownership structure. Journal of Financial Economics 3(4), 305-360 (1976) | https://doi.org/10.1016/0304-405X(76)90026-X
+JT93 | Jegadeesh, Titman 1993 | Jegadeesh, Titman. Returns to Buying Winners and Selling Losers: Implications for Stock Market Efficiency. The Journal of Finance 48(1), 65-91 (1993) | https://doi.org/10.1111/j.1540-6261.1993.tb04702.x
+KA11 | Kahneman 2011 | Kahneman D. Thinking, Fast and Slow. Farrar, Straus and Giroux, 2011 | https://us.macmillan.com/books/9780374533557/thinkingfastandslow
+KA16 | Karlan va b. 2016 | Karlan, McConnell, Mullainathan, Zinman. Getting to the Top of Mind: How Reminders Increase Saving. Management Science 62(12), 3393-3411 (2016) | https://doi.org/10.1287/mnsc.2015.2296
+KKT91 | Kahneman va b. 1991 | Kahneman, Knetsch, Thaler. Anomalies: The Endowment Effect, Loss Aversion, and Status Quo Bias. Journal of Economic Perspectives 5(1), 193-206 (1991) | https://doi.org/10.1257/jep.5.1.193
+KL07 | Klein 2007 | Klein G. Performing a Project Premortem. Harvard Business Review, 2007 | https://hbr.org/2007/09/performing-a-project-premortem
+KL73 | Kraus, Litzenberger 1973 | Kraus, Litzenberger. A state‐preference model of optimal financial leverage. The Journal of Finance 28(4), 911-922 (1973) | https://doi.org/10.1111/j.1540-6261.1973.tb01415.x
+KL93 | Kahneman, Lovallo 1993 | Kahneman, Lovallo. Timid Choices and Bold Forecasts: A Cognitive Perspective on Risk Taking. Management Science 39(1), 17-31 (1993) | https://doi.org/10.1287/mnsc.39.1.17
+KN21 | Knight 1921 | Knight F. H. Risk, Uncertainty and Profit. 1921 (FRASER, Federal Reserve Bank of St. Louis) | https://fraser.stlouisfed.org/title/risk-uncertainty-profit-110
+KT79 | Kahneman, Tversky 1979 | Kahneman, Tversky. Prospect Theory: An Analysis of Decision under Risk. Econometrica 47(2), 263 (1979) | https://doi.org/10.2307/1914185
+LEX | O'zbekiston qonuni, O'RQ-370 | O'zbekiston Respublikasining “Aksiyadorlik jamiyatlari va aksiyadorlarning huquqlarini himoya qilish to'g'risida”gi Qonuni (yangi tahrir), 06.05.2014, O'RQ-370 | https://lex.uz/docs/2382409
+LI56 | Lintner 1956 | Lintner J. Distribution of Incomes of Corporations Among Dividends, Retained Earnings, and Taxes. American Economic Review 46(2), 97–113 | https://www.jstor.org/stable/1910664
+LM14 | Lusardi, Mitchell 2014 | Lusardi, Mitchell. The Economic Importance of Financial Literacy: Theory and Evidence. Journal of Economic Literature 52(1), 5-44 (2014) | https://doi.org/10.1257/jel.52.1.5
+LO04 | Lo 2004 | Lo. The Adaptive Markets Hypothesis. The Journal of Portfolio Management 30(5), 15-29 (2004) | https://doi.org/10.3905/jpm.2004.442611
+LSV92 | Lakonishok va b. 1992 | Lakonishok, Shleifer, Vishny. The impact of institutional trading on stock prices. Journal of Financial Economics 32(1), 23-43 (1992) | https://doi.org/10.1016/0304-405X(92)90023-Q
+LTCM | Fed History: LTCM | Near Failure of Long-Term Capital Management. Federal Reserve History | https://www.federalreservehistory.org/essays/ltcm-near-failure
+LW01 | Loewenstein va b. 2001 | Loewenstein, Weber, Hsee, Welch. Risk as feelings. Psychological Bulletin 127(2), 267-286 (2001) | https://doi.org/10.1037/0033-2909.127.2.267
+MA22 | Maier va b. 2022 | Maier, Bartoš, Stanley, Shanks va b.. No evidence for nudging after adjusting for publication bias. Proceedings of the National Academy of Sciences 119(31) (2022) | https://doi.org/10.1073/pnas.2200300119
+ME22 | Mertens va b. 2022 | Mertens, Herberz, Hahnel, Brosch. The effectiveness of nudging: A meta-analysis of choice architecture interventions across behavioral domains. Proceedings of the National Academy of Sciences 119(1) (2022) | https://doi.org/10.1073/pnas.2107346118
+MH08 | Moore, Healy 2008 | Moore, Healy. The trouble with overconfidence. Psychological Review 115(2), 502-517 (2008) | https://doi.org/10.1037/0033-295X.115.2.502
+MK52 | Markowitz 1952 | Markowitz. Portfolio selection. The Journal of Finance 7(1), 77-91 (1952) | https://doi.org/10.1111/j.1540-6261.1952.tb01525.x
+MM58 | Modigliani, Miller 1958 | Modigliani F., Miller M. H. The Cost of Capital, Corporation Finance and the Theory of Investment. American Economic Review 48(3), 261–297 | https://www.jstor.org/stable/1809766
+MM61 | Miller, Modigliani 1961 | Miller, Modigliani. Dividend Policy, Growth, and the Valuation of Shares. The Journal of Business 34(4), 411 (1961) | https://doi.org/10.1086/294442
+MM63 | Modigliani, Miller 1963 | Modigliani F., Miller M. H. Corporate Income Taxes and the Cost of Capital: A Correction. American Economic Review 53(3), 433–443 | https://www.jstor.org/stable/1809167
+MMJ84 | Myers, Majluf 1984 | Myers, Majluf. Corporate financing and investment decisions when firms have information that investors do not have. Journal of Financial Economics 13(2), 187-221 (1984) | https://doi.org/10.1016/0304-405X(84)90023-0
+MN11 | Malmendier, Nagel 2011 | Malmendier, Nagel. Depression Babies: Do Macroeconomic Experiences Affect Risk Taking?. The Quarterly Journal of Economics 126(1), 373-416 (2011) | https://doi.org/10.1093/qje/qjq004
+MP85 | Mehra, Prescott 1985 | Mehra, Prescott. The equity premium: A puzzle. Journal of Monetary Economics 15(2), 145-161 (1985) | https://doi.org/10.1016/0304-3932(85)90061-3
+MS01 | Madrian, Shea 2001 | Madrian, Shea. The Power of Suggestion: Inertia in 401(k) Participation and Savings Behavior. The Quarterly Journal of Economics 116(4), 1149-1187 (2001) | https://doi.org/10.1162/003355301753265543
+MSS05 | Moeller va b. 2005 | Moeller, Schlingemann, Stulz. Wealth Destruction on a Massive Scale? A Study of Acquiring‐Firm Returns in the Recent Merger Wave. The Journal of Finance 60(2), 757-782 (2005) | https://doi.org/10.1111/j.1540-6261.2005.00745.x
+MT05 | Malmendier, Tate 2005 | Malmendier, Tate. CEO Overconfidence and Corporate Investment. The Journal of Finance 60(6), 2661-2700 (2005) | https://doi.org/10.1111/j.1540-6261.2005.00813.x
+MT08 | Malmendier, Tate 2008 | Malmendier, Tate. Who makes acquisitions? CEO overconfidence and the market's reaction. Journal of Financial Economics 89(1), 20-43 (2008) | https://doi.org/10.1016/j.jfineco.2007.07.002
+MTW95 | Michaely va b. 1995 | Michaely, Thaler, Womack. Price Reactions to Dividend Initiations and Omissions: Overreaction or Drift?. The Journal of Finance 50(2), 573-608 (1995) | https://doi.org/10.1111/j.1540-6261.1995.tb04796.x
+MY77 | Myers 1977 | Myers. Determinants of corporate borrowing. Journal of Financial Economics 5(2), 147-175 (1977) | https://doi.org/10.1016/0304-405X(77)90015-0
+MY84 | Myers 1984 | Myers. The Capital Structure Puzzle. The Journal of Finance 39(3), 574-592 (1984) | https://doi.org/10.1111/j.1540-6261.1984.tb03646.x
+NI98 | Nickerson 1998 | Nickerson. Confirmation Bias: A Ubiquitous Phenomenon in Many Guises. Review of General Psychology 2(2), 175-220 (1998) | https://doi.org/10.1037/1089-2680.2.2.175
+NOB02 | Nobel mukofoti 2002 | The Nobel Prize in Economic Sciences 2002: D. Kahneman, V. Smith | https://www.nobelprize.org/prizes/economic-sciences/2002/summary/
+NOB17 | Nobel mukofoti 2017 | The Nobel Prize in Economic Sciences 2017: R. H. Thaler | https://www.nobelprize.org/prizes/economic-sciences/2017/summary/
+OD98 | Odean 1998 | Odean. Are Investors Reluctant to Realize Their Losses?. The Journal of Finance 53(5), 1775-1798 (1998) | https://doi.org/10.1111/0022-1082.00072
+OD99 | Odean 1999 | Odean. Do Investors Trade Too Much?. American Economic Review 89(5), 1279-1298 (1999) | https://doi.org/10.1257/aer.89.5.1279
+OECD | OECD 2025 | OECD. Pension Markets in Focus 2025 | https://www.oecd.org/en/publications/pension-markets-in-focus-2025_b095d0a0-en.html
+PD09 | Porcelli, Delgado 2009 | Porcelli, Delgado. Acute Stress Modulates Risk Taking in Financial Decision Making. Psychological Science 20(3), 278-283 (2009) | https://doi.org/10.1111/j.1467-9280.2009.02288.x
+PR97 | Petersen, Rajan 1997 | Petersen, Rajan. Trade Credit: Theories and Evidence. Review of Financial Studies 10(3), 661-691 (1997) | https://doi.org/10.1093/rfs/10.3.661
+PU00 | Putnam 2000 | Putnam R. D. Bowling Alone. Simon & Schuster, 2000 | https://www.simonandschuster.com/books/Bowling-Alone-Revised-and-Updated/Robert-D-Putnam/9781982130848
+RK76 | Rozeff, Kinney 1976 | Rozeff, Kinney. Capital market seasonality: The case of stock returns. Journal of Financial Economics 3(4), 379-402 (1976) | https://doi.org/10.1016/0304-405X(76)90028-3
+RO86 | Roll 1986 | Roll. The Hubris Hypothesis of Corporate Takeovers. The Journal of Business 59(2), 197 (1986) | https://doi.org/10.1086/296325
+SECB | SEC: obligatsiyalar | Investor.gov (U.S. SEC). Bonds | https://www.investor.gov/introduction-investing/investing-basics/investment-products/bonds-or-fixed-income-products/bonds
+SECG | SEC: GameStop hisoboti 2021 | U.S. SEC. Staff Report on Equity and Options Market Structure Conditions in Early 2021 | https://www.sec.gov/news/press-release/2021-212
+SECMF | SEC: o'zaro fondlar | Investor.gov (U.S. SEC). Mutual Funds | https://www.investor.gov/introduction-investing/investing-basics/investment-products/mutual-funds-and-exchange-traded-funds-etfs/mutual-funds
+SECS | SEC: ijtimoiy tarmoq | Investor.gov (U.S. SEC). Social Media and Investment Fraud – Investor Alert | https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-alerts/social-media-and-investment-fraud-investor-alert
+SECS1 | SEC: aksiyalar | Investor.gov (U.S. SEC). Stocks | https://www.investor.gov/introduction-investing/investing-basics/investment-products/stocks
+SH81 | Shiller 1981 | Shiller R. J. Do Stock Prices Move Too Much to be Justified by Subsequent Changes in Dividends? American Economic Review 71(3), 421–436 | https://www.nber.org/papers/w0456
+SI55 | Simon 1955 | Simon. A Behavioral Model of Rational Choice. The Quarterly Journal of Economics 69(1), 99 (1955) | https://doi.org/10.2307/1884852
+SL87 | Slovic 1987 | Slovic. Perception of Risk. Science 236(4799), 280-285 (1987) | https://doi.org/10.1126/science.3563507
+SPDJ | PBS NewsHour 2020 | Stocks plunge as Wall Street, White House see recession risk. PBS NewsHour, 16.03.2020 | https://www.pbs.org/newshour/economy/dow-dives-2997-points-on-fears-pandemic-will-cause-recession
+SS84 | Shefrin, Statman 1984 | Shefrin, Statman. Explaining investor preference for cash dividends. Journal of Financial Economics 13(2), 253-282 (1984) | https://doi.org/10.1016/0304-405X(84)90025-4
+SS85 | Shefrin, Statman 1985 | Shefrin, Statman. The Disposition to Sell Winners Too Early and Ride Losers Too Long: Theory and Evidence. The Journal of Finance 40(3), 777-790 (1985) | https://doi.org/10.1111/j.1540-6261.1985.tb05002.x
+ST19 | Statman 2019 | Statman M. Behavioral Finance: The Second Generation. CFA Institute Research Foundation, 2019 | https://rpc.cfainstitute.org/research/foundation/2019/behavioral-finance-the-second-generation
+ST76 | Staw 1976 | Staw. Knee-deep in the big muddy: a study of escalating commitment to a chosen course of action. Organizational Behavior and Human Performance 16(1), 27-44 (1976) | https://doi.org/10.1016/0030-5073(76)90005-2
+SV03 | Shleifer, Vishny 2003 | Shleifer, Vishny. Stock market driven acquisitions. Journal of Financial Economics 70(3), 295-311 (2003) | https://doi.org/10.1016/S0304-405X(03)00211-3
+SV97 | Shleifer, Vishny 1997 | Shleifer, Vishny. The Limits of Arbitrage. The Journal of Finance 52(1), 35-55 (1997) | https://doi.org/10.1111/j.1540-6261.1997.tb03807.x
+SW81 | Stiglitz, Weiss 1981 | Stiglitz J. E., Weiss A. Credit Rationing in Markets with Imperfect Information. American Economic Review 71(3), 393–410 | https://www.jstor.org/stable/1802787
+SZ88 | Samuelson, Zeckhauser 1988 | Samuelson, Zeckhauser. Status quo bias in decision making. Journal of Risk and Uncertainty 1(1), 7-59 (1988) | https://doi.org/10.1007/BF00055564
+TB04 | Thaler, Benartzi 2004 | Thaler, Benartzi. Save More Tomorrow: Using Behavioral Economics to Increase Employee Saving. Journal of Political Economy 112(S1), S164-S187 (2004) | https://doi.org/10.1086/380085
+TE07 | Tetlock 2007 | Tetlock. Giving Content to Investor Sentiment: The Role of Media in the Stock Market. The Journal of Finance 62(3), 1139-1168 (2007) | https://doi.org/10.1111/j.1540-6261.2007.01232.x
+TH18 | Thaler 2018 | Thaler. Nudge, not sludge. Science 361(6401), 431-431 (2018) | https://doi.org/10.1126/science.aau9241
+TH80 | Thaler 1980 | Thaler. Toward a positive theory of consumer choice. Journal of Economic Behavior &amp; Organization 1(1), 39-60 (1980) | https://doi.org/10.1016/0167-2681(80)90051-7
+TH85 | Thaler 1985 | Thaler. Mental Accounting and Consumer Choice. Marketing Science 4(3), 199-214 (1985) | https://doi.org/10.1287/mksc.4.3.199
+TH99 | Thaler 1999 | Thaler. Mental accounting matters. Journal of Behavioral Decision Making 12(3), 183-206 (1999) | https://doi.org/10.1002/(SICI)1099-0771(199909)12:3<183::AID-BDM318>3.0.CO;2-F
+TJ90 | Thaler, Johnson 1990 | Thaler, Johnson. Gambling with the House Money and Trying to Break Even: The Effects of Prior Outcomes on Risky Choice. Management Science 36(6), 643-660 (1990) | https://doi.org/10.1287/mnsc.36.6.643
+TK71 | Tversky, Kahneman 1971 | Tversky, Kahneman. Belief in the law of small numbers. Psychological Bulletin 76(2), 105-110 (1971) | https://doi.org/10.1037/h0031322
+TK73 | Tversky, Kahneman 1973 | Tversky, Kahneman. Availability: A heuristic for judging frequency and probability. Cognitive Psychology 5(2), 207-232 (1973) | https://doi.org/10.1016/0010-0285(73)90033-9
+TK74 | Tversky, Kahneman 1974 | Tversky, Kahneman. Judgment under Uncertainty: Heuristics and Biases. Science 185(4157), 1124-1131 (1974) | https://doi.org/10.1126/science.185.4157.1124
+TK81 | Tversky, Kahneman 1981 | Tversky, Kahneman. The Framing of Decisions and the Psychology of Choice. Science 211(4481), 453-458 (1981) | https://doi.org/10.1126/science.7455683
+TK92 | Tversky, Kahneman 1992 | Tversky, Kahneman. Advances in prospect theory: Cumulative representation of uncertainty. Journal of Risk and Uncertainty 5(4), 297-323 (1992) | https://doi.org/10.1007/BF00122574
+TS08 | Thaler, Sunstein 2008 | Thaler R. H., Sunstein C. R. Nudge. Yale University Press, 2008 | https://yalebooks.yale.edu/book/9780300122237/nudge/
+VNM44 | von Neumann, Morgenstern 1944 | von Neumann J., Morgenstern O. Theory of Games and Economic Behavior. Princeton University Press, 1944 | https://press.princeton.edu/books/paperback/9780691130613/theory-of-games-and-economic-behavior
+WC03 | Weber, Camerer 2003 | Weber, Camerer. Cultural Conflict and Merger Failure: An Experimental Approach. Management Science 49(4), 400-415 (2003) | https://doi.org/10.1287/mnsc.49.4.400.14430
+WI79 | Williamson 1979 | Williamson. Transaction-Cost Economics: The Governance of Contractual Relations. The Journal of Law and Economics 22(2), 233-261 (1979) | https://doi.org/10.1086/466942

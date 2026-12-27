@@ -1,0 +1,210 @@
+1. Xulq-atvor moliyasi an’anaviy moliyadan qaysi jihatlari bilan farq qiladi? Amaliy misollar bilan tushuntiring.
+2. Investorlar har doim ratsional bo‘lmaydi degan g‘oya nimaga asoslangan?
+3. Bozor samarasizligi (market inefficiency) tushunchasi xulq-atvor moliyasida qanday izohlanadi?
+4. Emotsiyalar moliyaviy qarorlar sifatiga qanday ta’sir qiladi?
+5. Klassik qaror nazariyasida inson qanday model asosida qaror qabul qiladi?
+6. Risk va noaniqlik sharoitida qaror qabul qilish o‘rtasidagi farqni tushuntiring.
+7. Evristika nima? Nima sababdan odamlar murakkab moliyaviy vaziyatlarda evristikaga tayanadi?
+8. Dastlabki ma’lumotga bog‘lanish (anchoring) evristikasining investitsiya qarorlariga ta’sirini misol bilan tushuntiring.
+9. Evristikalardan foydalanishning ijobiy va salbiy tomonlarini taqqoslab tahlil qiling.
+10. Kutilayotgan naflilik nazariyasining mazmuni nimadan iborat va u iqtisodiy qaror qabul qilishda qanday asosiy farazlarga tayanadi?
+11. Kutilayotgan naflilik nazariyasining real hayotdagi investor xulqini izohlashda qanday kamchiliklari mavjud?
+12. Xulq-atvoriy omillar moliyaviy qarorlarga qanday ta’sir qiladi? Misol bilan izohlang.
+13. Ijtimoiy me’yorlar insonlarning moliyaviy tanlovlariga qanday ta’sir qiladi?
+14. Odamlar qaror qabul qilishda boshqalarning xatti-harakatlariga nega tez taqlid qiladi?
+15. Yo‘qotishdan qochish (loss aversion) iste’mol va investitsiya qarorlarida qanday namoyon bo‘ladi?
+16. Qanday sharoitlarda insonlar o‘z manfaatlariga zid qaror qabul qiladi?
+17. Nima uchun ayrim yangiliklar yoki cheklangan ma’lumotlar bozor ishtirokchilarining qarorlariga kuchli ta’sir ko‘rsatishi mumkin?
+18. Emotsional holat (stress, qo‘rquv, quvonch) tanlov sifatiga qanday ta’sir qiladi?
+19. Nudge (yumshoq turtki) tushunchasi nima va u majburlashdan qaysi jihatlari bilan farq qiladi?
+20. Nudge samaradorligini qanday baholash mumkin? Moliyaviy misol keltiring.
+21. Nudge tanlov erkinligini qanday saqlaydi? Uning axloqiy chegaralarini izohlang.
+22. Nudge (yumshoq turtki)ning axloqiy (etik) muammolari nimalardan iborat bo‘lishi mumkin?
+23. Davlat siyosatida Nudge konsepsiyasidan foydalanishning afzalliklari va xavflarini tahlil qiling.
+24. Tanlov arxitekturasi deganda nima tushuniladi?
+25. Tanlovni taqdim etish shakli (variantlar soni, joylashuvi, nomlanishi) inson qaroriga qanday ta’sir qiladi?
+26. Sukut bo‘yicha belgilangan variant (default) inson tanloviga qanday ta’sir ko‘rsatishi mumkin?
+27. Tanlov arxitekturasi moliyaviy qarorlarni yaxshilashga qanday yordam beradi? Misol keltiring.
+28. Siz ishlayotgan yoki bilgan tizimda (bank, universitet, davlat xizmati) tanlov arxitekturasi qanday qilib yaxshilanishi mumkin? O‘z takliflaringizni yozing.
+29. Risk psixologiyasi deganda nima tushuniladi va u moliyaviy qarorlar qabul qilishda qanday rol o‘ynaydi?
+30. Odamlar moliyaviy riskni obyektiv baholashda qanday psixologik xatolarga yo‘l qo‘yishi mumkin?
+31. Riskni subyektiv idrok etish va obyektiv xavf o‘rtasidagi farqni tushuntiring.
+32. Tajriba va oldingi muvaffaqiyatlar insonning riskka bo‘lgan munosabatini qanday shakllantiradi?
+33. Yosh, ta’lim va madaniyat riskni qabul qilish darajasiga qanday ta’sir ko‘rsatadi?
+34. Stress va vaqt bosimi sharoitida riskni baholash qanday o‘zgaradi?
+35. Riskdan qochish va riskka moyillik tushunchalarini taqqoslang.
+36. Xavfli voqealar haqida ommaviy axborot vositalaridagi xabarlar investorlar qaroriga qanday ta’sir qiladi?
+37. Guruh bosimi va moliyaviy yo‘qotishlar riskka munosabatni qanday o‘zgartiradi? Taqqoslang.
+38. Risk psixologiyasini hisobga olmaslik moliyaviy bozorlar uchun qanday oqibatlarga olib keladi?
+39. Riskni to‘g‘ri boshqarish uchun inson o‘z psixologiyasini qanday nazorat qilishi kerak?
+40. Sizningcha, zamonaviy moliya tizimida risk psixologiyasini o‘rganish nega ayniqsa muhim?
+41. Xulq-atvoriy korporativ moliya nima va u an’anaviy korporativ moliyadan qaysi jihatlari bilan farq qiladi?
+42. Menejerlarning psixologik xususiyatlari kompaniya moliyaviy qarorlariga qanday ta’sir ko‘rsatadi?
+43. Haddan tashqari ishonch kapital tuzilmasini shakllantirishda qanday xatolarga olib keladi?
+44. Kompaniyalarning investitsiya loyihalarini tanlashida emotsional omillar qanday rol o‘ynaydi?
+45. Menejerlar tomonidan riskni noto‘g‘ri baholash kapital bozori samaradorligiga qanday ta’sir qiladi?
+46. Bozor signallarini noto‘g‘ri talqin qilish aksiyalar bahosiga qanday ta’sir ko‘rsatadi?
+47. Menejerlarning optimizmi va pessimizmi dividend siyosatiga qanday ta’sir ko‘rsatadi?
+48. Bozor kayfiyati (market sentiment) kompaniyalarning moliyalashtirish qarorlariga qanday ta’sir ko‘rsatadi?
+49. Kapital bozorlarida mish-mishlar va ommaviy vahima qanday narx o‘zgarishlariga sabab bo‘ladi?
+50. Korporativ qarorlar qabul qilishda guruh bosimi qanday muammolarni keltirib chiqaradi?
+51. Menejerning ortiqcha ishonchi aksiyalarni qayta sotib olish qaroriga qanday ta’sir qiladi?
+52. Bozor haddan tashqari ko‘tarilib ketgan davrlarda kompaniyalar qanday xatolarga yo‘l qo‘yadi?
+53. Xulq-atvoriy korporativ moliya kapital bozorlaridagi moliyaviy inqirozlarni tushuntirishda qanday rol o‘ynaydi?
+54. Kompaniya boshqaruvida xulq-atvor xatolari ta’sirini kamaytirish uchun qaror qabul qilish jarayoniga qanday amaliy mexanizmlar va qoidalar integratsiya qilinishi lozim?
+55. Dividend siyosatining kompaniya qiymatiga ta’siri mukammal va real bozorlarda qanday farqlanadi?
+56. Xulq-atvor moliyasi dividend to‘lash qarorlarini qanday yangi jihatlar bilan izohlaydi?
+57. Investorlarning dividendga bo‘lgan psixologik ehtiyoji nimadan kelib chiqadi?
+58. «Qo‘ldagi qush» (bird-in-the-hand) dividend nazariyasining asosiy g‘oyasi nimadan iborat?
+59. Dividend olganda investorlar his qiladigan emotsional qoniqish ularning kelgusidagi investitsiyalariga qanday ta’sir qiladi?
+60. Haddan tashqari ishonch menejerlarning dividend to‘lash qarorlariga qanday ta’sir ko‘rsatadi?
+61. Dividend kamayishi nega ayrim holatlarda salbiy bozor signali sifatida talqin qilinadi?
+62. Dividend kamayishi qachon moliyaviy holat yomonlashuvi deb talqin qilinadi? Psixologik sabablarini izohlang.
+63. Dividend to‘lamaydigan kompaniyalar aksiyalarini ayrim investorlar nega past baholashi mumkin? Xulq-atvoriy sabablarni tushuntiring.
+64. Dividend siyosatida signallash mexanizmi xulq-atvor nuqtayi nazaridan qanday izohlanadi?
+65. Investorlarning yosh tarkibi va madaniyati dividendga bo‘lgan talabga qanday ta’sir ko‘rsatadi?
+66. Dividendlarni qayta investitsiya qilish imkoniyatiga qaramay, ayrim investorlar nega naqd dividendni afzal ko‘radi?
+67. Bozor sharoitlari yomonlashganda kompaniyalar dividend siyosatini o‘zgartirishdan nega ikkilanadi?
+68. Sizningcha, kompaniyalar dividend siyosatini ishlab chiqishda xulq-atvoriy omillarni qanday hisobga olishi kerak?
+69. Kompaniyalar nega ba’zan iqtisodiy asoslanmagan birlashish va qo‘shib olish bitimlarini tuzadi? Xulqiy sabablarini tushuntiring.
+70. Menejerlarning haddan tashqari ishonchi birlashish va qo‘shib olish jarayonidagi xatolarga qanday olib keladi?
+71. Birlashishdan kutilayotgan sinergiya ko‘pincha nega kutilgan natijani bermasligi mumkin? Psixologik sabablarini izohlang.
+72. Birlashish bitimlarida bozor kayfiyati va ommaviy ergashish qanday rol o‘ynaydi?
+73. Menejerlarning obro‘-e’tibor orttirish istagi birlashish va qo‘shib olish faoliyatini qanday kuchaytiradi?
+74. Birlashishdan keyingi integratsiya jarayonida qanday asosiy xulq-atvoriy muammolar yuzaga keladi va ular kompaniya samaradorligiga qanday ta’sir ko‘rsatadi?
+75. Investor xulq-atvori deganda nima tushuniladi va u moliyaviy bozorlar faoliyatiga qanday ta’sir ko‘rsatadi?
+76. Investorlarning noratsional qarorlar qabul qilishiga olib keladigan asosiy psixologik omillar qaysilar?
+77. Bozor yangiliklariga ortiqcha reaksiya investor portfeli va savdo strategiyasiga qanday ta’sir ko‘rsatadi?
+78. Ijtimoiy tarmoq xabarlarini tekshirmasdan qabul qilish investor uchun qanday xatarlar tug‘diradi?
+79. Haddan tashqari ishonch va bozor kayfiyati individual investorlarning tez-tez savdo qilishiga qanday sabab bo‘ladi?
+80. Nima uchun ayrim individual investorlar portfellarini yetarlicha diversifikatsiya qilmaydi? Psixologik omillar bilan izohlang.
+81. Insonning hisoblash qobiliyati, xotira va diqqat darajasi moliyaviy qarorlar sifatiga qanday ta’sir qiladi?
+82. Institutsional investorlar ham xulq-atvoriy xatolarga yo‘l qo‘yadimi? Ularning qarorlariga ta’sir qiluvchi asosiy psixologik omillarni tahlil qiling.
+83. 2008-yilgi global moliyaviy inqiroz qanday sharoitda boshlangan va u qaysi bozorlardan butun dunyoga tarqalgan?
+84. AQShdagi ipoteka bozorida riskning noto‘g‘ri baholanishi inqirozning boshlanishiga qanday zamin yaratdi?
+85. Moliya tizimidagi asosiy xulq-atvoriy xatolarni sanab o‘ting va ularning inqirozga olib kelish mexanizmini tushuntiring.
+86. Xulq-atvoriy risklarni erta aniqlash 2008-yilgi inqiroz oqibatlarini qanday yumshatishi mumkin edi? Cheklovlarni ham izohlang.
+87. Investorlarning haddan tashqari ishonchi inqirozning rivojlanishiga qanday ta’sir ko‘rsatdi?
+88. Menejerlarning kognitiv xatolari kompaniya moliyalashtirishiga qanday ta’sir qiladi? Misol keltiring.
+89. Dividend va aksiyalarni qayta sotib olish orqali mablag‘ qaytarish usullarini taqqoslang.
+90. Noaniqlikda qaror qabul qilish uchun qanday ehtiyot choralari kerak? Risk sharoitidan farqini ko‘rsating.
+91. Xulq-atvor moliyasi inqirozlarni tushuntirishda klassik modellarni qanday to‘ldiradi?
+92. Zamonaviy moliya tizimida xulq-atvor moliyasini o‘rganish nega muhim, deb hisoblaysiz?
+93. Sug‘urta kompaniyalarining moliyaviy vositachi sifatidagi asosiy vazifasini izohlang va riskni kamaytirish mexanizmini tushuntiring.
+94. Sug‘urta kompaniyalari yuridik va jismoniy shaxslar uchun risklarni qanday shakllarda taqsimlaydi?
+95. Investitsiya banklarining asosiy vazifalari nimalardan iborat va ular real sektorni moliyalashtirishda qanday rol o‘ynaydi?
+96. Investitsiya banklari va tijorat banklari o‘rtasidagi asosiy farqlarni tushuntiring.
+97. Pensiya fondlari moliyaviy vositachi sifatida qanday vazifalarni bajaradi va ularning ijtimoiy ahamiyati nimada?
+98. Pensiya fondlarining uzoq muddatli investitsiyalardagi roli nimadan iborat?
+99. O‘zaro fondlar (mutual funds) tushunchasini izohlang va ularning individual investorlar uchun afzalliklarini tushuntiring.
+100. O‘zaro investitsiya fondlari orqali mablag‘ kiritish diversifikatsiya yordamida qaysi risklarni kamaytirishi mumkin?
+101. Xedjirlash nima va u sug‘urtalashdan qanday farq qiladi? Ikkalasiga misol keltiring.
+102. Xedjirlash (riskni qoplash)ning asosiy maqsadi nima va u qaysi moliyaviy risklarga nisbatan qo‘llaniladi?
+103. Fyuchers va forvard shartnomalarining o‘xshash va farqli jihatlarini tahlil qiling.
+104. Birjadan tashqari forvard bitimlarining afzallik va kamchiliklari nimalardan iborat?
+105. Fyuchers shartnomalarining standartlashtirilgan bo‘lishi bozor ishtirokchilariga qanday ta’sir ko‘rsatadi?
+106. Forvard, fyuchers va svop kabi majburiy bitimlar opsiondan qanday farq qiladi?
+107. Opsion shartnomalarida xaridor va sotuvchi risklarining taqsimlanishini tushuntiring.
+108. Svop bitimlari qanday iqtisodiy mazmunga ega va ular qaysi risklarni boshqarishda qo‘llaniladi?
+109. Derivativlar bozorida yuqori moliyaviy dastak (leverej) investor xulq-atvoriga qanday ta’sir ko‘rsatadi?
+110. Derivativ instrumentlardan xedjirlash va spekulyatsiya maqsadida foydalanish o‘rtasidagi farqni izohlang.
+111. Opsionlardan spekulyativ foydalanish investorlar uchun qanday xavflarni keltirib chiqaradi?
+112. Derivativ bozorlarda ortiqcha ishonch qanday xulq-atvoriy belgilar orqali namoyon bo‘ladi?
+113. Ortiqcha ishonchga ega investorlarning fyuchers va opsionlar bilan bog‘liq xatti-harakatlarini tahlil qiling.
+114. Ortiqcha ishonch va yuqori moliyaviy dastak (leverej) birgalikda bozor narxlarining o‘zgaruvchanligini qanday kuchaytirishi mumkin?
+115. Bozor institutlariga ishonch investor xulqiga qanday ta’sir qiladi? Uni ortiqcha ishonchdan farqlang.
+116. Institutsional investorlar derivativ bozorlarda individual investorlarga nisbatan qaysi ustunliklarga ega va bu ustunliklar risklarni boshqarishga qanday yordam beradi?
+117. Kapital tushunchasini iqtisodiy jihatdan ta’riflang va uning korxona faoliyatidagi ahamiyatini izohlang.
+118. Korxona kapitali tarkibiga kiruvchi asosiy elementlarni sanab bering va ularning iqtisodiy mazmunini tushuntiring.
+119. Korxonaning moliyaviy barqarorligi va rentabelligi kapital tuzilmasiga qanday bog‘liq?
+120. Kapital tuzilmasi tushunchasini izohlang va uning optimal darajasini aniqlash nega muhim?
+121. Neoklassik yondashuv kapital tuzilmasida risk va moliyalashtirish xarajatini qanday izohlaydi?
+122. Modigliani va Miller (1958) nazariyasining asosiy g‘oyasini bayon qiling.
+123. Modigliani va Miller nazariyasida “mukammal bozor” deganda nima tushuniladi?
+124. Nima sababdan Modigliani va Miller nazariyasi real iqtisodiyot sharoitida to‘liq amal qilmaydi?
+125. Soliqlar va bankrotlik xarajatlari kapital tuzilmasiga qanday ta’sir ko‘rsatadi?
+126. Muvozanat nazariyasining mohiyatini tushuntiring.
+127. Pecking order nazariyasiga ko‘ra korxona ichki mablag‘, qarz va yangi aksiyalarni qanday tartibda tanlaydi?
+128. Axborot assimetriyasi kapital tuzilmasini tanlashda qanday rol o‘ynaydi?
+129. Agentlik muammolari qarz va xususiy kapital nisbatiga qanday ta’sir qiladi?
+130. Korxona moliyalashtirishining asosiy manbalarini sanab bering.
+131. O‘z kapitalining iqtisodiy mohiyati nima? Uning qarz kapitalidan farqini tushuntiring.
+132. Qarz kapitali tushunchasini ta’riflang va uning asosiy belgilarini izohlang.
+133. Vaqtincha jalb qilingan mablag‘larning korxona moliyasidagi o‘rni qanday?
+134. Bank kreditlari va kreditor qarzlarining farqli jihatlarini tahlil qiling.
+135. Oldindan olingan to‘lovlar (avanslar) moliyalashtirish manbai sifatida qanday xususiyatga ega?
+136. O‘z kapitali hisobidan moliyalashtirishning afzalliklari nimalardan iborat?
+137. O‘z kapitali hisobidan moliyalashtirishning kamchiliklari nimalardan iborat?
+138. Moliyaviy richag qachon foydani oshiradi, qachon zararni kuchaytiradi?
+139. Korxona kapitalining qiymati tushunchasini ta’riflang.
+140. Kapitalning o‘rtacha tortilgan qiymati (WACC) nimani ifodalaydi va nega muhim?
+141. Tashqi moliyalashtirish manbalarining (aksiyalar, obligatsiyalar, bank krediti) afzallik va kamchiliklarini qiyosiy tahlil qiling.
+142. Oddiy aksiyalar chiqarilishi korxona boshqaruviga qanday ta’sir ko‘rsatadi?
+143. Korporativ obligatsiyalar chiqarishning asosiy cheklovlari nimalardan iborat?
+144. Bank kreditlarining garov va kredit tarixiga bog‘liqligi nimani anglatadi?
+145. Kapital bozorlarida moliyalashtirish manbasini tanlash qaroriga qaysi omillar ta’sir ko‘rsatadi?
+146. Samarali bozor gipotezasi (Fama, 1970)ning asosiy mazmunini tushuntiring.
+147. Bozor anomaliyalari tushunchasini ta’riflang.
+148. Bozor anomaliyalari samarali bozor gipotezasini qanday shubha ostiga qo‘yadi?
+149. Kapital bozoridagi «jumboq» (masalan, narxlarning ortiqcha tebranishi) nimani anglatadi?
+150. Xulq-atvor moliyasi bozor anomaliyalari va kapital tuzilmasi qarorlarini tushuntirishda qanday rol o‘ynaydi?
+151. Investorlar qarorida psixologik omillar nima uchun muhim? Sodda misol keltiring.
+152. Oqilona moliyaviy qaror nima? Inson har doim ham oqilona qaror qabul qilmasligining bitta sababini tushuntiring.
+153. Kutilayotgan naflilik nazariyasida riskli muqobillar qanday taqqoslanadi? Sodda moliyaviy misol keltiring.
+154. Istiqbollar nazariyasiga ko‘ra, odamlar bir xil miqdordagi yutuq va yo‘qotishni nega turlicha baholaydi?
+155. Investor aksiyani hisob-kitob asosida emas, qo‘rquv ta’sirida sotdi. Bu vaziyatda hissiyotning moliyaviy qarorga ta’sirini tushuntiring.
+156. Pensiya jamg‘armasiga avtomatik qo‘shilishda chiqish huquqi nega muhim? Nudge bilan majburlashni farqlang.
+157. Tanlov arxitekturasi nima uchun insonning moliyaviy qaroriga ta’sir qiladi? Variantlarni taqdim etishning ahamiyatini izohlang.
+158. Oldindan tanlangan variant jamg‘arish qaroriga qanday ta’sir qilishi mumkin? Oddiy misol keltiring.
+159. Bank mijozga kredit to‘lovi sanasidan oldin eslatma yubordi. Bu usul mijozning moliyaviy intizomiga qanday yordam berishi mumkin?
+160. Maoshning bir qismini muntazam jamg‘arishga yordam beradigan bitta yumshoq turtki taklif qiling.
+161. Risk va noaniqlik o‘rtasidagi farq nimada? Har birini sodda moliyaviy vaziyat orqali tushuntiring.
+162. Riskdan qochish va riskka moyillik nima? Ularning investitsiya tanlovidagi farqini izohlang.
+163. Stress va vaqt yetishmasligi moliyaviy riskni baholashga qanday ta’sir qilishi mumkin?
+164. Xodim barqaror maoshli ish bilan daromadi yuqori, lekin o‘zgaruvchan ish o‘rtasida tanlamoqda. Uning riskka munosabati tanlovga qanday ta’sir qiladi?
+165. Investor ketma-ket ikki marta zarar ko‘rdi. Bu holat uning keyingi qarorida riskka munosabatini qanday o‘zgartirishi mumkin?
+166. Xulq-atvoriy korporativ moliya nimani o‘rganadi? Kompaniya menejerining qarori misolida tushuntiring.
+167. Kompaniyaning kapital tuzilmasi nima? Qarz mablag‘i va o‘z kapitali o‘rtasidagi farqni izohlang.
+168. Menejer kompaniya istiqbolini haddan tashqari yaxshi baholasa, qarz olish qarorida qanday xatolarga yo‘l qo‘yishi mumkin?
+169. Bozordagi umumiy kayfiyat kompaniyaning aksiya chiqarish yoki kredit olish qaroriga qanday ta’sir qilishi mumkin?
+170. Rahbar loyihadan faqat foyda kutib, zarar ehtimolini tekshirmadi. U qaror qabul qilishdan oldin nimalarga e’tibor berishi kerak?
+171. Dividend siyosati nima? Foydani aksiyadorlarga taqsimlash va biznesga qayta investitsiya qilish o‘rtasidagi farqni tushuntiring.
+172. Ayrim investorlar kelajakdagi aksiya narxi o‘sishidan ko‘ra hozirgi naqd dividendni nega afzal ko‘rishi mumkin?
+173. Dividend miqdorining o‘zgarishi investorlar tomonidan kompaniya holati haqida qanday signal sifatida qabul qilinishi mumkin?
+174. Kompaniya dividendni kamaytirib, mablag‘ni yangi loyihaga yo‘naltirdi. Investorlarning salbiy munosabatini kamaytirish uchun kompaniya nimani tushuntirishi kerak?
+175. Investor dividendni sarflashga, aksiya narxi o‘sishidan olingan foydani esa jamg‘arishga ajratadi. Bu mental hisob (ruhiy hisoblash) hodisasini qanday ifodalaydi?
+176. Kompaniyalarning birlashishi va qo‘shib olinishi nima? Bu ikki jarayonning asosiy farqini ayting.
+177. Birlashishdan kutiladigan sinergiya nima? Xarajatni kamaytirish yoki daromadni oshirish orqali tushuntiring.
+178. Birlashish yoki qo‘shib olish haqidagi xabar investorlarning kutishlari va aksiya narxiga qanday ta’sir qilishi mumkin?
+179. Menejer o‘z boshqaruv mahoratiga haddan tashqari ishonib, boshqa kompaniya uchun juda yuqori narx to‘ladi. Bu qarorning moliyaviy xavfini tushuntiring.
+180. Ikki kompaniya birlashgach, xodimlar yangi ish tartibiga qarshilik ko‘rsatdi. Bu holat kutilgan sinergiyaga qanday ta’sir qiladi? Bitta yechim taklif qiling.
+181. Individual investor va institutsional investor kim? Ularning faoliyatidagi asosiy farqni tushuntiring.
+182. Investitsiya portfeli va diversifikatsiya nima? Mablag‘ni bir nechta aktivga taqsimlashning maqsadini izohlang.
+183. Moliyaviy bilim va e’tibor investorning to‘g‘ri qaror qabul qilishiga qanday yordam beradi?
+184. Institutsional investorlar ham psixologik xatolarga yo‘l qo‘yishi mumkinmi? Sababini bitta misol bilan tushuntiring.
+185. Investor faqat o‘zi ishlaydigan kompaniya aksiyalarini sotib oldi. Bunday portfelning riskini tushuntiring va uni kamaytirish yo‘lini ayting.
+186. 2008-yilgi global moliyaviy inqiroz qaysi bozordagi muammolardan boshlangan? Uning banklar va iqtisodiyotga tarqalishini qisqacha tushuntiring.
+187. Uy-joy narxi doim oshadi degan ishonch kredit oluvchilar va banklarning riskni baholashiga qanday ta’sir qilgan?
+188. Inqiroz paytida banklarga likvidlik yordami berish va ishonchni tiklash nima uchun muhim?
+189. Investorlar boshqalarning sotuviga ergashib, aktivlarini bir vaqtda sotmoqda. Bu xatti-harakat bozordagi vahimani qanday kuchaytirishi mumkin?
+190. Inqirozdan oldin kreditlar tez o‘sdi va qarz oluvchilarning to‘lov qobiliyati yetarlicha tekshirilmadi. Ushbu vaziyatdan ikkita amaliy saboq chiqaring.
+191. Ijtimoiy kapital nima? Ishonch, o‘zaro aloqalar va umumiy me’yorlarning undagi o‘rnini tushuntiring.
+192. Oila va do‘stlar bilan aloqa hamda yangi hamkorlar bilan aloqa nimasi bilan farq qiladi? Moliyaviy misol keltiring.
+193. Odamlarning bank va moliyaviy tashkilotlarga ishonchi jamg‘arish hamda investitsiya qilish qarorlariga qanday ta’sir qiladi?
+194. Tadbirkor hamkorning yaxshi obro‘si tufayli ma’lumot izlashga kamroq vaqt sarfladi. Bu misolda ijtimoiy kapitalning iqtisodiy foydasini tushuntiring.
+195. Mahallada moliyaviy xizmatlarga ishonch past. Ishonchni oshirish uchun ikkita oddiy va amaliy taklif bering.
+196. Evristikaga tayanish moliyaviy qarorda qachon vaqtni tejaydi, qachon esa xatoga olib keladi? Bittadan misol keltiring.
+197. Kognitiv og‘ish, ya’ni fikrlashdagi muntazam xato nima? Moliyaviy qarordan bitta misol keltiring.
+198. Rahbar faqat o‘z fikrini qo‘llab-quvvatlovchi ma’lumotlarni qabul qilsa, loyiha tanlashda qanday muammo yuzaga keladi?
+199. Jamoada hamma rahbar fikriga qo‘shilib, qarshi fikr bildirmasa, moliyaviy qarorning sifati qanday o‘zgarishi mumkin?
+200. Bank xodimi shoshilib, kredit hujjatlarini to‘liq tekshirmadi. Bunday xatoni kamaytirish uchun ikkita oddiy chora taklif qiling.
+201. Moliyaviy yangilikka kam reaksiya va ortiqcha reaksiya bildirish nima? Ularning farqini tushuntiring.
+202. Investor kompaniyaning qisqa muddatli yutug‘ini uzoq muddatli muvaffaqiyat belgisi deb qabul qilishi nega xato bo‘lishi mumkin?
+203. Yangiliklarda tez-tez ko‘rsatilgan hodisa odamga nega juda ko‘p uchraydigandek tuyulishi mumkin?
+204. Investor ikkita foydali bitimdan so‘ng doimo foyda olaman deb o‘yladi. Nega bu xulosa ishonchli emas?
+205. Uy sotuvchisi bozor narxi tushsa ham, dastlab aytgan narxini o‘zgartirmadi. Dastlabki raqamga bog‘lanish bu qarorda qanday ko‘rinmoqda?
+206. Ortiqcha ishonch nima? Uning dalillarga asoslangan sog‘lom ishonchdan farqini tushuntiring.
+207. Juda faol (agressiv) savdo nima? Savdoning tezligi, soni va pozitsiya hajmi orqali izohlang.
+208. Investor foydani o‘z mahoratiga, zararni esa faqat bozorga bog‘lasa, xatolaridan o‘rganishiga qanday ta’sir qiladi?
+209. Investor juda ko‘p bitim tuzdi, ammo komissiyalar sabab sof foydasi kamaydi. Ko‘p savdo nega doimo yuqori daromad bermasligini tushuntiring.
+210. Investor barcha prognozlari to‘g‘ri chiqishiga ishonib, katta risk oldi. Ortiqcha ishonchni kamaytirish uchun ikkita amaliy usul taklif qiling.
