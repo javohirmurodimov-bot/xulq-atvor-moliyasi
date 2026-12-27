@@ -165,7 +165,7 @@ details{border-top:2px solid var(--line)}details:last-of-type{border-bottom:2px 
 
 @media(min-width:760px){.wrap{padding-inline:24px}.home{max-width:960px}.hero{grid-template-columns:1fr 1fr;grid-template-rows:1fr auto auto 1fr;text-align:left;justify-items:start;align-items:center;column-gap:var(--s10);min-height:440px}.hero .fan{grid-area:1/2/-1/3;--h:270px;--cut:196px;--n:156px;--wd:192px;--ox:86px}.hero .stack{grid-area:2/1}.hero .go{grid-area:3/1;justify-items:start}.hero h1{font-size:72px}.list,.act,.deck.st{margin-inline:0}.li{border-radius:16px}.rw{border-radius:16px}}
 @media(max-width:359px){.btn{padding:8px 14px}.two .btn{padding-inline:6px;gap:6px;font-size:16px}.seg button{font-size:15px;padding:0 4px}.db.hi span{display:none}.db.hi{padding:0 15px}.xb .db{padding:0 7px;min-width:44px}.fan{--wd:146px;--ox:58px}.step b{min-width:38px;font-size:30px}.set[data-ord] .n{font-size:20px}.two .btn svg{display:none}.step button{width:44px;height:44px}.side{width:74px}.set[data-ord]{padding-right:8px;gap:4px}.tabs a{font-stretch:78%}}
-@media(max-width:379px){.two .btn{padding-inline:8px;gap:6px;font-size:16px}}
+@media(max-width:379px){.two .btn{padding-inline:8px;gap:6px;font-size:16px}.itm .db{padding:0 10px}.itm .db.hi{padding:0 16px}}
 /* past ekran (telefon brauzerining panellari ochiq payt): asosiy tugma menyu ostida qolmasin */
 @media(max-height:720px){.hero{gap:var(--s4)}.fan{--h:196px;--cut:134px;--n:108px}}
 @media(max-height:610px){.home{gap:var(--s4)}.hero{gap:var(--s3)}.fan{--h:150px;--cut:98px;--n:74px;--wd:132px;--ox:58px;height:calc(var(--h) + 32px)}.tk{padding:10px 14px;border-radius:18px;top:12px}.tk:before{left:14px;right:14px}.tk svg{bottom:11px}.hero .btn{min-height:56px}}

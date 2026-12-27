@@ -11,6 +11,9 @@ node build.js   # data + src -> docs/index.html
 node test.js    # tekshiruvlar
 ```
 
+Ovoz: `docs/a/<ovoz>/<matn kodi>.mp3`, fayl nomi matndan hisoblanadi (`src/voice.js`). Matn o‘zgarsa, shu gapning ovozi ham qayta yaratiladi, aks holda `node test.js` xato beradi.
+Ovozlar [Silero Models](https://github.com/snakers4/silero-models) (© Silero Team) bilan yaratilgan: Saida – `v5_cis_base_nostress`, MIT; Jasur – `v5_turkic`, CC BY-NC-SA 4.0 (faqat notijorat foydalanish). `docs/a/jasur` fayllari ham shu litsenziya bilan tarqatiladi.
+
 Shrift: Mona Sans (SIL Open Font License, `docs/f/OFL.txt`).
 
 Sayt: https://javohirmurodimov-bot.github.io/xulq-atvor-moliyasi/

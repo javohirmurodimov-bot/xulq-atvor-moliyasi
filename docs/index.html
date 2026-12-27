@@ -192,7 +192,7 @@ details{border-top:2px solid var(--line)}details:last-of-type{border-bottom:2px 
 
 @media(min-width:760px){.wrap{padding-inline:24px}.home{max-width:960px}.hero{grid-template-columns:1fr 1fr;grid-template-rows:1fr auto auto 1fr;text-align:left;justify-items:start;align-items:center;column-gap:var(--s10);min-height:440px}.hero .fan{grid-area:1/2/-1/3;--h:270px;--cut:196px;--n:156px;--wd:192px;--ox:86px}.hero .stack{grid-area:2/1}.hero .go{grid-area:3/1;justify-items:start}.hero h1{font-size:72px}.list,.act,.deck.st{margin-inline:0}.li{border-radius:16px}.rw{border-radius:16px}}
 @media(max-width:359px){.btn{padding:8px 14px}.two .btn{padding-inline:6px;gap:6px;font-size:16px}.seg button{font-size:15px;padding:0 4px}.db.hi span{display:none}.db.hi{padding:0 15px}.xb .db{padding:0 7px;min-width:44px}.fan{--wd:146px;--ox:58px}.step b{min-width:38px;font-size:30px}.set[data-ord] .n{font-size:20px}.two .btn svg{display:none}.step button{width:44px;height:44px}.side{width:74px}.set[data-ord]{padding-right:8px;gap:4px}.tabs a{font-stretch:78%}}
-@media(max-width:379px){.two .btn{padding-inline:8px;gap:6px;font-size:16px}}
+@media(max-width:379px){.two .btn{padding-inline:8px;gap:6px;font-size:16px}.itm .db{padding:0 10px}.itm .db.hi{padding:0 16px}}
 /* past ekran (telefon brauzerining panellari ochiq payt): asosiy tugma menyu ostida qolmasin */
 @media(max-height:720px){.hero{gap:var(--s4)}.fan{--h:196px;--cut:134px;--n:108px}}
 @media(max-height:610px){.home{gap:var(--s4)}.hero{gap:var(--s3)}.fan{--h:150px;--cut:98px;--n:74px;--wd:132px;--ox:58px;height:calc(var(--h) + 32px)}.tk{padding:10px 14px;border-radius:18px;top:12px}.tk:before{left:14px;right:14px}.tk svg{bottom:11px}.hero .btn{min-height:56px}}
@@ -355,6 +355,14 @@ const Engine = (() => {
 })();
 
 Engine.setBank(DATA.Q);
+/* Saytdagi ovozlar va audio fayl nomi. Fayl: docs/a/<ovoz>/<clipId(matn)>.mp3 */
+const VOICES = [{ id: 'saida', n: 'Saida', a: 'Qiz bola ovozi' }, { id: 'jasur', n: 'Jasur', a: 'O‘g‘il bola ovozi' }];
+const introOf = v => `Assalomu alaykum! Mening ismim ${v.n}.`;
+const asked = x => x.t === 'w' ? `${x.q} nima?` : x.q;
+const clipId = s => { let a = 0xdeadbeef, b = 0x41c6ce57; for (let i = 0; i < s.length; i++) { const c = s.charCodeAt(i); a = Math.imul(a ^ c, 2654435761); b = Math.imul(b ^ c, 1597334677); }
+  a = Math.imul(a ^ (a >>> 16), 2246822507) ^ Math.imul(b ^ (b >>> 13), 3266489909); b = Math.imul(b ^ (b >>> 16), 2246822507) ^ Math.imul(a ^ (a >>> 13), 3266489909);
+  return (4294967296 * (2097151 & b) + (a >>> 0)).toString(36); };
+
 /* ================= Harakat va imo-ishoralar =================
    Qoida: har bir harakat hozir ko'rinib turgan joyidan davom etadi (uzib qo'ysa bo'ladi) va bosishni kuttirmaydi.
    "Harakatni kamaytirish" yoqilgan telefonda siljish o'rniga faqat so'nish qoladi. */
@@ -484,7 +492,7 @@ const P = {
 const I = n => `<svg viewBox="0 0 24 24" aria-hidden="true">${P[n]}</svg>`;
 
 /* ================= Xotira ================= */
-const KEY = 'xam-ogzaki-v1', DEF = { set: { theme: 'auto', rate: 1, speak: true, sound: true, readAns: false, mode: '', timer: 0, fb: 'now', fresh: true }, known: {}, stat: {}, tk: {}, hist: [], sess: null };
+const KEY = 'xam-ogzaki-v1', DEF = { set: { theme: 'auto', vo: '', rate: 1, speak: true, sound: true, readAns: false, mode: '', timer: 0, fb: 'now', fresh: true }, known: {}, stat: {}, tk: {}, hist: [], sess: null };
 let mem = null;
 function load() { try { mem = JSON.parse(localStorage.getItem(KEY)); } catch (e) { mem = null; } mem = Object.assign(JSON.parse(JSON.stringify(DEF)), mem || {}); mem.set = Object.assign({}, DEF.set, mem.set); }
 function save() { try { localStorage.setItem(KEY, JSON.stringify(mem)); } catch (e) { } }
@@ -497,7 +505,7 @@ theme(); try { matchMedia('(prefers-color-scheme:dark)').addEventListener('chang
 const T = { q: { n: 'Savollar', one: 'Savol', ic: 'q', L: DATA.Q }, w: { n: 'Atamalar', one: 'Atama', ic: 'cards', L: DATA.W } }, NV = DATA.V.length, ALL = DATA.Q.length + DATA.W.length;
 const TOPQ = [[0, 'Fanga kirish'], [4, 'Qaror nazariyasi'], [11, 'Xulqiy omillar'], [18, 'Nudge'], [28, 'Risk'], [40, 'Korporativ moliya'], [54, 'Dividend siyosati'], [68, 'Birlashish va qo‘shib olish'], [74, 'Investor xulqi'], [82, 'Moliyaviy inqiroz'], [92, 'Moliya institutlari'], [100, 'Derivativ va leverej'], [116, 'Kapital tuzilmasi'], [145, 'Bozor samaradorligi'], [150, 'Fanga kirish'], [155, 'Nudge'], [160, 'Risk'], [165, 'Korporativ moliya'], [170, 'Dividend siyosati'], [175, 'Birlashish va qo‘shib olish'], [180, 'Investor xulqi'], [185, 'Moliyaviy inqiroz'], [190, 'Ijtimoiy kapital'], [195, 'Evristika va og‘ishlar'], [200, 'Bozor reaksiyasi va langar'], [205, 'Ortiqcha ishonch']], TOP = { q: [...new Set(TOPQ.map(x => x[1]))], w: [] };
 const topicOf = (t, id) => { let r = ''; if (t === 'q') for (const [a, n] of TOPQ) if (id >= a) r = n; return r; };
-const it = (t, id) => T[t].L[id], uid = (t, id) => t + id, sub = (t, x) => t === 'w' ? x.e : topicOf('q', x.id), asked = x => x.t === 'w' ? `${x.q} nima?` : x.q;
+const it = (t, id) => T[t].L[id], uid = (t, id) => t + id, sub = (t, x) => t === 'w' ? x.e : topicOf('q', x.id);
 const knownN = t => T[t].L.filter(x => mem.known[uid(t, x.id)]).length, tkDone = () => Object.keys(mem.tk).length;
 const isWeak = (t, id) => { const s = mem.stat[uid(t, id)]; return !!s && s.last < 70; }, big = x => x.q.length > 104 ? ' xl' : x.q.length > 52 ? ' lg' : '';
 /* rang: biletda savolning o'rni (1 – ko'k, 2 – pushti, 3 – sariq), qolgan joyda savol – ko'k, atama – pushti */
@@ -516,15 +524,33 @@ let AC; function beep(kind) {
     for (const [f, d] of seq) { const o = AC.createOscillator(), g = AC.createGain(), t = AC.currentTime + d; o.frequency.value = f; g.gain.setValueAtTime(.0001, t); g.gain.exponentialRampToValueAtTime(.14, t + .02); g.gain.exponentialRampToValueAtTime(.0001, t + .18); o.connect(g).connect(AC.destination); o.start(t); o.stop(t + .2); } } catch (e) { } }
 
 /* ================= O'qib berish =================
-   Faqat qurilmada o'zbekcha ovoz bo'lsa ishlaydi. Bo'lmasa tinglash tugmalari ko'rsatilmaydi: boshqa tildagi ovoz so'zlarni buzib o'qiydi. */
-const TTS = { on: false, tok: 0, keep: [], v: null,
-  find() { const v = canTTS ? speechSynthesis.getVoices().filter(v => /^uz/i.test(v.lang)) : []; return this.v = v.find(x => /Madina|Natural|Online/i.test(x.name)) || v[0] || null; },
-  stop() { this.tok++; this.on = false; if (canTTS) speechSynthesis.cancel(); $$('.say').forEach(e => e.classList.remove('say')); $$('[data-speaking]').forEach(b => { b.removeAttribute('data-speaking'); b.removeAttribute('data-wait'); }); },
-  play(list, onI, done) { this.stop(); if (!this.v) return; const my = this.tok; this.on = true; this.keep = []; let i = 0;
-    const next = () => { if (my !== this.tok) return; if (i >= list.length) { this.on = false; onI && onI(-1); done && done(); return; }
-      onI && onI(i); let ended = false; const u = new SpeechSynthesisUtterance(list[i].replace(/[“”«»]/g, '').replace(/[–—]/g, ',')); u.voice = this.v; u.lang = this.v.lang; u.rate = S.rate; this.keep.push(u); u.onend = u.onerror = () => { if (!ended && my === this.tok) { ended = true; i++; next(); } }; speechSynthesis.speak(u); };
-    next(); } };
-TTS.find(); if (canTTS && speechSynthesis.addEventListener) speechSynthesis.addEventListener('voiceschanged', () => { const had = !!TTS.v; TTS.find(); if (had !== !!TTS.v && curH && route()[0] !== 'run') render(1); });
+   Tayyor MP3 (docs/a/<ovoz>/) o'qiladi. Fayl yuklanmasa, qurilmadagi o'zbekcha ovoz ishlaydi (boshqa tildagisi so'zlarni buzib o'qiydi). */
+const voiceNow = () => VOICES.find(v => v.id === S.vo) || VOICES[0];
+const Clip = { a: null, m: new Map(),
+  el() { if (!this.a) { this.a = new Audio(); this.a.preload = 'auto'; } return this.a; },
+  async load(k) { if (!isWeb) return `a/${k}.mp3`; const c = new AbortController(), T = setTimeout(() => c.abort(), 9000);
+    try { const r = await fetch(`a/${k}.mp3`, { signal: c.signal }); if (!r.ok || !/audio|octet/.test(r.headers.get('content-type') || '')) throw Error('audio ' + r.status);
+      return URL.createObjectURL(new Blob([await r.arrayBuffer()], { type: 'audio/mpeg' })); } finally { clearTimeout(T); } },
+  get(v, t) { const k = v + '/' + clipId(t); let p = this.m.get(k); if (p) { this.m.delete(k); this.m.set(k, p); return p; }
+    p = this.load(k); this.m.set(k, p); p.catch(() => this.m.delete(k));
+    if (this.m.size > 60) { const [o, q] = this.m.entries().next().value; this.m.delete(o); q.then(u => URL.revokeObjectURL(u), () => { }); } return p; } };
+const TTS = { on: false, tok: 0, keep: [],
+  pick() { const v = canTTS ? speechSynthesis.getVoices().filter(v => /^uz/i.test(v.lang)) : []; return v.find(x => /Madina|Natural|Online/i.test(x.name)) || v[0]; },
+  stop() { this.tok++; this.on = false; if (Clip.a) { Clip.a.onended = Clip.a.onerror = null; Clip.a.pause(); } if (canTTS) speechSynthesis.cancel(); $$('.say').forEach(e => e.classList.remove('say')); $$('[data-speaking]').forEach(b => { b.removeAttribute('data-speaking'); b.removeAttribute('data-wait'); }); },
+  play(list, onI, done, vo) { this.stop(); const my = this.tok, v = vo || voiceNow().id; this.on = true; this.keep = []; let i = 0;
+    const end = () => { this.on = false; onI && onI(-1); done && done(); };
+    const next = async () => { if (my !== this.tok) return; if (i >= list.length) return end();
+      let ended = false; const fin = () => { if (!ended && my === this.tok) { ended = true; i++; next(); } };
+      let url = null; try { url = await Clip.get(v, list[i]); } catch (e) { } if (my !== this.tok) return; onI && onI(i);
+      if (!url) return this.device(list[i], fin, end);
+      if (i + 1 < list.length) Clip.get(v, list[i + 1]).catch(() => { });
+      const A = Clip.el(); A.onended = fin; A.onerror = () => { if (my === this.tok && !ended) { A.onerror = null; this.device(list[i], fin, end); } };
+      A.src = url; A.defaultPlaybackRate = A.playbackRate = S.rate; A.preservesPitch = A.webkitPreservesPitch = true;
+      const p = A.play(); if (p) p.catch(e => { if (my === this.tok && e.name === 'NotAllowedError') { this.stop(); onI && onI(-1); } }); };
+    next(); },
+  device(t, fin, end) { const v = this.pick(); if (!v) { toast('Audio yuklanmadi. Internetni tekshiring.'); return end(); }
+    const u = new SpeechSynthesisUtterance(t.replace(/[“”«»]/g, '').replace(/[–—]/g, ',')); u.voice = v; u.lang = v.lang; u.rate = S.rate; this.keep.push(u); u.onend = u.onerror = fin; speechSynthesis.speak(u); } };
+if (canTTS) speechSynthesis.getVoices();
 
 /* ================= Ovozni tanish va yozib olish ================= */
 const ERR = {
@@ -555,9 +581,9 @@ const Rec = { live: false, text: '', url: null, t0: 0,
 
 /* ================= Marshrut ================= */
 const route = () => (location.hash.replace(/^#\/?/, '') || 'home').split('/');
-const go = h => { if (location.hash === '#/' + h) render(); else location.hash = '#/' + h; };
+const go = h => { if (h === 'voices') voBack = route()[0] === 'settings' ? 'settings' : 'home'; if (location.hash === '#/' + h) render(); else location.hash = '#/' + h; };
 const V = {}; let act = {};
-const MAIN = ['home', 'learn', 'exam', 'stats'], DEEP = { item: 1, cards: 1, quiz: 1, settings: 1, help: 2, run: 3, final: 4, review: 5 }, root = document.documentElement;
+const MAIN = ['home', 'learn', 'exam', 'stats'], DEEP = { item: 1, cards: 1, quiz: 1, settings: 1, help: 2, voices: 2, run: 3, final: 4, review: 5 }, root = document.documentElement;
 // Safari dvigateli ketma-ket View Transition'da qulaydi (WebKit sinovida 7-sahifada), shuning uchun u yerda xuddi shu effektlar oddiy animatsiya bilan chiziladi
 const VTOK = !!document.startViewTransition && !isIOS && !(/AppleWebKit/.test(navigator.userAgent) && !/Chrom|Edg|Android/.test(navigator.userAgent));
 const POS = {}; let curH = null, vt = null; try { history.scrollRestoration = 'manual'; } catch (e) { }
@@ -586,8 +612,10 @@ function themeTo(b) { const run = () => { theme(); render(1); }; if (RM() || !b)
     $$('.veil').forEach(z => z.remove()); c.className = 'veil'; c.style.cssText = `position:fixed;inset:0;z-index:9;pointer-events:none;background:${bg}`; document.body.append(c); animTo(c, [{ clipPath: `circle(0px at ${x}px ${y}px)` }, { clipPath: `circle(${R}px at ${x}px ${y}px)` }], { duration: 300 }).onfinish = () => { run(); animTo(c, [{ opacity: 1 }, { opacity: 0 }], { duration: 200 }).onfinish = () => c.remove(); }; return; }
   if (vt) vt.skipTransition(); root.dataset.dir = 'theme';
   const t = vt = document.startViewTransition(run); t.ready.then(() => root.animate({ clipPath: [`circle(0px at ${x}px ${y}px)`, `circle(${R}px at ${x}px ${y}px)`] }, { duration: 420, easing: EIO, pseudoElement: '::view-transition-new(root)' }), noop); t.finished.catch(noop).then(() => { if (vt === t) vt = null; }); }
-let unlocked = false; // iPhone ovozga faqat birinchi bosishdan keyin ruxsat beradi
-document.addEventListener('click', e => { if (!unlocked) { unlocked = true; if (isIOS && canTTS) { const u = new SpeechSynthesisUtterance(' '); u.volume = 0; speechSynthesis.speak(u); } }
+let unlocked = false; // telefon ovozga faqat birinchi bosishdan keyin ruxsat beradi: shu bosishda jim fayl chalinadi
+const SILENT = 'data:audio/wav;base64,UklGRjQAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YRAAAAAAAAAAAAAAAAAAAAAAAAAA';
+document.addEventListener('click', e => { if (!unlocked) { unlocked = true; const A = Clip.el(); A.src = SILENT; const p = A.play(); if (p) p.catch(() => { });
+    if (isIOS && canTTS) { const u = new SpeechSynthesisUtterance(' '); u.volume = 0; speechSynthesis.speak(u); } }
   const b = e.target.closest('[data-a]'); if (!b) return; const f = act[b.dataset.a] || ACT[b.dataset.a]; if (f) { e.preventDefault(); f(b.dataset.v, b); } });
 document.addEventListener('input', e => { const b = e.target.closest('[data-in]'); if (b && act[b.dataset.in]) act[b.dataset.in](b.value, b); });
 document.addEventListener('visibilitychange', () => { if (document.hidden) { TTS.stop(); if (Rec.live) Rec.stop(); } });
@@ -623,13 +651,13 @@ const envNote = () => inApp ? `<div class="note"><b>Siz Telegram ichidagi oynada
 
 /* ================= Bosh sahifa ================= */
 let dealt = 0;
-V.home = () => { const weak = Object.keys(mem.stat).filter(k => mem.stat[k].last < 70).length, s = mem.sess, left = s ? s.items.length - s.i : 0, done = tkDone(), deal = dealt ? '' : ' deal'; dealt = 1;
+V.home = () => { const weak = Object.keys(mem.stat).filter(k => mem.stat[k].last < 70).length, s = mem.sess, left = s ? s.items.length - s.i : 0, done = tkDone(), deal = dealt ? '' : ' deal', vo = !VOICES.some(v => v.id === S.vo); dealt = 1;
   const F = s ? s.i : 0, O = [F, ...[0, 1, 2].filter(i => i !== F)], pg = (t, n, k, a, v, id) => `<button class="pg t${t}" data-a="go" data-v="${v}"><span class="row between"><span class="n">${n}</span><span class="mut">${num(k, id)} / ${a}</span></span><span class="bar"><i style="--w:${k ? Math.max(.045, k / a) : 0}"></i></span></button>`;
   return `<div class="wrap stack home"><div class="head"><p class="b">Xulq-atvor moliyasi</p><div><button class="ic" data-a="go" data-v="help" aria-label="Yordam">${I('help')}</button><button class="ic" data-a="go" data-v="settings" aria-label="Sozlamalar">${I('gear')}</button></div></div>${envNote()}
   <section class="hero"><div class="stack"><h1>${s ? 'Bilet chala qoldi' : 'Bilet torting'}</h1><p>${s ? `${s.v + 1}-variant, ${s.i + 1}-savolda to‘xtagansiz. Yana ${left} ta qoldi.` : `${NV} ta variantdan biri tushadi. Uch savolga ovozda javob bering, ball oling.`}</p></div>
   <div class="fan ticket${deal}" data-a="${s ? 'resume' : 'start'}"><div class="sh" aria-hidden="true">${[2, 1, 0].map(p => { const i = O[p]; return `<div class="tk p${p} t${QWX[i]}${p ? '' : ' f'}" data-k="tk${i}" data-spot><b class="num">${i + 1}</b><span>savol</span>${I('mic')}</div>`; }).join('')}</div></div>
   <div class="stack go"><button class="btn pri tk-go" data-mag data-a="${s ? 'resume' : 'start'}">${I('mic')}<span>${s ? 'Davom ettirish' : 'Bilet tortish'}</span></button><button class="quiet" data-a="${s ? 'start' : 'go'}" data-v="${s ? '' : 'exam'}">${s ? 'Yangi bilet tortish' : 'Variantni o‘zim tanlayman'}</button></div></section>
-  ${weak ? `<section><button class="lk" data-a="weak"><span class="im">${I('redo')}</span><span class="grow"><span class="b">Xatolar ustida ishlash</span><span class="mut sm" style="display:block">${weak} ta savol va atamada ball 70 dan past</span></span>${I('next')}</button></section>` : ''}
+  ${vo || weak ? `<section>${vo ? `<button class="lk" data-a="go" data-v="voices"><span class="im">${I('vol')}</span><span class="grow"><span class="b">O‘zingizga yoqqan ovozni tanlang</span><span class="mut sm" style="display:block">${VOICES.length} ta ovoz bor, avval eshitib ko‘ring</span></span>${I('next')}</button>` : ''}${weak ? `<button class="lk" data-a="weak"><span class="im">${I('redo')}</span><span class="grow"><span class="b">Xatolar ustida ishlash</span><span class="mut sm" style="display:block">${weak} ta savol va atamada ball 70 dan past</span></span>${I('next')}</button>` : ''}</section>` : ''}
   <section><h2>Tayyorgarlik</h2>${pg('q', 'Yodlangan savollar', knownN('q'), T.q.L.length, 'learn/q', 'kq')}${pg('w', 'Yodlangan atamalar', knownN('w'), T.w.L.length, 'learn/w', 'kw')}${pg('x', 'Topshirilgan biletlar', done, NV, 'exam', 'kt')}</section>
   </div>${tabs('home')}`; };
 /* tortilgan biletning rangi butun ekranni egallaydi va ustida birinchi savol paydo bo'ladi */
@@ -663,8 +691,8 @@ V.learn = (t = 'q') => { if (!T[t]) t = 'q'; const F = LF[t], L = listOf(t), nf 
   <div class="stack t" id="lst"><p class="mut sm" aria-live="polite">${F.s || nf ? `${L.length} ta topildi` : `Jami ${L.length} ta`}</p>${listHtml(t, L)}</div></div>${SEL && SEL.length ? '<div class="fade" aria-hidden="true"></div>' : tabs('learn')}
   <div class="dock sel${SEL && SEL.length ? '' : ' off'}" role="toolbar" aria-label="Tanlanganlar"><span class="stk" aria-hidden="true">${SEL ? SEL.slice(-3).map((k, i) => `<i data-k="s${k}" style="--i:${i}">${+k.slice(1) + 1}</i>`).join('') : ''}</span><span class="b" style="white-space:nowrap" aria-live="polite">${SEL ? SEL.length : 0} ta</span><button class="db" data-a="selkn">Yodladim</button><button class="db hi" data-a="selrun">${I('mic')}<span>Mashq</span></button></div>`; };
 
-const sents = (k, A) => { SAY[k] = A; const v = !!TTS.v; return A.map((e, i) => `<${v ? `button data-a="say1" data-v="${k}:${i}"` : 'div'} class="sent" data-sent="${k}"><div class="e"><div${hang(e)}>${esc(e)}</div></div></${v ? 'button' : 'div'}>`).join(''); };
-const sayBtn = (k, n = 'Tinglash', c = '') => TTS.v ? `<button class="btn ${c}" data-a="say" data-v="${k}">${I2('vol', 'stop')}<span>${n}</span></button>` : '';
+const sents = (k, A) => { SAY[k] = A; return A.map((e, i) => `<button data-a="say1" data-v="${k}:${i}" class="sent" data-sent="${k}"><div class="e"><div${hang(e)}>${esc(e)}</div></div></button>`).join(''); };
+const sayBtn = (k, n = 'Tinglash', c = '') => `<button class="btn ${c}" data-a="say" data-v="${k}">${I2('vol', 'stop')}<span>${n}</span></button>`;
 /* Manbalar: avval xalqaro (havolasi bilan), keyin darslik va ma'ruza */
 const srcHtml = L => { const own = [], ext = []; L.forEach(c => { let m; if ((m = c.match(/^d(\d+)-(\d+)$/))) own.push(`darslik, ${m[1]}–${m[2]}-betlardagi bo‘lim`); else if ((m = c.match(/^m(\d+)$/))) own.push(`${m[1]}-ma’ruza`); else if (c === 'u') own.push('umumiy moliya bilimi (darslikda bu mavzu yo‘q)'); else ext.push(DATA.SRC[c]); });
   return `<section class="card"><details class="srcs"><summary>Manbalar${ext.length ? ` (${ext.length + own.length})` : ''}${I('down')}</summary><div class="stack t">${ext.map(([s, f, u]) => `<a class="src" href="${esc(u)}" target="_blank" rel="noopener"><span class="b">${esc(s)}</span><span class="mut sm">${esc(f)}</span></a>`).join('')}${own.length ? `<p class="mut sm">Fan materiallari: ${own.join('; ')}.</p>` : ''}</div></details></section>`; };
@@ -673,10 +701,10 @@ V.item = (t, id) => { id = +id; if (!T[t] || !it(t, id)) return V.learn(); const
   act.hide = () => { hideA = !hideA; render(1); }; act.prac = (v, b) => flood(b, t, () => startRun([{ t, id }], 'one')); const tv = t === 'q' ? DATA.V.findIndex(v => v.includes(id)) : -1;
   SAY.ask = [asked(x)]; const M = x.k.filter(k => k.m === '!'), N = x.k.filter(k => k.m === '.');
   tone(t); return `<div class="wrap stack">${bar(`${T[t].one} ${id + 1} / ${L.length}`, `<button class="ic" ${id ? '' : 'disabled'} data-a="go" data-v="item/${t}/${Math.max(0, id - 1)}" aria-label="Oldingisi">${I('back')}</button><button class="ic" ${id < L.length - 1 ? '' : 'disabled'} data-a="go" data-v="item/${t}/${Math.min(L.length - 1, id + 1)}" aria-label="Keyingisi">${I('next')}</button>`)}
-  <header class="band itemhead stack t${big(x)}"><h1${hang(x.q)}>${esc(x.q)}</h1><p class="mut"${t === 'w' ? ' lang="en"' : ''}>${esc(sub(t, x))}${tv >= 0 ? `, ${tv + 1}-variant` : ''}</p><div class="row wrapf" style="margin-top:8px">${TTS.v ? `<button class="btn small" data-a="say" data-v="ask">${I2('vol', 'stop')}<span>${T[t].one}</span></button>` : ''}<button class="btn small ${kn ? 'pri' : ''}" data-a="know" data-v="${k}" aria-pressed="${!!kn}">${I('ok')}${kn ? 'Yodlangan' : 'Yodladim'}</button></div></header>
+  <header class="band itemhead stack t${big(x)}"><h1${hang(x.q)}>${esc(x.q)}</h1><p class="mut"${t === 'w' ? ' lang="en"' : ''}>${esc(sub(t, x))}${tv >= 0 ? `, ${tv + 1}-variant` : ''}</p><div class="row wrapf" style="margin-top:8px"><button class="btn small" data-a="say" data-v="ask">${I2('vol', 'stop')}<span>${T[t].one}</span></button><button class="btn small ${kn ? 'pri' : ''}" data-a="know" data-v="${k}" aria-pressed="${!!kn}">${I('ok')}${kn ? 'Yodlangan' : 'Yodladim'}</button></div></header>
   <section class="card ${hideA ? 'hideen' : ''}"><h2>${t === 'q' ? 'Namunaviy javob' : 'Ma’nosi va misoli'}</h2>${sents('ans', x.a)}</section>
   <section class="card"><h2>Asosiy fikrlar</h2><div class="keys">${M.map(z => `<span class="key main">${esc(z.l)}</span>`).join('')}</div>${N.length ? `<p class="b" style="margin:20px 0 12px">Ball oshiradigan fikrlar</p><div class="keys">${N.map(z => `<span class="key">${esc(z.l)}</span>`).join('')}</div>` : ''}<p class="mut sm" style="margin-top:16px">${t === 'q' ? 'Asosiy fikrlarni albatta ayting, qolganlaridan 2–3 tasi yetarli. O‘z so‘zingiz bilan, to‘liq gapda gapiring.' : 'Ma’nosini bir-ikki gapda ayting va misol keltiring.'}</p></section>${srcHtml(x.s)}</div>
-  <div class="fade" aria-hidden="true"></div><div class="dock itm" role="toolbar" aria-label="Mashq">${TTS.v ? `<button class="db" data-a="say" data-v="ans" aria-label="Javobni tinglash">${I2('vol', 'stop')}</button>` : ''}<button class="db" data-a="hide" aria-pressed="${hideA}">${I('eye')}<span>${hideA ? 'Ko‘rsatish' : 'Yashirish'}</span></button><button class="db hi" data-a="prac" aria-label="Ovozda javob berish">${I('mic')}<span>Javob berish</span></button></div>`; };
+  <div class="fade" aria-hidden="true"></div><div class="dock itm" role="toolbar" aria-label="Mashq"><button class="db" data-a="say" data-v="ans" aria-label="Javobni tinglash">${I2('vol', 'stop')}</button><button class="db" data-a="hide" aria-pressed="${hideA}">${I('eye')}<span>${hideA ? 'Ko‘rsatish' : 'Yashirish'}</span></button><button class="db hi" data-a="prac" aria-label="Ovozda javob berish">${I('mic')}<span>Javob</span></button></div>`; };
 
 /* ================= Kartochka va test ================= */
 const gloss = x => x.k.filter(k => k.m === '!').map(k => k.l).join('. ');
@@ -702,7 +730,7 @@ V.exam = () => { act.tk = (v, b) => startV(+v, b); const done = tkDone(), vs = O
   <button class="btn pri" style="min-height:64px;font-size:19px" data-mag data-a="start">${I('mic')}Tasodifiy bilet</button></section>
   <section class="stack t"><h2>${NV} ta variant</h2><div class="vars">${DATA.V.map((_, i) => { const s = mem.tk[i], on = mem.sess && mem.sess.v === i; return `<button class="var${s == null ? '' : ' c' + Engine.grade(s).g}${on ? ' on' : ''}" data-a="tk" data-v="${i}" aria-label="${i + 1}-variant${s == null ? '' : `, oxirgi ball ${s}`}">${i + 1}${s == null ? '' : `<small>${s}</small>`}</button>`; }).join('')}</div></section>
   <section class="stack t"><h2>Har bir savolga vaqt</h2>${seg('timer', [[0, 'Cheksiz'], [60, '1 daq'], [120, '2 daq'], [180, '3 daq']], 'Taymer')}</section><section class="stack t"><h2>Natija qachon chiqsin</h2>${seg('fb', [['now', 'Har javobdan keyin'], ['end', 'Oxirida']], 'Natija')}</section>
-  <section class="grp">${sw('fresh', 'Topshirilmagan biletlar oldin', 'Tasodifiy bilet hali yechilmagan variantlardan tushadi')}${TTS.v ? sw('speak', 'Savolni ovozda o‘qish', 'Imtihondagidek savol eshittiriladi') + sw('readAns', 'Namunaviy javobni o‘zi o‘qisin', 'Natijadan keyin eshittiriladi') : ''}</section></div>${tabs('exam')}`; };
+  <section class="grp">${sw('fresh', 'Topshirilmagan biletlar oldin', 'Tasodifiy bilet hali yechilmagan variantlardan tushadi')}${sw('speak', 'Savolni ovozda o‘qish', 'Imtihondagidek savol eshittiriladi')}${sw('readAns', 'Namunaviy javobni o‘zi o‘qisin', 'Natijadan keyin eshittiriladi')}</section></div>${tabs('exam')}`; };
 
 /* ================= Javob berish jarayoni ================= */
 const RUN = { items: [], i: 0, res: [], mode: 'exam', st: 'ask', tick: 0 };
@@ -722,7 +750,7 @@ V.run = () => { if (!RUN.items.length) { if (mem.sess) Object.assign(RUN, mem.se
   if (RUN.st === 'self') return `<div class="wrap run">${head}${selfHtml(c, x, tn)}</div>`;
   if (fresh) { ANS = { mode: defMode(), err: '', left: limit(c.t), draft: '' }; clearInterval(RUN.tick); }
   SAY.ask = [asked(x)];
-  if (fresh && S.speak && TTS.v) { const q = SAY.ask, k = lastKey; setTimeout(() => { if (route()[0] === 'run' && lastKey === k && !Rec.live) TTS.play(q); }, 250); }
+  if (fresh && S.speak) { const q = SAY.ask, k = lastKey; setTimeout(() => { if (route()[0] === 'run' && lastKey === k && !Rec.live) TTS.play(q); }, 250); }
   act.mode = v => { ANS.mode = v; ANS.err = ''; S.mode = v; save(); Rec.kill(); clearInterval(RUN.tick); render(1); };
   const need = c.t === 'q' ? 45 : 14, wc = v => { const n = v.trim() ? v.trim().split(/\s+/).length : 0; return !n ? 'Javobingizni yozing' : n < need ? `${n} so‘z. To‘liq javob kamida ${need} so‘z bo‘ladi` : `${n} so‘z. Hajmi yetarli`; };
   act.cnt = v => { ANS.draft = v; $('#wc').textContent = wc(v); };
@@ -731,7 +759,7 @@ V.run = () => { if (!RUN.items.length) { if (mem.sess) Object.assign(RUN, mem.se
   const m = ANS.mode, modes = [['auto', 'Avtomatik', !!SR], ['audio', 'Ovoz yozish', canRec], ['text', 'Yozish', true]].filter(z => z[2]);
   const other = (v, cl) => { const z = modes.find(z => z[0] === v); return z ? `<button class="side ${cl}" data-a="mode" data-v="${v}">${I(v === 'text' ? 'key' : v === 'audio' ? 'rec' : 'mic')}${z[1]}</button>` : ''; };
   return `<div class="wrap run dk${ENT ? ' enter' : ''}">${head}<div class="stack t"><p class="b">${RUN.mode === 'exam' ? `${RUN.i + 1}-savol` : `${T[c.t].one} ${c.id + 1}`}</p><div class="ask${big(x)}"><div${hang(x.q)}>${esc(asked(x))}</div></div>${c.t === 'w' ? '<p class="mut">Ma’nosini ayting va misol keltiring.</p>' : ''}
-  ${TTS.v || S.timer ? `<div class="row wrapf">${TTS.v ? `<button class="btn small" data-a="say" data-v="ask">${I2('vol', 'stop')}<span>Qayta eshitish</span></button>` : ''}${S.timer ? `<span class="timer grow" id="tm" style="text-align:right" role="timer">${mmss(ANS.left)}</span>` : ''}</div>` : ''}</div>
+  ${`<div class="row wrapf"><button class="btn small" data-a="say" data-v="ask">${I2('vol', 'stop')}<span>Qayta eshitish</span></button>${S.timer ? `<span class="timer grow" id="tm" style="text-align:right" role="timer">${mmss(ANS.left)}</span>` : ''}</div>`}</div>
   ${ANS.err ? `<div class="note bad" style="background:#fff;animation:up 240ms var(--ease)">${ERR[ANS.err]}</div>` : ''}<div class="push"></div>
   <section class="deck st">${m === 'text' ? `<textarea id="ta" class="field" data-in="cnt" placeholder="Javobni o‘z so‘zingiz bilan yozing" aria-label="Javob">${esc(ANS.draft || '')}</textarea><p class="sm" id="wc" aria-live="polite">${wc(ANS.draft || '')}</p><button class="btn pri" data-a="sub">Tekshirish</button>${modes.length > 1 ? `<button class="btn" data-a="mode" data-v="${isIOS && canRec ? 'audio' : modes[0][0]}">${I('mic')}Ovozda javob berish</button>` : ''}` :
       `<div class="live" id="lv" hidden></div><div class="spk">${other('text', 'l')}<button class="mic" id="mic" data-mag data-a="rec" aria-label="Gapirishni boshlash">${WV}${micSvg}</button>${other(m === 'auto' ? 'audio' : 'auto', 'r')}</div><p class="b" id="ml">Bosing va javob bering</p>${m === 'audio' ? '<p class="sm">Ovozingiz yoziladi. Keyin eshitib, aytgan fikrlaringizni belgilaysiz.</p>' : ''}`}
@@ -753,7 +781,7 @@ function selfHtml(c, x, tn) { const id = RUN.i + c.t + c.id, R = RUN.selfR = RUN
   <div class="act two"><button class="btn" data-a="all">Hammasi</button><button class="btn pri" data-a="done">Ballni ko‘rish</button></div>`; }
 function judge(r) { TTS.stop(); clearInterval(RUN.tick); const { x } = cur(), ev = t => Engine.evaluate(x, t), e = r.segs && r.segs.length ? Engine.pick(r.segs, ev) : ev(r.text); e.text = r.segs && r.segs.length ? e.words.join(' ') : r.text; e.voice = !!r.segs; e.audio = r.url; e.skip = r.skip; setRes(e); }
 function setRes(e) { RUN.res[RUN.i] = e; RUN.selfR = null; const c = RUN.items[RUN.i], k = uid(c.t, c.id), s = mem.stat[k] || { n: 0, best: 0 }; mem.stat[k] = { n: s.n + 1, last: e.score, best: Math.max(s.best, e.score) }; keep(); save();
-  if (RUN.mode === 'exam' && S.fb === 'end') return nextItem(); beep(e.score >= 70 ? 'good' : 'bad'); RUN.st = 'res'; render(0, 1); if (e.score >= 70) setTimeout(() => { if (RUN.st === 'res') burst($('.ring'), e.score >= 90 ? 28 : 14); }, 650); if (S.readAns && TTS.v) setTimeout(() => RUN.st === 'res' && SAY.ans && TTS.play(SAY.ans, i => $$('[data-sent="ans"]').forEach((n, k) => n.classList.toggle('say', k === i))), 700); }
+  if (RUN.mode === 'exam' && S.fb === 'end') return nextItem(); beep(e.score >= 70 ? 'good' : 'bad'); RUN.st = 'res'; render(0, 1); if (e.score >= 70) setTimeout(() => { if (RUN.st === 'res') burst($('.ring'), e.score >= 90 ? 28 : 14); }, 650); if (S.readAns) setTimeout(() => RUN.st === 'res' && SAY.ans && TTS.play(SAY.ans, i => $$('[data-sent="ans"]').forEach((n, k) => n.classList.toggle('say', k === i))), 700); }
 function nextItem() { TTS.stop(); Rec.kill(); if (RUN.i + 1 >= RUN.items.length) return finishRun(); RUN.i++; RUN.st = 'ask'; keep(); render(0, 1); }
 ACT.next = nextItem; ACT.retry = () => { TTS.stop(); Rec.kill(); RUN.st = 'ask'; lastKey = ''; render(0, -1); };
 ACT.exit = () => { TTS.stop(); const f = RUN.from; RUN.items = []; if (f && !/run/.test(f)) location.hash = f; else go('home'); };
@@ -777,7 +805,7 @@ function resultHtml(e, c, x, ro) { if (e && !e.self && !e.ideas) { e = reval(x, 
   const body = e.skip ? '' : `${ok.length ? `<section class="card"><h2>To‘g‘ri aytganlaringiz</h2><div class="keys">${ok.map(([z, i]) => `<span class="key okk" data-k="i${i}">${I('ok')}${esc(z.l)}</span>`).join('')}</div></section>` : ''}
     ${no.length ? `<section class="card"><h2 style="margin:0">${top ? 'Yana qo‘shish mumkin edi' : 'Shularni qo‘shsangiz, ball oshadi'}</h2>${no.slice(0, top ? 3 : 7).map(([z, i]) => `<div class="idea no" data-k="n${i}">${I('no')}<span class="grow"><span class="b">${esc(z.l)}</span>${z.m === '!' ? ' <span class="sm" style="color:var(--no)">asosiy</span>' : ''}${eg(i)}</span>${ro || e.self ? '' : `<button data-a="said" data-v="${i}">Aytgandim</button>`}</div>`).join('')}</section>` : ''}`;
   const last = RUN.i + 1 >= RUN.items.length;
-  return `${head}<div class="stack" style="padding-top:12px">${tri}${q}${e.self || e.skip ? '' : whyHtml(e, x)}${heard}${body}<section class="card"><h2>Namunaviy javob</h2>${sents('ans', x.a)}${TTS.v ? `<div style="margin-top:12px">${sayBtn('ans', 'Javobni eshitish')}</div>` : ''}</section>${srcHtml(x.s)}${!ro && e.text ? `<button class="btn" data-a="ai">${I('copy')}AI uchun nusxalash</button>` : ''}</div>` + (ro ? '' : `<div class="push"></div><div class="act two"><button class="btn" data-a="retry">${I('redo')}Qayta</button>${RUN.items.length === 1 ? '<button class="btn pri" data-a="exit">Tugatish</button>' : `<button class="btn pri" data-a="next">${last ? 'Yakunlash' : 'Keyingisi'}</button>`}</div>`); }
+  return `${head}<div class="stack" style="padding-top:12px">${tri}${q}${e.self || e.skip ? '' : whyHtml(e, x)}${heard}${body}<section class="card"><h2>Namunaviy javob</h2>${sents('ans', x.a)}<div style="margin-top:12px">${sayBtn('ans', 'Javobni eshitish')}</div></section>${srcHtml(x.s)}${!ro && e.text ? `<button class="btn" data-a="ai">${I('copy')}AI uchun nusxalash</button>` : ''}</div>` + (ro ? '' : `<div class="push"></div><div class="act two"><button class="btn" data-a="retry">${I('redo')}Qayta</button>${RUN.items.length === 1 ? '<button class="btn pri" data-a="exit">Tugatish</button>' : `<button class="btn pri" data-a="next">${last ? 'Yakunlash' : 'Keyingisi'}</button>`}</div>`); }
 const aiPrompt = (e, c, x) => `Men “Xulq-atvor moliyasi” fanidan og‘zaki imtihonga tayyorlanyapman. Javobimni mazmun va mantiq bo‘yicha tekshir: xato yoki yetishmayotgan fikrlarni ko‘rsat, yaxshiroq variant ber va 100 ballik tizimda bahola. Javobni o‘zbekcha yoz.\n\nSAVOL: ${asked(x)}\n\nMENING JAVOBIM${e.voice ? ' (nutqdan yozib olingan, tinish belgilari yo‘q)' : ''}: ${e.text}\n\nNAMUNAVIY JAVOB: ${x.a.join(' ')}`;
 
 /* ================= Yakun ================= */
@@ -802,16 +830,24 @@ V.stats = () => { const H = mem.hist, B = H.slice(-14), L = Object.entries(mem.s
 
 /* ================= Sozlama va yordam ================= */
 V.settings = () => { act.reset = () => { const old = JSON.stringify(mem); mem = JSON.parse(JSON.stringify(DEF)); mem.set = S; save(); render(1); toast('Natijalar o‘chirildi', () => { mem = JSON.parse(old); mem.set = S; save(); render(1); toast('Natijalar qaytarildi'); }); };
-  act.back = () => RUN.items.length ? go('run') : go('home'); act.test = (_, b) => { if (b.dataset.speaking) return TTS.stop(); TTS.play(['Assalomu alaykum. Savollarni shu ovozda o‘qib beraman.'], i => { if (i < 0) b.removeAttribute('data-speaking'); }); b.dataset.speaking = 1; };
+  act.back = () => RUN.items.length ? go('run') : go('home'); act.test = (_, b) => { if (b.dataset.speaking) return TTS.stop(); TTS.play([introOf(voiceNow())], i => { if (i < 0) b.removeAttribute('data-speaking'); }); b.dataset.speaking = 1; };
   return `<div class="wrap stack">${bar('Sozlamalar')}<section class="stack t"><h2>Ko‘rinish</h2>${seg('theme', [['auto', 'Avto'], ['light', 'Yorug‘'], ['dark', 'Tungi']], 'Ko‘rinish')}</section>
-  <section class="stack t"><h2>Ovoz</h2><div class="grp">${TTS.v ? sw('speak', 'Savolni ovozda o‘qish') + sw('readAns', 'Namunaviy javobni o‘zi o‘qisin') : ''}${sw('sound', 'Tugma va natija tovushlari')}</div>${TTS.v ? `${seg('rate', [[.8, 'Sekin'], [1, 'O‘rtacha'], [1.2, 'Tez']], 'Tezlik')}<button class="btn" data-a="test">${I2('vol', 'stop')}<span>Ovozni sinash</span></button>` : '<p class="mut sm">Qurilmangizda o‘zbekcha o‘qiydigan ovoz topilmadi, shuning uchun savollar faqat matnda ko‘rsatiladi.</p>'}</section>
+  <section class="stack t"><h2>Ovoz</h2><div class="grp"><button class="set" data-a="go" data-v="voices"><span><span class="b">O‘qiydigan ovoz</span><span class="mut sm" style="display:block">${voiceNow().n}, ${voiceNow().a.toLowerCase()}</span></span><span class="mut">${I('next')}</span></button>${sw('speak', 'Savolni ovozda o‘qish')}${sw('readAns', 'Namunaviy javobni o‘zi o‘qisin')}${sw('sound', 'Tugma va natija tovushlari')}</div>${seg('rate', [[.8, 'Sekin'], [1, 'O‘rtacha'], [1.2, 'Tez']], 'Tezlik')}<button class="btn" data-a="test">${I2('vol', 'stop')}<span>Ovozni sinash</span></button></section>
   <button class="btn" data-a="go" data-v="help">${I('help')}Yordam</button><div class="stack t"><button class="btn bad hold" data-a="hclick" data-hold="reset"><span>Natijalarni o‘chirish</span></button><p class="mut sm" style="text-align:center">Bir soniya bosib turing. Adashsangiz, darrov qaytarasiz.</p></div></div>`; };
+let voBack = 'home';
+V.voices = () => { act.back = () => go(voBack); const cur = voiceNow().id;
+  act.hear = (id, b) => { if (b.dataset.speaking) return TTS.stop(); TTS.play([introOf(VOICES.find(z => z.id === id))], i => { if (i < 0) b.removeAttribute('data-speaking'); }, null, id); b.dataset.speaking = 1; };
+  act.pickv = id => { S.vo = id; save(); TTS.stop(); render(1); buzz(10); toast(`${voiceNow().n} tanlandi`); };
+  return `<div class="wrap stack t">${bar('O‘qiydigan ovoz')}<p class="mut" style="padding-bottom:8px">Karnay belgisini bosing, ovoz o‘zini tanishtiradi. Yoqqanini tanlang, butun saytni shu ovoz o‘qiydi.</p>
+  ${VOICES.map((v, i) => `<div class="vo ${i ? 'tq' : 'tw'}"><button class="ic hear" data-a="hear" data-v="${v.id}" aria-label="${v.n} ovozini eshitish">${I2('vol', 'stop')}</button><div><h2>${v.n}</h2><p class="b" style="margin-top:4px">${v.a}</p></div>${WV}${v.id === cur ? `<span class="btn done">${I('ok')}Tanlangan</span>` : `<button class="btn" data-a="pickv" data-v="${v.id}" aria-label="${v.n} ovozini tanlash">Tanlash</button>`}</div>`).join('')}</div>`; };
 V.help = () => { const d = (t, b) => `<details><summary>${t}${I('down')}</summary><div class="stack t" style="padding-top:4px">${b}</div></details>`;
-  return `<div class="wrap">${bar('')}${envNote()}<h1 style="margin:4px 0 24px">Yordam</h1>${d('Qanday tayyorlanaman?', `<p>1. O‘rganish bo‘limida savolning namunaviy javobi va asosiy fikrlarini o‘qing.</p><p>2. “Yashirish”ni bosib, javobni eslashga harakat qiling.</p><p>3. “Javob berish”ni bosib, o‘z so‘zingiz bilan gapiring.</p><p>4. Biletlar bo‘limida ${NV} ta variantdan birini yeching: har birida 3 ta savol bor.</p>`)}
+  return `<div class="wrap">${bar('')}${envNote()}<h1 style="margin:4px 0 24px">Yordam</h1>${d('Qanday tayyorlanaman?', `<p>1. O‘rganish bo‘limida savolning namunaviy javobini tinglang va o‘qing.</p><p>2. “Yashirish”ni bosib, javobni eslashga harakat qiling.</p><p>3. Mikrofonli “Javob” tugmasini bosib, o‘z so‘zingiz bilan gapiring.</p><p>4. Biletlar bo‘limida ${NV} ta variantdan birini yeching: har birida 3 ta savol bor.</p>`)}
   ${d('Qulay imkoniyatlar', '<p>Ro‘yxatda qatorni o‘ngga suring: yodladim. Chapga suring: darrov mashq.</p><p>Qatorni bosib turing yoki qidiruv yonidagi belgini bosing: bir nechtasini tanlab, birga mashq qilasiz.</p><p>Qidiruvga savol raqamini yozsangiz, o‘sha savol chiqadi.</p><p>Adashsangiz, pastdagi “Qaytarish”ni bosing.</p>')}
   ${d('Mikrofon ishlamayapti', '<p>Android’da Chrome, iPhone’da Safari’dan oching. Telegram ichidagi oynada mikrofon ishlamasligi mumkin.</p><p>Brauzer ruxsat so‘raganda “Ruxsat berish”ni bosing. Avval rad etgan bo‘lsangiz, manzil satri yonidagi sayt sozlamalaridan mikrofonni yoqing.</p><p>“Avtomatik” usulda gapingiz matnga aylantirilib tekshiriladi. Hamma telefon o‘zbekcha nutqni tanimaydi. Unda “Ovoz yozish”ni tanlang: ovozingiz yoziladi, uni eshitib, aytgan fikrlaringizni o‘zingiz belgilaysiz. “Yozish” usuli har doim ishlaydi.</p>')}
+  ${d('Ovoz chiqmayapti', '<p>Telefon ovozini balandlating va iPhone’da ovozsiz rejimni o‘chiring. Ovoz internetdan yuklanadi, bir marta eshitilgani telefonda saqlanib qoladi.</p><p>Sozlamalarda boshqa ovozni tanlab ko‘ring yoki tezligini o‘zgartiring.</p>')}
   ${d('Ball qanday qo‘yiladi?', '<p>Savolda: 75 ball mazmun, 15 ball to‘liqlik (taxminan 50 so‘zdan), 10 ball sabab va misol uchun. Hamma fikrni aytish shart emas: asosiy fikrlar va yana 2–3 tasi yetarli.</p><p>Atamada: 75 ball ma’no, 15 ball to‘liqlik, 10 ball misol uchun.</p><p>Asosiy fikr aytilmasa, ball cheklanadi. Kalit so‘zlarni gap tuzmasdan sanash, savolni takrorlash yoki boshqa savolga javob berish past ball oladi.</p><p>90 dan 5, 70 dan 4, 60 dan 3. Bu taxminiy baho: sayt so‘z va iboralarni solishtiradi, ma’noni odamdek tushunmaydi va ba’zan yanglishadi. To‘g‘ri aytganingizni topmasa, “Aytgandim”ni bosing. Imtihonda bahoni o‘qituvchi qo‘yadi.</p>')}
   ${d('Javoblar qayerdan olingan?', `<p>Asos – fan darsligi va ma’ruzalar. Nazariya, yil va raqamlar xalqaro manbalar bilan solishtirilgan: asl ilmiy maqolalar, Nobel qo‘mitasi, AQSh Federal rezervi va boshqa rasmiy tashkilotlar. Farq chiqqan joyda ishonchliroq manba olingan.</p><p>Jami ${Object.keys(DATA.SRC).length} ta manba bor. Har bir javob tagidagi “Manbalar”ni ochsangiz, havolalari chiqadi.</p><p>Fikr so‘raladigan savollarda bu namuna, o‘z fikringizni aytishingiz mumkin.</p>`)}
+  ${d('Ovozlar qayerdan olingan?', '<p>Saida va Jasur – kompyuter ovozlari, haqiqiy odamlar emas. Ular Silero Team’ning ochiq modellari bilan yaratilgan, shuning uchun ayrim ism va atamalarni sal boshqacha aytishi mumkin.</p><p><a href="https://github.com/snakers4/silero-models" target="_blank" rel="noopener">Silero Models</a> litsenziyasi: Saida uchun <a href="https://github.com/snakers4/silero-models/blob/master/LICENSE_CIS" target="_blank" rel="noopener">MIT</a>, Jasur uchun <a href="https://github.com/snakers4/silero-models/blob/master/LICENSE" target="_blank" rel="noopener">CC BY-NC-SA 4.0</a>, ya’ni faqat notijorat foydalanish.</p>')}
   ${d('Ma’lumotlarim qayerda saqlanadi?', '<p>Natijalar faqat shu brauzerning o‘zida saqlanadi, saytning serveri yo‘q. Avtomatik tanishda ovozingizni brauzer ishlab chiqaruvchisi (Google yoki Apple) xizmati matnga aylantiradi.</p>')}</div>`; };
 
 render();
